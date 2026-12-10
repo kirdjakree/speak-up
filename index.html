@@ -328,7 +328,7 @@ function synth(text,slot=0){
     speechSynthesis.cancel();
     const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=slow?0.7:0.95;
     const p=pickVoice(slot);if(p.v)u.voice=p.v;
-    if(!p.found)u.pitch=slot===0?1.3:0.85;
+    if(!p.found)u.pitch=slot===0?1.12:0.92;
     u.onend=u.onerror=()=>res();speechSynthesis.speak(u);
   });
 }
