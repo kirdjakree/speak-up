@@ -79,7 +79,9 @@ button:focus-visible,textarea:focus-visible{outline:3px solid var(--pink);outlin
 .bar .th{font-size:15px}
 .snd{background:#fff;color:#1a1338;border:3px solid #1a1338;box-shadow:3px 3px 0 #1a1338;border-radius:999px;padding:0 14px;min-height:38px;font-weight:700;font-size:14px;margin-top:8px}
 .vset{display:inline-block;margin-left:6px}.vset summary{display:inline-flex;align-items:center;list-style:none}.vset summary::-webkit-details-marker{display:none}
-.vbox{background:#fff;color:#1a1338;border:3px solid #1a1338;border-radius:16px;padding:10px 12px;margin-top:8px;box-shadow:3px 3px 0 #1a1338}.vbox p{margin:0 0 6px;font-size:14px}.vrow{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}.vrow button{border:2px solid #1a1338;border-radius:12px;padding:0 10px;min-height:38px;font-weight:700;background:var(--sun)}.vbox label{display:inline-flex;gap:6px;align-items:center;font-weight:700;margin-right:10px}.vbox select{font:inherit;border:2px solid #1a1338;border-radius:10px;padding:4px}
+.vbox{background:#fff;color:#1a1338;border:3px solid #1a1338;border-radius:16px;padding:10px 12px;margin-top:8px;box-shadow:3px 3px 0 #1a1338}.vbox p{margin:0 0 6px;font-size:14px}.vrow{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}.vrow button{border:2px solid #1a1338;border-radius:12px;padding:0 10px;min-height:38px;font-weight:700;background:var(--sun)}.vbox label{display:inline-flex;gap:6px;align-items:center;font-weight:700;margin-right:10px}.top>div:first-child{min-width:0;flex:1}.vbox{max-width:100%;overflow:hidden}.vline label{display:flex!important;margin-right:0!important}.vline select{width:100%}
+.vline{display:flex;align-items:center;gap:6px;margin-top:6px}.vline label{flex:1;min-width:0}.vline select{flex:1;min-width:0;max-width:100%}.vt{border:2px solid #1a1338;border-radius:12px;min-height:38px;padding:0 12px;background:var(--sun);font-weight:700}
+.vbox select{font:inherit;border:2px solid #1a1338;border-radius:10px;padding:4px}
 .snd[aria-pressed=false]{background:#1a1338;color:#fff;border-color:#fff}
 .bar .pos{font-size:13px;font-weight:700;opacity:.85;margin-top:2px}
 .nextc{background:var(--lime)}.nextc[hidden]{display:none}
@@ -147,7 +149,7 @@ textarea{width:100%;font:16px/1.4 'Plus Jakarta Sans',sans-serif;padding:10px 12
 <div id="home">
   <div class="band"><div class="wrap">
     <div class="top">
-      <div><h1>Speak Up</h1><p>Listen, speak, and get tips. <span class="th">ฝึกฟังและพูดภาษาอังกฤษ</span></p><button class="snd" id="snd" aria-pressed="true">Sound on</button><details class="vset" id="vset" hidden><summary class="snd">Voices</summary><div class="vbox"><p>Tap a voice to hear it, then choose. <span class="th">กดฟังเสียงแล้วเลือก</span></p><div class="vrow" id="vplay"></div><label>Woman <select id="vF"></select></label><label>Man <select id="vM"></select></label></div></details></div>
+      <div><h1>Speak Up</h1><p>Listen, speak, and get tips. <span class="th">ฝึกฟังและพูดภาษาอังกฤษ</span></p><button class="snd" id="snd" aria-pressed="true">Sound on</button><details class="vset" id="vset" hidden><summary class="snd">Voices</summary><div class="vbox"><p>Tap a voice to hear it, then choose. <span class="th">กดฟังเสียงแล้วเลือก</span></p><div class="vrow" id="vplay"></div><div class="vline"><label>Woman <select id="vF"></select></label><button class="vt" data-vp="0">▶</button></div><div class="vline"><label>Man <select id="vM"></select></label><button class="vt" data-vp="1">▶</button></div></div></details></div>
       <svg viewBox="0 0 96 76" aria-hidden="true"><g class="bob"><rect x="2" y="6" width="54" height="36" rx="16" fill="#fff" stroke="#1a1338" stroke-width="3"/><path d="M14 41l-4 13 15-13" fill="#fff" stroke="#1a1338" stroke-width="3" stroke-linejoin="round"/><g stroke="#3a3af0" stroke-width="4" stroke-linecap="round"><path d="M18 18v12M26 14v20M34 19v10M42 16v16"/></g></g><g class="bob2"><rect x="38" y="28" width="54" height="34" rx="16" fill="#c6ff3d" stroke="#1a1338" stroke-width="3"/><path d="M80 61l5 12-16-12" fill="#c6ff3d" stroke="#1a1338" stroke-width="3" stroke-linejoin="round"/><text x="65" y="51" text-anchor="middle" font-family="Lilita One,sans-serif" font-size="17" fill="#1a1338">Hi!</text></g></svg>
     </div>
     <div class="xp"><div class="xpl"><b id="rank">Rookie</b><span id="xpTxt"></span></div><div class="xpbar"><i id="xpFill"></i></div></div>
@@ -318,6 +320,7 @@ function say(text,who){
 }
 function pickVoice(slot){
   const en=speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang));
+  const pick=slot===0?store.bvF:store.bvM;const chosen=pick&&en.find(v=>v.voiceURI===pick||v.name===pick);if(chosen)return {v:chosen,found:true};
   const pref=en.filter(v=>/^en[-_](US|GB)/i.test(v.lang)).concat(en);
   const want=slot===0?pref.find(v=>FEM.test(v.name)&&!/\bmale/i.test(v.name.replace(/female/i,''))):pref.find(v=>MALE.test(v.name)&&!FEM.test(v.name));
   return {v:want||pref[0]||null,found:!!want};
@@ -564,6 +567,7 @@ document.addEventListener('click',e=>{
   if(b.id==='back'){goHome();return}
   if(b.id==='snd'){store.sound=store.sound===false;save();sndBtn();sfx('tap');return}
   if(b.id==='nextC'){goNext();return}
+  if(b.dataset.vp!==undefined){const sl=+b.dataset.vp,t=sl===0?'Hello! I will read the first speaker.':'Hi! I will read the second speaker.';if(tts)tts.speak(t,{language:'en',voice:CV()[sl]}).catch(()=>{});else synth(t,sl);return}
   if(b.dataset.vt){if(tts)tts.speak('Hello! This is voice '+(VOICES.indexOf(b.dataset.vt)+1)+'. How are you today?',{language:'en',voice:b.dataset.vt}).catch(()=>{});return}
   if(b.id==='playAll'){playAll();return}
   if(b.id==='slow'){slow=!slow;b.setAttribute('aria-pressed',slow);return}
@@ -572,12 +576,23 @@ document.addEventListener('click',e=>{
 $('#q').addEventListener('input',renderTopics);
 Promise.all(DATA.map(d=>fetch('content/m'+d.lv+'.json').then(r=>r.ok?r.json():[]).catch(()=>[]).then(list=>{if(!Array.isArray(list))return;const have=new Set(d.topics.map(t=>t.id));for(const t of list)if(t&&t.id&&!have.has(t.id)&&Array.isArray(t.lines)&&Array.isArray(t.talk))d.topics.push(t)}))).then(()=>{if(!$('#home').hidden)renderHome()});
 function setupVoices(){
-  const opts=VOICES.map((v,i)=>`<option value="${v}">Voice ${i+1}</option>`).join('');
-  $('#vplay').innerHTML=VOICES.map((v,i)=>`<button data-vt="${v}">▶ Voice ${i+1}</button>`).join('');
-  $('#vF').innerHTML=opts;$('#vM').innerHTML=opts;$('#vF').value=CV()[0];$('#vM').value=CV()[1];
-  $('#vF').onchange=e=>{store.fv=e.target.value;save()};$('#vM').onchange=e=>{store.mv=e.target.value;save()};
+  if(tts){
+    const opts=VOICES.map((v,i)=>`<option value="${v}">Voice ${i+1}</option>`).join('');
+    $('#vplay').innerHTML=VOICES.map((v,i)=>`<button data-vt="${v}">▶ Voice ${i+1}</button>`).join('');
+    $('#vF').innerHTML=opts;$('#vM').innerHTML=opts;$('#vF').value=CV()[0];$('#vM').value=CV()[1];
+    $('#vF').onchange=e=>{store.fv=e.target.value;save()};$('#vM').onchange=e=>{store.mv=e.target.value;save()};
+  }else{
+    if(!('speechSynthesis' in window))return;
+    const en=speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang));if(!en.length)return;
+    $('#vplay').innerHTML='';
+    const opts='<option value="">Automatic</option>'+en.map(v=>`<option value="${esc(v.voiceURI||v.name)}">${esc(v.name)} (${esc(v.lang)})</option>`).join('');
+    $('#vF').innerHTML=opts;$('#vM').innerHTML=opts;$('#vF').value=store.bvF||'';$('#vM').value=store.bvM||'';
+    if($('#vF').value!==(store.bvF||''))$('#vF').value='';if($('#vM').value!==(store.bvM||''))$('#vM').value='';
+    $('#vF').onchange=e=>{store.bvF=e.target.value;save()};$('#vM').onchange=e=>{store.bvM=e.target.value;save()};
+  }
   $('#vset').hidden=false;
 }
+if('speechSynthesis' in window){speechSynthesis.addEventListener?.('voiceschanged',()=>{if(!tts)setupVoices()});setTimeout(()=>{if(!tts)setupVoices()},300)}
 function sndBtn(){const on=store.sound!==false;$('#snd').setAttribute('aria-pressed',on);$('#snd').textContent=on?'Sound on':'Sound off'}
 sndBtn();
 renderHome();
