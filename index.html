@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speak Up English</title>
+<meta name="claude:search" content="A phone-first English speaking practice app for Thai secondary school students, Mathayom 1 to 6, plus a university level. Students pick a level and topic, listen to a short dialogue with Thai translation, repeat each line into the microphone and see which words came through, then answer role-play questions and get suggestions for better wording. Loud teen style: electric blue, hot pink and lime sticker cards with thick outlines, talking avatars, a bouncing microphone, confetti and XP points with ranks, like a language-learning game.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Mitr:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE teen and playful: loud colour, sticker cards, a bit of game
+   IDEA a chat app crossed with a sticker book: avatars talk, you talk back and level up
+   PICTURE the practice card with talking avatars, a big bouncing mic, words lighting up green or pink
+   COLOUR electric blue band with halftone dots, hot pink, lime, sunny yellow; thick ink outlines with hard shadows
+   TYPE Lilita One display + Plus Jakarta Sans text, Mitr for Thai
+   LAYOUT one column app up to 640px: blue band with XP bar and levels, then topics or the practice card */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14112b);--ink:light-dark(#1a1338,#f6f3ff);--mute:light-dark(#5e5880,#b8b2db);--band:light-dark(#3a3af0,#2a28b8);--blue:light-dark(#3a3af0,#8d8dff);--pink:#ff4f9a;--lime:#c6ff3d;--sun:#ffcc2e;--ok:light-dark(#0b8a4b,#5be39a);--bad:light-dark(#d81b5c,#ff86ad);--card:light-dark(#ffffff,#1e1a42);--soft:light-dark(#f1efff,#262154);--sh:4px 4px 0 var(--ink);--line:light-dark(#e4e1f7,#2e2a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 'Plus Jakarta Sans','Mitr',system-ui,sans-serif;overflow-x:clip}
+.th{font-family:'Mitr','Plus Jakarta Sans',sans-serif;font-weight:400}
+h1,h2,h3{font-family:'Lilita One','Mitr',sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em;margin:0}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;min-height:44px;border-radius:14px;transition:transform .12s,box-shadow .12s}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.wrap{max-width:640px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px))}
+.band{background:var(--band) radial-gradient(rgba(255,255,255,.16) 1.5px,transparent 1.6px) 0 0/14px 14px;color:#fff;padding:20px 0 20px;border-bottom:3px solid var(--ink)}
+.band h1{font-size:clamp(40px,11vw,56px);color:var(--lime);text-shadow:3px 3px 0 #1a1338;transform:rotate(-3deg);transform-origin:left;display:inline-block}
+.band p{margin:6px 0 12px;font-weight:600}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.top svg{width:96px;height:76px;flex:none}
+.bob{animation:bob 2.4s ease-in-out infinite}
+.bob2{animation:bob 2.4s ease-in-out -1.2s infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+.xp{background:#1a1338;border-radius:16px;padding:8px 12px;margin-bottom:12px;border:3px solid #1a1338}
+.xpl{display:flex;justify-content:space-between;gap:8px;font-size:14px;font-weight:700}
+.xpl b{font-family:'Lilita One';font-weight:400;font-size:20px;color:var(--lime)}
+.xpbar{height:12px;border-radius:12px;background:rgba(255,255,255,.15);overflow:hidden;margin-top:4px}
+.xpbar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--sun));border-radius:12px;transition:width .8s cubic-bezier(.3,1.4,.5,1)}
+.levels{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}
+.lv{background:#fff;color:#1a1338;border:3px solid #1a1338;box-shadow:3px 3px 0 #1a1338;padding:4px 0;line-height:1.1}
+.lv b{display:block;font-family:'Lilita One';font-weight:400;font-size:22px}
+.lv small{font-size:12px;white-space:nowrap}
+.lv[aria-pressed=true]{background:var(--lime);transform:rotate(-4deg) scale(1.06)}
+.lv:active,.btn:active,.topic:active,.chip:active,.bub:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}
+.stat{border:3px solid var(--ink);box-shadow:var(--sh);border-radius:18px;padding:10px 12px;color:#1a1338}
+.stat:nth-child(1){background:var(--sun)}.stat:nth-child(2){background:var(--pink);color:#fff}.stat:nth-child(3){background:var(--lime)}
+.stat b{display:flex;align-items:center;gap:4px;font-family:'Lilita One';font-weight:400;font-size:32px;line-height:1.1}
+.stat b svg{width:22px;height:22px}
+.stat>span{font-size:13px;font-weight:700}
+.sec{margin:26px 0 12px;font-size:26px}
+.topic{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;width:100%;text-align:left;background:var(--card);border:3px solid var(--ink);box-shadow:var(--sh);border-radius:20px;padding:14px 16px;margin-bottom:14px;animation:pop .5s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--i,0)*80ms)}
+.topic:hover{transform:rotate(-1deg) translateY(-2px)}
+.topic h3{font-size:24px}
+.topic .th{color:var(--mute);font-size:15px}
+.topic .pct{grid-row:1/3;grid-column:2;align-self:center;font-family:'Lilita One';font-size:26px;white-space:nowrap;background:var(--c,var(--sun));color:#1a1338;border:3px solid var(--ink);border-radius:14px;padding:2px 10px;transform:rotate(4deg)}
+.meter{grid-column:1/3;height:12px;border-radius:12px;background:var(--soft);border:2px solid var(--ink);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--c,var(--sun))}
+.grp{border-bottom:3px solid var(--line,#ddd)}
+.theme{font-family:'Lilita One','Mitr',sans-serif;font-size:21px;padding:14px 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;cursor:pointer;list-style:none;min-height:44px}
+.theme::-webkit-details-marker{display:none}
+.theme{position:relative;padding-right:34px}
+.theme::after{content:'+';position:absolute;right:4px;top:10px;font-size:26px;line-height:1}
+.grp[open]>.theme::after{content:'–'}
+.theme .th{font-size:15px;color:var(--mute)}
+.theme small{font-family:'Plus Jakarta Sans';font-size:13px;font-weight:800;background:var(--ink);color:var(--bg);border-radius:999px;padding:1px 8px}
+#q{width:100%;font:16px 'Plus Jakarta Sans','Mitr',sans-serif;padding:12px 14px;border:3px solid var(--ink);border-radius:16px;background:var(--card);color:var(--ink);box-shadow:var(--sh)}
+#q:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.words{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);border-radius:999px;padding:6px 14px;min-height:40px;font-size:15px;font-weight:600}
+.chip .th{color:var(--mute);font-size:14px}
+.chip .chip{border:0;box-shadow:none}
+.chip.x{padding:0 10px;min-height:40px;color:var(--mute)}
+.empty{color:var(--mute);font-size:15px;margin:0}
+.bar{display:flex;align-items:center;gap:10px;padding:10px 0 14px}
+.back{background:#fff;color:#1a1338;border:3px solid #1a1338;box-shadow:3px 3px 0 #1a1338;padding:0 14px;font-weight:700;flex:none}
+.bar h2{font-size:clamp(26px,7vw,34px);color:var(--lime);text-shadow:2px 2px 0 #1a1338}
+.bar .th{font-size:15px}
+.snd{background:#fff;color:#1a1338;border:3px solid #1a1338;box-shadow:3px 3px 0 #1a1338;border-radius:999px;padding:0 14px;min-height:38px;font-weight:700;font-size:14px;margin-top:8px}
+.vset{display:inline-block;margin-left:6px}.vset summary{display:inline-flex;align-items:center;list-style:none}.vset summary::-webkit-details-marker{display:none}
+.vbox{background:#fff;color:#1a1338;border:3px solid #1a1338;border-radius:16px;padding:10px 12px;margin-top:8px;box-shadow:3px 3px 0 #1a1338}.vbox p{margin:0 0 6px;font-size:14px}.vrow{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}.vrow button{border:2px solid #1a1338;border-radius:12px;padding:0 10px;min-height:38px;font-weight:700;background:var(--sun)}.vbox label{display:inline-flex;gap:6px;align-items:center;font-weight:700;margin-right:10px}.vbox select{font:inherit;border:2px solid #1a1338;border-radius:10px;padding:4px}
+.snd[aria-pressed=false]{background:#1a1338;color:#fff;border-color:#fff}
+.bar .pos{font-size:13px;font-weight:700;opacity:.85;margin-top:2px}
+.nextc{background:var(--lime)}.nextc[hidden]{display:none}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.tab{background:rgba(255,255,255,.15);color:#fff;font-weight:700;border:3px solid transparent}
+.tab[aria-selected=true]{background:var(--sun);color:#1a1338;border-color:#1a1338;box-shadow:3px 3px 0 #1a1338}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.btn{background:var(--card);border:3px solid var(--ink);box-shadow:var(--sh);padding:0 16px;font-weight:700}
+.btn.main{background:var(--pink);color:#fff}
+.btn[aria-pressed=true]{background:var(--lime);color:#1a1338}
+.chat{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.row{display:flex;align-items:flex-end;gap:8px;animation:pop .5s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--i,0)*140ms)}
+.row.me{flex-direction:row-reverse}
+.av{width:40px;height:40px;flex:none}
+.bub{max-width:82%;text-align:left;padding:10px 14px;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);border-radius:20px 20px 20px 6px;background:var(--card);line-height:1.4}
+.row.me .bub{border-radius:20px 20px 6px 20px;background:var(--blue);color:#fff}
+.bub small{display:block;font-weight:800;font-size:13px;opacity:.8}
+.bub .th{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.bub.on{background:var(--sun);color:#1a1338;transform:scale(1.03)}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.85)}}
+.card{background:var(--card);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);border-radius:24px;padding:18px;margin:18px 0}
+.say{font-family:'Lilita One';font-size:clamp(26px,7vw,34px);line-height:1.2;margin:8px 0}
+.say .w{display:inline-block;border-radius:6px;padding:0 2px}
+.w.ok{color:var(--ok);animation:pop .4s both}
+.w.no{color:var(--bad);text-decoration:underline wavy;text-underline-offset:6px;animation:wig .5s ease-in-out 2}
+@keyframes wig{25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}
+.lbl{font-size:13px;color:var(--mute);font-weight:700}
+.microw{display:flex;flex-direction:column;align-items:center;gap:10px;margin:20px 0 6px}
+.mic{position:relative;width:104px;height:104px;border-radius:50%;background:var(--sun);color:#1a1338;display:grid;place-items:center;border:4px solid var(--ink);box-shadow:0 6px 0 var(--ink)}
+.mic:active{transform:translateY(4px);box-shadow:0 2px 0 var(--ink)}
+.mic svg{width:42px;height:42px}
+.mic::before,.mic::after{content:'';position:absolute;inset:-4px;border-radius:50%;border:4px solid var(--pink);opacity:0;pointer-events:none}
+.mic.live{background:var(--pink);color:#fff}
+.mic.live::before{animation:ring 1.4s ease-out infinite}
+.mic.live::after{animation:ring 1.4s ease-out .7s infinite}
+@keyframes ring{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(1.7)}}
+.eq{display:flex;gap:4px;height:22px;align-items:flex-end}
+.eq i{width:6px;height:100%;background:var(--pink);border-radius:3px;animation:eq .7s ease-in-out infinite alternate}
+.eq i:nth-child(2){animation-delay:-.2s}.eq i:nth-child(3){animation-delay:-.45s}.eq i:nth-child(4){animation-delay:-.1s}.eq i:nth-child(5){animation-delay:-.35s}
+@keyframes eq{from{transform:scaleY(.25)}}
+.heard{min-height:1.5em;color:var(--mute);text-align:center;font-size:15px;font-weight:600}
+.note{font-size:13px;color:var(--mute);text-align:center;margin:4px 0}
+.res{background:var(--soft);border:3px solid var(--ink);border-radius:20px;padding:14px 16px;margin-top:14px;animation:pop .45s cubic-bezier(.3,1.6,.5,1) both}
+.score{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.score b{font-family:'Lilita One';font-weight:400;font-size:52px;line-height:1;color:#1a1338;background:var(--lime);border:3px solid var(--ink);border-radius:18px;padding:4px 12px;transform:rotate(-4deg)}
+.score b.mid{background:var(--sun)}.score b.low{background:var(--pink);color:#fff}
+.score span{font-weight:700}
+.tip{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;align-items:center;margin-top:10px}
+.tip button{background:var(--card);border:2px solid var(--ink);padding:0 12px;font-weight:800;color:var(--bad)}
+.better{font-family:'Lilita One';font-size:24px;line-height:1.25;margin:4px 0 8px;color:var(--blue)}
+ul.tips{margin:6px 0;padding-left:20px}
+textarea{width:100%;font:16px/1.4 'Plus Jakarta Sans',sans-serif;padding:10px 12px;border:3px solid var(--ink);border-radius:14px;background:var(--card);color:var(--ink);resize:vertical}
+.typebox{display:flex;gap:8px;margin-top:10px}
+.typebox textarea{min-height:48px}
+.toast{position:fixed;left:50%;bottom:90px;z-index:20;font-family:'Lilita One';font-size:30px;color:#1a1338;background:var(--lime);border:3px solid #1a1338;box-shadow:4px 4px 0 #1a1338;border-radius:16px;padding:4px 16px;pointer-events:none;animation:up 1.4s ease-out forwards}
+@keyframes up{0%{opacity:0;transform:translate(-50%,20px) scale(.6) rotate(-6deg)}20%{opacity:1;transform:translate(-50%,0) scale(1.1) rotate(-3deg)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-60px) rotate(-3deg)}}
+.cf{position:fixed;top:-16px;left:var(--x);width:10px;height:16px;background:var(--c);border-radius:2px;z-index:19;pointer-events:none;animation:fall var(--d) cubic-bezier(.3,.6,.6,1) forwards}
+@keyframes fall{to{transform:translate(var(--dx),105vh) rotate(var(--r))}}
+.foot{font-size:13px;color:var(--mute);margin:28px 0 36px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.cf{display:none}}
+</style>
+</head>
+<body>
+<div id="home">
+  <div class="band"><div class="wrap">
+    <div class="top">
+      <div><h1>Speak Up</h1><p>Listen, speak, and get tips. <span class="th">ฝึกฟังและพูดภาษาอังกฤษ</span></p><button class="snd" id="snd" aria-pressed="true">Sound on</button><details class="vset" id="vset" hidden><summary class="snd">Voices</summary><div class="vbox"><p>Tap a voice to hear it, then choose. <span class="th">กดฟังเสียงแล้วเลือก</span></p><div class="vrow" id="vplay"></div><label>Woman <select id="vF"></select></label><label>Man <select id="vM"></select></label></div></details></div>
+      <svg viewBox="0 0 96 76" aria-hidden="true"><g class="bob"><rect x="2" y="6" width="54" height="36" rx="16" fill="#fff" stroke="#1a1338" stroke-width="3"/><path d="M14 41l-4 13 15-13" fill="#fff" stroke="#1a1338" stroke-width="3" stroke-linejoin="round"/><g stroke="#3a3af0" stroke-width="4" stroke-linecap="round"><path d="M18 18v12M26 14v20M34 19v10M42 16v16"/></g></g><g class="bob2"><rect x="38" y="28" width="54" height="34" rx="16" fill="#c6ff3d" stroke="#1a1338" stroke-width="3"/><path d="M80 61l5 12-16-12" fill="#c6ff3d" stroke="#1a1338" stroke-width="3" stroke-linejoin="round"/><text x="65" y="51" text-anchor="middle" font-family="Lilita One,sans-serif" font-size="17" fill="#1a1338">Hi!</text></g></svg>
+    </div>
+    <div class="xp"><div class="xpl"><b id="rank">Rookie</b><span id="xpTxt"></span></div><div class="xpbar"><i id="xpFill"></i></div></div>
+    <div class="levels" id="levels" role="group" aria-label="Choose your level"></div>
+  </div></div>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z" fill="#ff4f9a" stroke="#1a1338" stroke-width="2" stroke-linejoin="round"/></svg><span id="sStreak">0</span></b><span>day streak</span></div>
+      <div class="stat"><b id="sLines">0</b><span>lines spoken</span></div>
+      <div class="stat"><b id="sWords">0</b><span>words to practise</span></div>
+    </div>
+    <h2 class="sec">Topics for <span id="lvName"></span> <span class="th" id="lvCount" style="font-size:15px;color:var(--mute);font-family:Plus Jakarta Sans"></span></h2>
+    <input id="q" type="search" placeholder="Search topics  ค้นหาหัวข้อ" autocomplete="off">
+    <div id="topics"></div>
+    <h2 class="sec">Words to practise again <span class="th" style="display:block;font-size:16px;margin-top:4px">คำที่ควรฝึกอีก</span></h2>
+    <div class="words" id="review"></div>
+    <p class="foot">Prototype: <span id="total"></span> conversations so far, growing toward 300 per level. Progress is saved only on this phone.</p>
+  </div>
+</div>
+
+<div id="lesson" hidden>
+  <div class="band"><div class="wrap">
+    <div class="bar"><button class="back" id="back" aria-label="Back to this topic list">Back</button><div style="flex:1;min-width:0"><h2 id="tTitle"></h2><div class="th" id="tThai"></div><div class="pos" id="tPos"></div></div><button class="back nextc" id="nextC" aria-label="Next conversation">Next ›</button></div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-tab="listen">1 Listen</button>
+      <button class="tab" role="tab" data-tab="repeat">2 Repeat</button>
+      <button class="tab" role="tab" data-tab="talk">3 Talk</button>
+    </div>
+  </div></div>
+  <div class="wrap" id="pane"></div>
+</div>
+
+<script>
+{
+const THEMES=[['life','Me and my life','ชีวิตของฉัน','var(--sun)'],['people','Family and friends','ครอบครัวและเพื่อน','var(--pink)'],['school','School','โรงเรียน','var(--lime)'],['food','Food and drink','อาหารและเครื่องดื่ม','var(--sun)'],['fun','Free time','เวลาว่าง','var(--pink)'],['shop','Shopping and money','ซื้อของและการเงิน','var(--lime)'],['travel','Places and travel','สถานที่และการเดินทาง','var(--sun)'],['health','Health and body','สุขภาพและร่างกาย','var(--pink)'],['nature','Nature and environment','ธรรมชาติและสิ่งแวดล้อม','var(--lime)'],['tech','Technology and media','เทคโนโลยีและสื่อ','var(--sun)'],['future','Work and the future','การงานและอนาคต','var(--pink)'],['culture','Thai culture and festivals','วัฒนธรรมและเทศกาลไทย','var(--lime)'],['talk','Small talk','คุยเล่นทั่วไป','var(--sun)'],['phone','Phone calls and messages','โทรศัพท์และข้อความ','var(--pink)'],['sos','Emergencies and safety','เหตุฉุกเฉินและความปลอดภัย','var(--lime)'],['fix','Problems and complaints','ปัญหาและการร้องเรียน','var(--sun)'],['feel','Feelings and relationships','ความรู้สึกและความสัมพันธ์','var(--pink)'],['news','News and opinions','ข่าวและความคิดเห็น','var(--lime)'],['service','Services and everyday errands','บริการและธุระประจำวัน','var(--sun)'],['sport','Sports and games','กีฬาและเกม','var(--pink)']];
+const THEME_OF={'m1-meet':'life','m1-family':'people','m1-routine':'life','m1-canteen':'food','m2-food':'food','m2-hobby':'fun','m2-shop':'shop','m2-weather':'nature','m3-school':'school','m3-weekend':'fun','m3-sports':'school','m3-sick':'health','m4-directions':'travel','m4-plans':'people','m4-phones':'tech','m4-cafe':'food','m5-tourist':'travel','m5-health':'health','m5-env':'nature','m5-job':'future','m6-future':'future','m6-interview':'future','m6-tech':'tech','m6-goodbye':'school'};
+const MIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
+const STOP='<svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="3" fill="currentColor"/></svg>';
+const DATA=[
+{lv:1,topics:[
+ {id:'m1-meet',en:'Meeting new friends',th:'ทำความรู้จักเพื่อนใหม่',lines:[
+  ['Sam','Hi! I\'m Sam. What\'s your name?','สวัสดี! ฉันชื่อแซม เธอชื่ออะไร'],
+  ['Nok','Hi Sam. My name is Nok. Nice to meet you.','สวัสดีแซม ฉันชื่อนก ยินดีที่ได้รู้จัก'],
+  ['Sam','Nice to meet you too. Where are you from?','ยินดีที่ได้รู้จักเช่นกัน เธอมาจากไหน'],
+  ['Nok','I\'m from Chiang Mai. I\'m thirteen years old.','ฉันมาจากเชียงใหม่ ฉันอายุสิบสามปี']],
+  words:[['nice to meet you','ยินดีที่ได้รู้จัก'],['where','ที่ไหน'],['years old','อายุ...ปี']],
+  talk:[['What\'s your name?','เธอชื่ออะไร','My name is Ploy.'],['Where are you from?','เธอมาจากไหน','I\'m from Khon Kaen.'],['What do you like to do?','เธอชอบทำอะไร','I like playing football with my friends.']]},
+ {id:'m1-family',en:'My family',th:'ครอบครัวของฉัน',lines:[
+  ['Sam','How many people are there in your family?','ครอบครัวของเธอมีกี่คน'],
+  ['Nok','There are four people. My dad, my mum, my brother and me.','มีสี่คน พ่อ แม่ พี่ชาย และฉัน'],
+  ['Sam','What does your dad do?','พ่อของเธอทำงานอะไร'],
+  ['Nok','He\'s a teacher. My mum is a nurse.','พ่อเป็นครู แม่เป็นพยาบาล']],
+  words:[['brother','พี่ชาย/น้องชาย'],['teacher','ครู'],['nurse','พยาบาล']],
+  talk:[['How many people are there in your family?','ครอบครัวของเธอมีกี่คน','There are five people in my family.'],['Do you have any brothers or sisters?','เธอมีพี่น้องไหม','Yes, I have one older sister.']]}]},
+{lv:2,topics:[
+ {id:'m2-food',en:'Food I like',th:'อาหารที่ฉันชอบ',lines:[
+  ['Sam','What\'s your favourite food?','อาหารที่เธอชอบที่สุดคืออะไร'],
+  ['Nok','I love som tam. It\'s spicy and sour.','ฉันชอบส้มตำมาก มันเผ็ดและเปรี้ยว'],
+  ['Sam','Can you eat very spicy food?','เธอกินเผ็ดมากๆ ได้ไหม'],
+  ['Nok','Yes, but I always drink a lot of water!','ได้ แต่ฉันต้องดื่มน้ำเยอะๆ ทุกครั้ง']],
+  words:[['favourite','ที่ชอบที่สุด'],['spicy','เผ็ด'],['sour','เปรี้ยว']],
+  talk:[['What\'s your favourite food?','อาหารที่เธอชอบที่สุดคืออะไร','My favourite food is fried rice with egg.'],['What did you eat for breakfast today?','วันนี้เธอกินอะไรเป็นมื้อเช้า','I ate rice soup and drank some milk.']]}]},
+{lv:3,topics:[
+ {id:'m3-school',en:'At school',th:'ที่โรงเรียน',lines:[
+  ['Sam','Which subject do you like best?','เธอชอบวิชาไหนมากที่สุด'],
+  ['Nok','I like science best because we do experiments.','ฉันชอบวิทยาศาสตร์ที่สุด เพราะได้ทำการทดลอง'],
+  ['Sam','Is there any subject you find difficult?','มีวิชาไหนที่เธอรู้สึกว่ายากไหม'],
+  ['Nok','Maths is hard for me, but my teacher explains it well.','คณิตศาสตร์ยากสำหรับฉัน แต่ครูอธิบายได้ดี']],
+  words:[['subject','วิชา'],['experiment','การทดลอง'],['explain','อธิบาย']],
+  talk:[['Which subject do you like best? Why?','เธอชอบวิชาไหนที่สุด เพราะอะไร','I like English best because I can talk to people from other countries.'],['What do you usually do after school?','หลังเลิกเรียนเธอมักทำอะไร','I usually play badminton with my friends.']]},
+ {id:'m3-weekend',en:'Weekend plans',th:'แผนวันหยุดสุดสัปดาห์',lines:[
+  ['Sam','What are you going to do this weekend?','สุดสัปดาห์นี้เธอจะทำอะไร'],
+  ['Nok','I\'m going to visit my grandmother in Lampang.','ฉันจะไปเยี่ยมยายที่ลำปาง'],
+  ['Sam','That sounds nice. How are you getting there?','ฟังดูดีนะ เธอจะไปยังไง'],
+  ['Nok','We\'re taking the train. It takes about two hours.','เราจะนั่งรถไฟไป ใช้เวลาประมาณสองชั่วโมง']],
+  words:[['weekend','วันหยุดสุดสัปดาห์'],['visit','ไปเยี่ยม'],['train','รถไฟ']],
+  talk:[['What are you going to do this weekend?','สุดสัปดาห์นี้เธอจะทำอะไร','I\'m going to help my mum at the market.'],['What did you do last weekend?','สุดสัปดาห์ที่แล้วเธอทำอะไร','I watched a movie with my family.']]}]},
+{lv:4,topics:[
+ {id:'m4-directions',en:'Asking for directions',th:'การถามทาง',lines:[
+  ['Tourist','Excuse me, could you tell me how to get to the night market?','ขอโทษนะ ช่วยบอกทางไปตลาดกลางคืนหน่อยได้ไหม'],
+  ['Nok','Sure. Go straight for two blocks, then turn left at the traffic lights.','ได้เลย ตรงไปสองช่วงตึก แล้วเลี้ยวซ้ายที่สัญญาณไฟจราจร'],
+  ['Tourist','Is it far from here?','ไกลจากที่นี่ไหม'],
+  ['Nok','Not really. It\'s about a ten minute walk.','ไม่ไกลมาก เดินประมาณสิบนาที']],
+  words:[['go straight','ตรงไป'],['turn left','เลี้ยวซ้าย'],['traffic lights','สัญญาณไฟจราจร']],
+  talk:[['Excuse me, where is the nearest bus stop?','ขอโทษนะ ป้ายรถเมล์ที่ใกล้ที่สุดอยู่ที่ไหน','Go straight and it\'s on your right, next to the bank.'],['How do you get to school from your home?','เธอเดินทางจากบ้านไปโรงเรียนอย่างไร','I take a songthaew. It takes about twenty minutes.']]}]},
+{lv:5,topics:[
+ {id:'m5-tourist',en:'Helping a visitor',th:'ช่วยเหลือนักท่องเที่ยว',lines:[
+  ['Tourist','Excuse me, do you know which temple is worth visiting?','ขอโทษนะ รู้ไหมว่าวัดไหนน่าไปเที่ยว'],
+  ['Nok','I\'d recommend Wat Phra That Doi Suthep. The view from the top is amazing.','ฉันแนะนำวัดพระธาตุดอยสุเทพ วิวจากข้างบนสวยมาก'],
+  ['Tourist','Do I need to dress in a particular way?','ต้องแต่งตัวแบบไหนเป็นพิเศษไหม'],
+  ['Nok','Yes, you should cover your shoulders and knees.','ใช่ ควรแต่งกายให้ปิดไหล่และคลุมเข่า']],
+  words:[['recommend','แนะนำ'],['worth visiting','น่าไปเที่ยว'],['particular','เฉพาะ/พิเศษ']],
+  talk:[['Which place in your province would you recommend to a visitor? Why?','เธอจะแนะนำสถานที่ไหนในจังหวัดให้นักท่องเที่ยว เพราะอะไร','I\'d recommend the old city because there are many beautiful temples and good street food.'],['What should tourists know about Thai manners?','นักท่องเที่ยวควรรู้อะไรเกี่ยวกับมารยาทไทย','They should take off their shoes before going into a house or a temple.']]},
+ {id:'m5-health',en:'Healthy habits',th:'นิสัยรักสุขภาพ',lines:[
+  ['Sam','You look tired. Did you sleep well?','เธอดูเหนื่อยนะ นอนหลับดีไหม'],
+  ['Nok','Not really. I stayed up late studying for an exam.','ไม่ค่อย ฉันนอนดึกเพราะอ่านหนังสือสอบ'],
+  ['Sam','You should get more sleep. It actually helps you remember things.','เธอควรนอนให้มากขึ้น มันช่วยให้จำได้ดีขึ้นจริงๆ'],
+  ['Nok','You\'re right. I\'ll try to go to bed earlier tonight.','จริงด้วย คืนนี้ฉันจะพยายามเข้านอนให้เร็วขึ้น']],
+  words:[['stay up late','นอนดึก'],['exam','การสอบ'],['remember','จำ']],
+  talk:[['What do you do to stay healthy?','เธอทำอะไรเพื่อให้มีสุขภาพดี','I jog in the park three times a week and I try to eat more vegetables.'],['How many hours do you usually sleep? Is it enough?','ปกติเธอนอนกี่ชั่วโมง พอไหม','I usually sleep about six hours, so I think I need more.']]}]},
+{lv:6,topics:[
+ {id:'m6-future',en:'Plans for the future',th:'แผนสำหรับอนาคต',lines:[
+  ['Sam','Have you decided what you want to study at university?','เธอตัดสินใจหรือยังว่าจะเรียนอะไรในมหาวิทยาลัย'],
+  ['Nok','I\'m thinking about engineering, but I\'m also interested in design.','ฉันกำลังคิดเรื่องวิศวกรรม แต่ก็สนใจการออกแบบด้วย'],
+  ['Sam','What made you interested in engineering?','อะไรทำให้เธอสนใจวิศวกรรม'],
+  ['Nok','I enjoy solving problems, and I\'d like to build things that help people.','ฉันชอบแก้ปัญหา และอยากสร้างสิ่งที่ช่วยเหลือผู้คน']],
+  words:[['decide','ตัดสินใจ'],['interested in','สนใจ'],['solve problems','แก้ปัญหา']],
+  talk:[['What would you like to do after you finish Mathayom 6?','หลังจบ ม.6 เธออยากทำอะไร','I\'d like to study nursing because I want to take care of people.'],['Where do you see yourself in ten years?','อีกสิบปีเธอเห็นตัวเองเป็นอย่างไร','In ten years, I hope I\'ll be working as a nurse in a big hospital.']]}]}
+];
+DATA.push({lv:7,topics:[]});
+const LVN=l=>l===7?'University':'Mathayom '+l;
+const MORE={"1": [{"id": "m1-routine", "en": "My daily routine", "th": "กิจวัตรประจำวัน", "lines": [["Ben", "What time do you get up on school days?", "วันที่ไปโรงเรียน เธอตื่นกี่โมง"], ["Mai", "I get up at six o'clock. Then I take a shower and eat breakfast.", "ฉันตื่นหกโมง แล้วก็อาบน้ำและกินข้าวเช้า"], ["Ben", "How do you go to school?", "เธอไปโรงเรียนยังไง"], ["Mai", "My mum takes me on her motorbike.", "แม่ขี่มอเตอร์ไซค์ไปส่งฉัน"]], "words": [["get up", "ตื่นนอน"], ["take a shower", "อาบน้ำ"], ["breakfast", "อาหารเช้า"]], "talk": [["What time do you go to bed?", "เธอเข้านอนกี่โมง", "I go to bed at ten o'clock."], ["What do you do in the evening?", "ตอนเย็นเธอทำอะไร", "I do my homework and then I watch TV."]]}, {"id": "m1-canteen", "en": "At the canteen", "th": "ที่โรงอาหาร", "lines": [["Seller", "Hello! What would you like?", "สวัสดีจ้ะ จะเอาอะไรดี"], ["Ben", "Can I have chicken rice, please?", "ขอข้าวมันไก่หนึ่งจาน"], ["Seller", "Sure. Anything to drink?", "ได้เลย จะดื่มอะไรไหม"], ["Ben", "An orange juice, please. How much is it?", "ขอน้ำส้มหนึ่งแก้ว ทั้งหมดเท่าไหร่"]], "words": [["please", "ขอ (สุภาพ)"], ["how much", "เท่าไหร่"], ["drink", "เครื่องดื่ม"]], "talk": [["What do you usually eat at lunchtime?", "ตอนกลางวันเธอมักกินอะไร", "I usually eat noodles at the school canteen."], ["How much money do you bring to school?", "เธอเอาเงินไปโรงเรียนวันละเท่าไหร่", "I bring fifty baht every day."]]}], "2": [{"id": "m2-hobby", "en": "Free time and hobbies", "th": "เวลาว่างและงานอดิเรก", "lines": [["Tom", "What do you like doing in your free time?", "เวลาว่างเธอชอบทำอะไร"], ["Mook", "I like drawing and playing the guitar.", "ฉันชอบวาดรูปและเล่นกีตาร์"], ["Tom", "Cool! How long have you played the guitar?", "เจ๋ง! เธอเล่นกีตาร์มานานแค่ไหนแล้ว"], ["Mook", "For about two years. I learned from videos online.", "ประมาณสองปี ฉันเรียนจากวิดีโอออนไลน์"]], "words": [["free time", "เวลาว่าง"], ["drawing", "การวาดรูป"], ["online", "ออนไลน์"]], "talk": [["What do you like doing in your free time?", "เวลาว่างเธอชอบทำอะไร", "I like playing games and listening to music."], ["Is there a new hobby you want to try?", "มีงานอดิเรกใหม่ที่อยากลองไหม", "I want to try making Thai desserts."]]}, {"id": "m2-shop", "en": "Shopping for clothes", "th": "ซื้อเสื้อผ้า", "lines": [["Shopkeeper", "Hi there. Can I help you?", "สวัสดี ให้ช่วยอะไรไหม"], ["Mook", "Yes. Do you have this T-shirt in a smaller size?", "เสื้อยืดตัวนี้มีไซซ์เล็กกว่านี้ไหม"], ["Shopkeeper", "Yes, here you are. Would you like to try it on?", "มี นี่เลย อยากลองใส่ดูไหม"], ["Mook", "Yes, please. Where is the fitting room?", "อยากลอง ห้องลองเสื้ออยู่ที่ไหน"]], "words": [["size", "ขนาด / ไซซ์"], ["try on", "ลองใส่"], ["fitting room", "ห้องลองเสื้อ"]], "talk": [["Where do you like to go shopping?", "เธอชอบไปซื้อของที่ไหน", "I like going to the night market because things are cheap."], ["What did you buy the last time you went shopping?", "ครั้งล่าสุดที่ไปซื้อของ เธอซื้ออะไร", "I bought a new pair of shoes."]]}, {"id": "m2-weather", "en": "The weather", "th": "สภาพอากาศ", "lines": [["Tom", "It's so hot today!", "วันนี้ร้อนมากเลย"], ["Mook", "I know. I think it's going to rain this afternoon.", "ใช่ ฉันคิดว่าบ่ายนี้ฝนจะตก"], ["Tom", "Oh no, I didn't bring my umbrella.", "แย่แล้ว ฉันไม่ได้เอาร่มมา"], ["Mook", "Don't worry. We can share mine.", "ไม่ต้องห่วง ใช้ร่มของฉันด้วยกันได้"]], "words": [["rain", "ฝน / ฝนตก"], ["umbrella", "ร่ม"], ["share", "แบ่งกัน"]], "talk": [["What's the weather like today?", "วันนี้อากาศเป็นอย่างไร", "It's sunny and very hot today."], ["Which season do you like best? Why?", "เธอชอบฤดูไหนที่สุด เพราะอะไร", "I like the cool season because I can wear a jacket."]]}], "3": [{"id": "m3-sports", "en": "Sports day", "th": "งานกีฬาสี", "lines": [["Ben", "Are you taking part in sports day next week?", "สัปดาห์หน้าเธอจะลงแข่งกีฬาสีไหม"], ["Mai", "Yes, I'm running in the relay race for the blue team.", "ลง ฉันวิ่งผลัดให้สีฟ้า"], ["Ben", "Wow, you must be really fast!", "ว้าว เธอต้องวิ่งเร็วมากแน่ๆ"], ["Mai", "Not really, but I practise every evening. I don't want to drop the baton!", "ไม่หรอก แต่ฉันซ้อมทุกเย็น ไม่อยากทำไม้ผลัดหล่น"]], "words": [["take part", "เข้าร่วม"], ["relay race", "วิ่งผลัด"], ["practise", "ฝึกซ้อม"]], "talk": [["Which sport are you good at?", "เธอเก่งกีฬาอะไร", "I'm good at volleyball because I'm tall."], ["What do you like about sports day?", "เธอชอบอะไรในงานกีฬาสี", "I like cheering and dancing with my friends."]]}, {"id": "m3-sick", "en": "At the nurse's room", "th": "ที่ห้องพยาบาล", "lines": [["Nurse", "What's the matter? You don't look well.", "เป็นอะไร ดูไม่ค่อยสบายนะ"], ["Tom", "I have a headache and I feel a bit hot.", "ปวดหัวและรู้สึกตัวร้อนนิดหน่อย"], ["Nurse", "Let me check your temperature. Lie down here for a while.", "ขอวัดไข้หน่อย นอนพักตรงนี้สักครู่"], ["Tom", "Thank you. Should I call my parents?", "ขอบคุณ ควรโทรหาพ่อแม่ไหม"]], "words": [["headache", "ปวดหัว"], ["temperature", "อุณหภูมิ / ไข้"], ["lie down", "นอนลง"]], "talk": [["What do you do when you have a cold?", "เวลาเป็นหวัดเธอทำอย่างไร", "I drink warm water and get a lot of rest."], ["When was the last time you were sick?", "ครั้งล่าสุดที่เธอป่วยคือเมื่อไหร่", "I was sick last month. I had a fever for two days."]]}], "4": [{"id": "m4-plans", "en": "Making plans with a friend", "th": "นัดเพื่อนไปเที่ยว", "lines": [["Mook", "Hey, are you free on Saturday afternoon?", "เฮ้ บ่ายวันเสาร์ว่างไหม"], ["Ben", "I think so. What did you have in mind?", "น่าจะว่าง คิดจะทำอะไรเหรอ"], ["Mook", "There's a new film at the cinema. Do you want to come?", "มีหนังใหม่เข้าโรง อยากไปด้วยกันไหม"], ["Ben", "Sounds great. Let's meet outside the mall at two.", "ฟังดูดีมาก เจอกันหน้าห้างตอนบ่ายสองนะ"]], "words": [["free", "ว่าง"], ["have in mind", "คิดไว้"], ["let's meet", "มาเจอกัน"]], "talk": [["Invite me to do something with you this weekend.", "ชวนฉันไปทำอะไรด้วยกันสุดสัปดาห์นี้", "Do you want to play badminton with me on Sunday morning?"], ["I want to go to the beach with you, but you are busy. Say no politely.", "ฉันชวนไปทะเล แต่เธอไม่ว่าง ปฏิเสธอย่างสุภาพ", "Sorry, I can't this time. I have to help my parents. Maybe next weekend?"]]}, {"id": "m4-phones", "en": "Phones and social media", "th": "โทรศัพท์และโซเชียลมีเดีย", "lines": [["Tom", "How many hours a day do you spend on your phone?", "วันหนึ่งเธอใช้โทรศัพท์กี่ชั่วโมง"], ["Mai", "Probably too many! I mostly watch short videos.", "น่าจะเยอะเกินไป ส่วนใหญ่ดูคลิปสั้น"], ["Tom", "Me too. Sometimes I can't stop scrolling at night.", "ฉันก็เหมือนกัน บางทีกลางคืนเลื่อนจอจนหยุดไม่ได้"], ["Mai", "Maybe we should leave our phones outside the bedroom.", "บางทีเราควรวางโทรศัพท์ไว้นอกห้องนอน"]], "words": [["spend time", "ใช้เวลา"], ["scroll", "เลื่อนหน้าจอ"], ["probably", "น่าจะ"]], "talk": [["Which app do you use most? Why?", "เธอใช้แอปไหนมากที่สุด เพราะอะไร", "I use a music app most because I listen to songs all day."], ["Do you think teenagers use their phones too much?", "คิดว่าวัยรุ่นใช้โทรศัพท์มากเกินไปไหม", "Yes, I think so, because many people stay up late watching videos."]]}, {"id": "m4-cafe", "en": "Ordering at a café", "th": "สั่งเครื่องดื่มที่ร้านกาแฟ", "lines": [["Waiter", "Hi, are you ready to order?", "สวัสดี พร้อมสั่งหรือยัง"], ["Mook", "Yes. Could I get an iced Thai tea with less sugar?", "พร้อมแล้ว ขอชาไทยเย็นหวานน้อย"], ["Waiter", "Sure. Would you like anything to eat?", "ได้เลย รับอะไรทานด้วยไหม"], ["Mook", "A slice of chocolate cake, please. Can I pay by QR code?", "ขอเค้กช็อกโกแลตหนึ่งชิ้น จ่ายด้วยคิวอาร์โค้ดได้ไหม"]], "words": [["order", "สั่ง (อาหาร)"], ["less sugar", "หวานน้อย"], ["pay", "จ่ายเงิน"]], "talk": [["Hi, what can I get for you?", "สวัสดี รับอะไรดี", "Can I have a mango smoothie, please? A large one with no sugar."], ["Tell me about a café or restaurant you like.", "เล่าเกี่ยวกับร้านกาแฟหรือร้านอาหารที่เธอชอบ", "There's a small café near my school. It's quiet and the cakes are delicious."]]}], "5": [{"id": "m5-env", "en": "Saving the environment", "th": "รักษ์สิ่งแวดล้อม", "lines": [["Ben", "Did you see all the plastic on the beach last weekend?", "เห็นขยะพลาสติกเต็มชายหาดเมื่อสุดสัปดาห์ที่แล้วไหม"], ["Mai", "Yes, it was terrible. Our class is planning a beach clean-up.", "เห็น แย่มากเลย ห้องเรากำลังวางแผนเก็บขยะชายหาด"], ["Ben", "Count me in. We should also stop using so many plastic bags.", "นับฉันด้วยคน เราควรเลิกใช้ถุงพลาสติกเยอะๆ ด้วย"], ["Mai", "Exactly. I always carry a cloth bag now.", "ใช่เลย ตอนนี้ฉันพกถุงผ้าตลอด"]], "words": [["plastic", "พลาสติก"], ["clean-up", "การเก็บขยะ"], ["count me in", "นับฉันด้วย"]], "talk": [["What can students do to help the environment?", "นักเรียนทำอะไรเพื่อช่วยสิ่งแวดล้อมได้บ้าง", "Students can recycle and bring their own water bottles to school."], ["Which environmental problem worries you most?", "ปัญหาสิ่งแวดล้อมเรื่องไหนที่เธอกังวลที่สุด", "Air pollution worries me most, especially the dust in the dry season."]]}, {"id": "m5-job", "en": "A part-time job", "th": "งานพาร์ทไทม์", "lines": [["Manager", "So, why do you want to work here?", "ทำไมถึงอยากทำงานที่นี่"], ["Tom", "I'd like to earn some money and get experience working with people.", "อยากหาเงินและได้ประสบการณ์ทำงานกับผู้คน"], ["Manager", "Can you work at weekends?", "ทำงานวันเสาร์อาทิตย์ได้ไหม"], ["Tom", "Yes, I'm available on Saturdays and Sundays from nine to five.", "ได้ ว่างวันเสาร์และอาทิตย์ตั้งแต่เก้าโมงถึงห้าโมงเย็น"]], "words": [["earn", "หาเงิน / ได้รับ"], ["experience", "ประสบการณ์"], ["available", "ว่าง / พร้อม"]], "talk": [["What part-time job would you like to do? Why?", "เธออยากทำงานพาร์ทไทม์อะไร เพราะอะไร", "I'd like to work in a bookshop because I love reading."], ["What are your strengths?", "จุดแข็งของเธอคืออะไร", "I'm hard-working and I'm good at talking to customers."]]}], "6": [{"id": "m6-interview", "en": "University interview", "th": "สัมภาษณ์เข้ามหาวิทยาลัย", "lines": [["Interviewer", "Please tell me a little about yourself.", "ช่วยเล่าเกี่ยวกับตัวเองให้ฟังหน่อย"], ["Mai", "I'm a Mathayom 6 student from Phitsanulok, and I'm passionate about biology.", "ฉันเป็นนักเรียน ม.6 จากพิษณุโลก และหลงใหลวิชาชีววิทยา"], ["Interviewer", "Why did you choose this faculty?", "ทำไมถึงเลือกคณะนี้"], ["Mai", "Because I want to become a doctor and work in my hometown.", "เพราะอยากเป็นหมอและกลับไปทำงานที่บ้านเกิด"]], "words": [["passionate", "หลงใหล"], ["faculty", "คณะ"], ["hometown", "บ้านเกิด"]], "talk": [["Please tell me a little about yourself.", "ช่วยเล่าเกี่ยวกับตัวเองให้ฟังหน่อย", "I'm eighteen and I live in Nakhon Ratchasima. I enjoy playing music and helping my community."], ["Tell me about a challenge you have overcome.", "เล่าถึงอุปสรรคที่เธอเคยผ่านมาได้", "I used to be very shy, so I joined the debate club to build my confidence."]]}, {"id": "m6-tech", "en": "Technology and AI", "th": "เทคโนโลยีและ AI", "lines": [["Ben", "Do you use AI to help with your homework?", "เธอใช้ AI ช่วยทำการบ้านไหม"], ["Tom", "Sometimes, to explain things I don't understand. But I write the answers myself.", "บางครั้ง เพื่ออธิบายเรื่องที่ไม่เข้าใจ แต่คำตอบฉันเขียนเอง"], ["Ben", "That's smart. Some people just copy everything.", "ฉลาดดี บางคนก็ลอกทั้งหมดเลย"], ["Tom", "Then they don't learn anything. It's a tool, not a shortcut.", "แบบนั้นก็ไม่ได้เรียนรู้อะไรเลย มันเป็นเครื่องมือ ไม่ใช่ทางลัด"]], "words": [["understand", "เข้าใจ"], ["copy", "ลอก"], ["shortcut", "ทางลัด"]], "talk": [["How has technology changed the way you study?", "เทคโนโลยีเปลี่ยนวิธีเรียนของเธออย่างไร", "I can watch lessons online and review them as many times as I need."], ["Do you think AI will change jobs in the future?", "คิดว่า AI จะเปลี่ยนแปลงอาชีพในอนาคตไหม", "Yes, some jobs will disappear, but new jobs will appear too."]]}, {"id": "m6-goodbye", "en": "Graduation and goodbyes", "th": "เรียนจบและการลาจาก", "lines": [["Mai", "I can't believe we're graduating next month.", "ไม่อยากเชื่อเลยว่าเดือนหน้าเราจะจบแล้ว"], ["Mook", "Me neither. I'm going to miss everyone so much.", "ฉันก็เหมือนกัน จะคิดถึงทุกคนมากๆ"], ["Mai", "Let's promise to keep in touch, even if we go to different universities.", "สัญญากันนะว่าจะติดต่อกันเสมอ ถึงจะไปเรียนคนละมหาวิทยาลัย"], ["Mook", "Of course. And let's have a class reunion every year!", "แน่นอน แล้วมาเลี้ยงรุ่นกันทุกปีนะ"]], "words": [["graduate", "เรียนจบ"], ["keep in touch", "ติดต่อกัน"], ["reunion", "งานเลี้ยงรุ่น"]], "talk": [["What will you miss most about school?", "เธอจะคิดถึงอะไรที่โรงเรียนมากที่สุด", "I'll miss my friends and eating lunch together every day."], ["What advice would you give a new Mathayom 1 student?", "เธอจะแนะนำอะไรให้น้อง ม.1", "Don't be shy, join a club, and ask your teachers when you don't understand."]]}]};
+for(const k in MORE){const L=DATA.find(d=>d.lv===+k);if(L)L.topics.push(...MORE[k])}
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- sound effects (made in the browser, no files) ---------- */
+let AC=null;
+function ac(){if(store.sound===false)return null;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume()}catch(e){AC=null}return AC}
+function tone(f,t0,dur,{type='sine',vol=.18,to=null}={}){const c=ac();if(!c)return;const o=c.createOscillator(),g=c.createGain(),t=c.currentTime+t0;o.type=type;o.frequency.setValueAtTime(f,t);if(to)o.frequency.exponentialRampToValueAtTime(to,t+dur);g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.01);g.gain.exponentialRampToValueAtTime(0.0001,t+dur);o.connect(g).connect(c.destination);o.start(t);o.stop(t+dur+.02)}
+const SFX={
+  tap(){tone(660,0,.07,{to:420,vol:.12})},
+  tab(){tone(520,0,.06,{vol:.1});tone(780,.05,.08,{vol:.1})},
+  next(){tone(440,0,.08,{type:'triangle',vol:.14,to:660});tone(880,.07,.1,{type:'triangle',vol:.12})},
+  coin(){tone(988,0,.08,{type:'square',vol:.06});tone(1319,.08,.22,{type:'square',vol:.06})},
+  great(){[523,659,784,1047].forEach((f,i)=>tone(f,i*.09,.22,{type:'triangle',vol:.16}))},
+  good(){[523,659].forEach((f,i)=>tone(f,i*.1,.2,{type:'triangle',vol:.15}))},
+  retry(){tone(392,0,.18,{type:'triangle',vol:.13,to:330});tone(330,.16,.24,{type:'triangle',vol:.12,to:262})},
+  level(){[523,659,784,659,784,1047].forEach((f,i)=>tone(f,i*.11,i===5?.5:.16,{type:'square',vol:.07}))}
+};
+function sfx(n){try{SFX[n]&&SFX[n]()}catch(e){}}
+let store={};
+try{store=JSON.parse(localStorage.getItem('speakup-v1')||'{}')||{}}catch(e){store={}}
+store.level=store.level||1;store.ls=store.ls||{};store.words=store.words||[];store.days=store.days||[];store.lines=store.lines||0;
+const save=()=>{try{localStorage.setItem('speakup-v1',JSON.stringify(store))}catch(e){}};
+store.xp=store.xp||0;
+const RANKS=[[0,'Rookie','มือใหม่'],[100,'Talker','นักคุย'],[300,'Speaker','นักพูด'],[600,'Star','ดาวเด่น'],[1000,'Legend','ตำนาน']];
+function rank(){let k=0;RANKS.forEach((r,i)=>{if(store.xp>=r[0])k=i});const n=RANKS[k+1];return{name:RANKS[k][1],th:RANKS[k][2],lo:RANKS[k][0],hi:n?n[0]:0}}
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function toast(t){const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),1500)}
+function addXP(n,delay=0){const before=rank().name;store.xp+=n;save();setTimeout(()=>{toast('+'+n+' XP');sfx('coin')},delay);const R=rank();if(R.name!==before)setTimeout(()=>{toast('Level up! '+R.name);sfx('level');confetti()},delay+900)}
+function countUp(el,to){if(calm){el.textContent=to+'%';return}const t0=performance.now();const f=now=>{const k=Math.min(1,(now-t0)/700);el.textContent=Math.round(to*(1-(1-k)**3))+'%';if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+function confetti(){if(calm)return;const C=['#ff4f9a','#c6ff3d','#ffcc2e','#3a3af0','#5be39a'];for(let i=0;i<48;i++){const e=document.createElement('i');e.className='cf';e.style.cssText=`--x:${Math.random()*100}vw;--c:${C[i%5]};--d:${1.1+Math.random()*1.1}s;--dx:${(Math.random()-.5)*160}px;--r:${(Math.random()-.5)*900}deg;animation-delay:${Math.random()*.25}s`;document.body.appendChild(e);setTimeout(()=>e.remove(),2700)}}
+const AVC={Sam:'#ff4f9a',Nok:'#ffcc2e',Tourist:'#c6ff3d',Mai:'#5be39a',Ben:'#8d8dff',Mook:'#ff9f43',Tom:'#4fd1ff',Seller:'#ffcc2e',Shopkeeper:'#c6ff3d',Nurse:'#ffffff',Waiter:'#ff9f43',Manager:'#4fd1ff',Interviewer:'#c6ff3d'};
+const PAL=['#ff4f9a','#ffcc2e','#c6ff3d','#5be39a','#8d8dff','#ff9f43','#4fd1ff'];
+const avc=n=>AVC[n]||PAL[[...n].reduce((a,c)=>a+c.charCodeAt(0),0)%PAL.length];
+const av=n=>`<svg class="av" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="${avc(n)}" stroke="currentColor" stroke-width="3"/><path d="M5 16q4-13 15-13t15 13q-6-5-15-5t-15 5z" fill="#1a1338"/><circle cx="14" cy="20" r="2.5" fill="#1a1338"/><circle cx="26" cy="20" r="2.5" fill="#1a1338"/><path d="M13 26q7 6 14 0" stroke="#1a1338" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>`;
+const dkey=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+function streak(){let n=0;const d=new Date();if(!store.days.includes(dkey(d)))d.setDate(d.getDate()-1);while(store.days.includes(dkey(d))){n++;d.setDate(d.getDate()-1)}return n}
+function practised(){const k=dkey(new Date());if(!store.days.includes(k))store.days.push(k);store.days=store.days.slice(-60);store.lines++;save()}
+const topicPct=t=>{const a=store.ls[t.id]||[];let s=0;for(let i=0;i<t.lines.length;i++)s+=a[i]||0;return Math.round(s/t.lines.length)};
+
+/* ---------- voice out ---------- */
+let tts=null,slow=false;
+/* Two voices: the first speaker in a conversation gets the female voice, the second the male voice. */
+const VOICES=['buttery','airy','glassy','rounded'];
+const CV=()=>[store.fv||'rounded',store.mv||'buttery'];
+const FEM=/female|samantha|karen|zira|susan|victoria|moira|tessa|fiona|serena|allison|\bava\b|jenny|aria|libby|sonia|natasha|catherine|kate|google us english/i;
+const MALE=/\bmale|daniel|alex\b|david|fred|\bmark\b|george|guy|ryan|thomas|arthur|oliver|aaron|rishi|google uk english male/i;
+function slotFor(text,who){
+  const L=cur&&cur.t?cur.t.lines:[];if(!who){const f=L.find(l=>l[1]===text);who=f&&f[0]}
+  if(!who)return 0;const names=[...new Set(L.map(l=>l[0]))];const k=names.indexOf(who);return k<0?0:k%2;
+}
+function say(text,who){
+  const slot=slotFor(text,who);
+  if(tts){return tts.speak(text,{language:'en',voice:CV()[slot],rate:slow?0.75:1}).catch(e=>{if(e&&e.code==='not_granted')tts=null;if(!e||e.code!=='viewer_stopped')return synth(text,slot)})}
+  return synth(text,slot);
+}
+function pickVoice(slot){
+  const en=speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang));
+  const pref=en.filter(v=>/^en[-_](US|GB)/i.test(v.lang)).concat(en);
+  const want=slot===0?pref.find(v=>FEM.test(v.name)&&!/\bmale/i.test(v.name.replace(/female/i,''))):pref.find(v=>MALE.test(v.name)&&!FEM.test(v.name));
+  return {v:want||pref[0]||null,found:!!want};
+}
+function synth(text,slot=0){
+  return new Promise(res=>{
+    if(!('speechSynthesis' in window))return res();
+    speechSynthesis.cancel();
+    const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=slow?0.7:0.95;
+    const p=pickVoice(slot);if(p.v)u.voice=p.v;
+    if(!p.found)u.pitch=slot===0?1.3:0.85;
+    u.onend=u.onerror=()=>res();speechSynthesis.speak(u);
+  });
+}
+
+/* ---------- voice in ---------- */
+const inFrame=(()=>{try{return window.self!==window.top}catch(e){return true}})();
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+let dict=null,session=null;
+let mode=(!inFrame&&SR)?'native':'type';
+const canRecord=!inFrame&&!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&window.MediaRecorder);
+function modeNote(){
+  if(mode==='native')return canRecord?'Tap the mic, speak, then tap again. Your voice is recorded on this phone so you can replay it.':'Tap the mic, speak, then tap again.';
+  if(mode==='dict')return 'Tap the mic, speak, then tap again. In this preview the app checks your words; voice replay works in the full app.';
+  return 'Speech input is not available in this browser, so type what you would say. Try Chrome for the microphone.';
+}
+function startListening(ui){
+  if(mode==='dict'){
+    const s={kind:'dict',finals:[],part:'',done:false,
+      partial(t){this.part=t;ui.partial([...this.finals,t].join(' '))},
+      final(t){this.finals.push(t);this.part='';ui.partial(this.finals.join(' '))},
+      async stop(){try{await dict.stop()}catch(e){}this.finish()},
+      finish(){if(this.done)return;this.done=true;if(session===this)session=null;ui.done([...this.finals,this.part].join(' ').trim(),null)}};
+    session=s;
+    dict.start().catch(e=>{const c=String((e&&(e.code||e.message))||e);if(c.includes('not_granted')){mode='type'}s.done=true;session=null;ui.fail(c.includes('not_granted')?'Microphone was not allowed. You can type instead.':'Could not start the microphone. Try again.')});
+    return;
+  }
+  const rec=new SR();rec.lang='en-US';rec.interimResults=true;rec.continuous=!!ui.long;rec.maxAlternatives=1;
+  let text='',mr=null,chunks=[],stream=null,ended=false;
+  const s={kind:'native',stop(){try{rec.stop()}catch(e){}}};
+  session=s;
+  rec.onresult=e=>{text=Array.from(e.results).map(r=>r[0].transcript).join(' ');ui.partial(text)};
+  rec.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed'){mode='type';ui.fail('Microphone was not allowed. You can type instead.')}};
+  rec.onend=()=>{
+    if(ended)return;ended=true;if(session===s)session=null;
+    const fin=url=>{if(stream)stream.getTracks().forEach(t=>t.stop());ui.done(text.trim(),url)};
+    if(mr&&mr.state!=='inactive'){mr.onstop=()=>fin(chunks.length?URL.createObjectURL(new Blob(chunks,{type:mr.mimeType||'audio/webm'})):null);mr.stop()}else fin(null);
+  };
+  try{rec.start()}catch(e){session=null;ui.fail('Could not start the microphone. Try again.');return}
+  if(canRecord)navigator.mediaDevices.getUserMedia({audio:true}).then(st=>{stream=st;if(ended){st.getTracks().forEach(t=>t.stop());return}mr=new MediaRecorder(st);mr.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};mr.start()}).catch(()=>{});
+}
+
+/* ---------- checking words ---------- */
+const NUM={0:'zero',1:'one',2:'two',3:'three',4:'four',5:'five',6:'six',7:'seven',8:'eight',9:'nine',10:'ten',11:'eleven',12:'twelve',13:'thirteen',14:'fourteen',15:'fifteen',16:'sixteen',17:'seventeen',18:'eighteen',19:'nineteen',20:'twenty',30:'thirty'};
+const SAME={mom:'mum',favorite:'favourite',math:'maths',ok:'okay'};
+const EXP={"i'm":'i am',"it's":'it is',"what's":'what is',"that's":'that is',"he's":'he is',"she's":'she is',"you're":'you are',"we're":'we are',"they're":'they are',"i'll":'i will',"i'd":'i would',"don't":'do not',"can't":'can not',cannot:'can not'};
+function toks(w){w=w.toLowerCase().replace(/[’`]/g,"'").replace(/[^a-z0-9']/g,'');if(!w)return[];if(NUM[w])w=NUM[w];w=SAME[w]||w;return (EXP[w]||w).split(' ')}
+function check(target,heard){
+  const words=target.split(/\s+/);const T=[];words.forEach((w,i)=>toks(w).forEach(t=>T.push([t,i])));
+  const H=heard.replace(/-/g,' ').split(/\s+/).flatMap(toks);
+  const n=T.length,m=H.length,L=Array.from({length:n+1},()=>new Array(m+1).fill(0));
+  for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)L[i][j]=T[i][0]===H[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
+  const hit=new Array(n).fill(false);let i=0,j=0;
+  while(i<n&&j<m){if(T[i][0]===H[j]){hit[i]=true;i++;j++}else if(L[i+1][j]>=L[i][j+1])i++;else j++}
+  const okW=words.map((w,k)=>T.every((t,x)=>t[1]!==k||hit[x]));
+  return {words,okW,score:Math.round(100*hit.filter(Boolean).length/Math.max(1,n))};
+}
+function tipFor(w){
+  w=w.toLowerCase().replace(/[^a-z']/g,'');
+  if(w.includes('th'))return 'Put your tongue lightly between your teeth for "th". แลบลิ้นเล็กน้อยระหว่างฟัน';
+  if(w.includes('v'))return 'Top teeth touch your bottom lip for "v", not "w". ฟันบนแตะริมฝีปากล่าง';
+  if(/ed$/.test(w)&&w.length>3)return 'Say the "-ed" ending clearly. ออกเสียงท้าย -ed ให้ได้ยิน';
+  if(/[^s]s$/.test(w)&&w.length>3)return 'Say the "s" at the end. ออกเสียง s ท้ายคำให้ชัด';
+  if(/sh|ch/.test(w))return 'Keep "sh" soft and "ch" short. แยกเสียง sh กับ ch';
+  if(w.includes('r')&&w.includes('l'))return 'Make "r" and "l" different. แยกเสียง r กับ l ให้ชัด';
+  if(/[kptdgbfzl]$/.test(w))return 'Do not drop the last sound. อย่าลืมเสียงพยัญชนะท้ายคำ';
+  return 'Say it slowly, then listen again. พูดช้าๆ แล้วฟังอีกครั้ง';
+}
+function addWords(list,tid){for(const w of list){const c=w.toLowerCase().replace(/[^a-z']/g,'');if(c.length<3||store.words.some(x=>x.w===c))continue;store.words.unshift({w:c,t:tid})}store.words=store.words.slice(0,30);save()}
+
+/* ---------- home ---------- */
+function renderHome(){
+  $('#levels').innerHTML=DATA.map(d=>`<button class="lv" data-lv="${d.lv}" aria-pressed="${d.lv===store.level}"><b>${d.lv===7?'Uni':'M'+d.lv}</b><small class="th">${d.lv===7?'มหาลัย':'ม.'+d.lv}</small></button>`).join('');
+  $('#lvName').textContent=LVN(store.level);$('#total').textContent=DATA.reduce((n,d)=>n+d.topics.length,0);$('#lvCount').textContent=DATA.find(d=>d.lv===store.level).topics.length+' conversations';
+  const L=DATA.find(d=>d.lv===store.level);
+  $('#sStreak').textContent=streak();const R=rank();$('#rank').textContent=R.name+' · '+R.th;$('#xpTxt').textContent=R.hi?store.xp+' / '+R.hi+' XP':store.xp+' XP';requestAnimationFrame(()=>{$('#xpFill').style.width=(R.hi?Math.min(100,100*(store.xp-R.lo)/(R.hi-R.lo)):100)+'%'});$('#sLines').textContent=store.lines;$('#sWords').textContent=store.words.length;
+  $('#review').innerHTML=store.words.length?store.words.map((x,k)=>`<span class="chip"><button class="chip" style="padding:0;min-height:0;background:none" data-say="${esc(x.w)}">${esc(x.w)}</button><button class="chip x" data-rm="${k}" aria-label="Remove ${esc(x.w)}">×</button></span>`).join(''):'<p class="empty">Words you find hard will appear here. Tap a word to hear it.</p>';
+  renderTopics();
+}
+let quiet=false;
+function renderTopics(){
+  const L=DATA.find(d=>d.lv===store.level),q=$('#q').value.trim().toLowerCase();
+  const list=L.topics.filter(t=>!q||(t.en+' '+t.th).toLowerCase().includes(q));
+  let i=0;
+  $('#topics').innerHTML=THEMES.map(th=>{const ts=list.filter(t=>(t.theme||THEME_OF[t.id]||'life')===th[0]);if(!ts.length)return '';return `<details class="grp" ${q||list.length<=12||th[0]===openTheme?'open':''}><summary class="theme">${esc(th[1])} <span class="th">${esc(th[2])}</span> <small>${ts.length}</small></summary>`+ts.map((t,j)=>{const p=topicPct(t);i++;return `<button class="topic" data-t="${t.id}" style="--i:${Math.min(j,10)};${quiet?'animation:none;':''}--c:${th[3]}"><h3>${esc(t.en)}</h3><span class="pct">${p}%</span><span class="th">${esc(t.th)}</span><span class="meter"><i style="width:${p}%"></i></span></button>`}).join('')+'</details>'}).join('')||'<p class="empty">No topics match. ไม่พบหัวข้อ</p>';
+}
+
+/* ---------- lesson ---------- */
+let cur={t:null,lv:1,tab:'listen',line:0,q:0};
+let openTheme=null,lastTopic=null;
+const themeOf=t=>t.theme||THEME_OF[t.id]||'life';
+function siblings(){const L=DATA.find(d=>d.lv===cur.lv);return L?L.topics.filter(t=>themeOf(t)===themeOf(cur.t)):[]}
+function nextTopic(){const s=siblings(),i=s.indexOf(cur.t);return i>=0&&i<s.length-1?s[i+1]:null}
+function goNext(){const n=nextTopic();if(session)session.stop();if(n)openTopic(n.id);else goHome()}
+function openTopic(id){
+  for(const d of DATA)for(const t of d.topics)if(t.id===id){cur={t,lv:d.lv,tab:'listen',line:0,q:0}}
+  $('#home').hidden=true;$('#lesson').hidden=false;$('#tTitle').textContent=cur.t.en;$('#tThai').textContent=cur.t.th;
+  const sb=siblings(),k=sb.indexOf(cur.t);$('#tPos').textContent=k>=0?(k+1)+' / '+sb.length:'';$('#nextC').hidden=!nextTopic();
+  renderLesson();window.scrollTo(0,0);
+}
+function goHome(){if(session)session.stop();if(cur.t){openTheme=themeOf(cur.t);lastTopic=cur.t.id}$('#lesson').hidden=true;$('#home').hidden=false;quiet=true;renderHome();quiet=false;
+  const el=lastTopic&&document.querySelector('.topic[data-t="'+lastTopic+'"]');if(el){el.scrollIntoView({block:'center'});el.focus({preventScroll:true})}}
+function renderLesson(){
+  document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===cur.tab));
+  ({listen:paneListen,repeat:paneRepeat,talk:paneTalk})[cur.tab]();
+}
+let showThai=true;
+function paneListen(){
+  const t=cur.t;
+  $('#pane').innerHTML=`<div class="tools"><button class="btn main" id="playAll">Play all</button><button class="btn" id="slow" aria-pressed="${slow}">Slow</button><button class="btn" id="thaiT" aria-pressed="${showThai}">Thai</button></div>
+  <div class="chat">${t.lines.map((l,i)=>`<div class="row ${i%2?'me':''}" style="--i:${i}">${av(l[0])}<button class="bub" data-line="${i}"><small>${esc(l[0])}</small>${esc(l[1])}<span class="th" ${showThai?'':'hidden'}>${esc(l[2])}</span></button></div>`).join('')}</div>
+  <h2 class="sec">Key words</h2><div class="words">${t.words.map(w=>`<button class="chip" data-say="${esc(w[0])}">${esc(w[0])} <span class="th">${esc(w[1])}</span></button>`).join('')}</div>
+  <div class="tools"><button class="btn main" data-go="repeat">Next: repeat the lines</button></div>
+  <p class="note">Tap any bubble to hear it.</p>`;
+}
+async function playAll(){
+  const bs=[...document.querySelectorAll('.bub')];
+  for(let i=0;i<cur.t.lines.length;i++){if(cur.tab!=='listen'||!bs[i].isConnected)return;bs.forEach(b=>b.classList.remove('on'));bs[i].classList.add('on');await say(cur.t.lines[i][1],cur.t.lines[i][0])}
+  bs.forEach(b=>b.classList.remove('on'));
+}
+function micBlock(){
+  return mode==='type'?`<div class="typebox"><textarea id="typed" rows="2" placeholder="Type what you would say"></textarea><button class="btn main" id="typedGo">Check</button></div><p class="note">${esc(modeNote())}</p>`
+  :`<div class="microw"><button class="mic" id="mic" aria-label="Start speaking">${MIC}</button><div class="eq" id="eq" hidden><i></i><i></i><i></i><i></i><i></i></div><div class="heard" id="heard" aria-live="polite"></div></div><p class="note">${esc(modeNote())}</p>`;
+}
+function paneRepeat(){
+  const t=cur.t,l=t.lines[cur.line];
+  $('#pane').innerHTML=`<div class="card"><div class="lbl">Line ${cur.line+1} of ${t.lines.length} · ${esc(l[0])}</div><div class="say" id="sayLine">${esc(l[1])}</div><div class="th lbl">${esc(l[2])}</div>
+  <div class="tools"><button class="btn" data-say="${esc(l[1])}">Hear it</button><button class="btn" id="slow" aria-pressed="${slow}">Slow</button></div>
+  ${micBlock()}<div id="result"></div></div>`;
+  bindSpeak(false,(text,url)=>showRepeat(text,url));
+}
+function bindSpeak(long,onDone){
+  const go=$('#typedGo');
+  if(go){go.onclick=()=>{const v=$('#typed').value.trim();if(v)onDone(v,null)};return}
+  const mic=$('#mic'),heard=$('#heard');
+  mic.onclick=()=>{
+    if(session){mic.disabled=true;session.stop();return}
+    if(window.speechSynthesis)window.speechSynthesis.cancel();
+    $('#result').innerHTML='';heard.textContent='Listening...';mic.classList.add('live');mic.innerHTML=STOP;$('#eq').hidden=false;mic.setAttribute('aria-label','Stop');
+    const reset=()=>{$('#eq').hidden=true;mic.disabled=false;mic.classList.remove('live');mic.innerHTML=MIC;mic.setAttribute('aria-label','Start speaking')};
+    startListening({long,partial:t=>{heard.textContent=t||'Listening...'},
+      done:(t,url)=>{reset();heard.textContent='';if(!t){heard.textContent='I did not hear anything. Tap the mic and try again.';return}onDone(t,url)},
+      fail:msg=>{reset();heard.textContent=msg;if(mode==='type')setTimeout(renderLesson,1600)}});
+  };
+}
+function showRepeat(text,url){
+  const l=cur.t.lines[cur.line],r=check(l[1],text);
+  const a=store.ls[cur.t.id]=store.ls[cur.t.id]||[];a[cur.line]=Math.max(a[cur.line]||0,r.score);
+  const missed=r.words.filter((w,k)=>!r.okW[k]);addWords(missed,cur.t.id);practised();
+  $('#sayLine').innerHTML=r.words.map((w,k)=>`<span class="w ${r.okW[k]?'ok':'no'}">${esc(w)}</span>`).join(' ');
+  const msg=r.score>=90?['Excellent!','เยี่ยมมาก!']:r.score>=70?['Good. Fix the pink words.','ดีแล้ว ลองแก้คำสีชมพู']:['Let\'s try again, slowly.','ลองใหม่อีกครั้งช้าๆ'];
+  const last=cur.line>=cur.t.lines.length-1;
+  $('#result').innerHTML=`<div class="res"><div class="score"><b id="sc" class="${r.score>=90?'':r.score>=70?'mid':'low'}">0%</b><span>${msg[0]} <span class="th">${msg[1]}</span></span></div>
+  <div class="lbl" style="margin-top:8px">The app heard</div><div id="heardTxt"></div>
+  ${url?`<div class="tools"><button class="btn" id="mine">Play my voice</button><button class="btn" data-say="${esc(l[1])}">Play the model</button></div>`:''}
+  ${missed.slice(0,3).map(w=>`<div class="tip"><button data-say="${esc(w.replace(/[^A-Za-z' ]/g,''))}">${esc(w.replace(/[^A-Za-z' ]/g,''))}</button><span>${esc(tipFor(w))}</span></div>`).join('')}
+  <div class="tools"><button class="btn" id="again">Try again</button><button class="btn main" id="next">${last?'Next: talk':'Next line'}</button></div></div>`;
+  $('#heardTxt').textContent='"'+text+'"';countUp($('#sc'),r.score);sfx(r.score>=90?'great':r.score>=70?'good':'retry');addXP(Math.max(2,Math.round(r.score/10)),600);if(r.score>=90)confetti();
+  if(url){const au=new Audio(url);$('#mine').onclick=()=>{au.currentTime=0;au.play().catch(()=>{})}}
+  $('#again').onclick=()=>paneRepeat();
+  $('#next').onclick=()=>{if(last){cur.tab='talk';cur.q=0}else cur.line++;renderLesson()};
+}
+let sample=null;
+function paneTalk(){
+  const q=cur.t.talk[cur.q];
+  $('#pane').innerHTML=`<div class="card"><div class="lbl">Question ${cur.q+1} of ${cur.t.talk.length} · answer in your own words</div>
+  <div class="chat"><div class="row">${av(cur.t.lines[0][0])}<div class="bub"><small>${esc(cur.t.lines[0][0])}</small>${esc(q[0])}<span class="th">${esc(q[1])}</span></div></div></div>
+  <div class="tools"><button class="btn" data-say="${esc(q[0])}">Hear the question</button></div>
+  ${micBlock()}<div id="result"></div></div>`;
+  bindSpeak(true,(text,url)=>showTalk(text,url));
+}
+function showTalk(text,url){
+  const q=cur.t.talk[cur.q];practised();sfx('good');addXP(15,400);
+  const last=cur.q>=cur.t.talk.length-1;
+  $('#result').innerHTML=`<div class="res"><div class="lbl">The app heard (fix it if it heard you wrong)</div><textarea id="ans" rows="2"></textarea>
+  ${url?`<div class="tools"><button class="btn" id="mine">Play my voice</button></div>`:''}
+  <div id="fb"></div>
+  <div class="tools"><button class="btn" id="again">Try again</button><button class="btn main" id="next">${last?(nextTopic()?'Next conversation':'Back to topic list'):'Next question'}</button></div></div>`;
+  $('#ans').value=text;
+  if(url){const au=new Audio(url);$('#mine').onclick=()=>{au.currentTime=0;au.play().catch(()=>{})}}
+  $('#again').onclick=()=>paneTalk();
+  $('#next').onclick=()=>{if(last)goNext();else{cur.q++;renderLesson()}};
+  feedback(q,text);
+}
+function fallbackFb(q){
+  const fb=$('#fb');fb.innerHTML=`<div class="lbl" style="margin-top:10px">An example answer</div><div class="better"></div><div class="tools"><button class="btn" id="hearEx">Hear it</button></div><p class="note" style="text-align:left">Compare with yours: did you answer the question with a full sentence?</p>`;
+  fb.querySelector('.better').textContent=q[2];$('#hearEx').onclick=()=>say(q[2]);
+}
+async function feedback(q,text){
+  const fb=$('#fb');
+  if(!sample){fallbackFb(q);return}
+  fb.innerHTML='<p class="note" style="text-align:left">Checking your answer...</p>';
+  const prompt=`You coach Thai students (${cur.lv===7?'university level, age about 19':'Mathayom '+cur.lv+', age about '+(11+cur.lv)}) in spoken English. Use English suited to their level. Be warm and brief.
+Question the student was asked: "${q[0]}"
+What the speech recognizer heard (it may contain recognition mistakes, so judge meaning, not spelling): "${text}"
+Reply as JSON only, with these keys:
+"good": one short sentence praising something specific in their answer,
+"better": a natural way to say what the student meant, 1 or 2 sentences at ${LVN(cur.lv)} level,
+"changes": an array of up to 3 short tips in simple English about wording or grammar that matter for being understood (empty if none),
+"thai": one short sentence in Thai explaining the most important change.`;
+  try{
+    const v=await sample.json(prompt,{modelTier:'quick'});
+    fb.innerHTML=`<p class="good" style="margin:10px 0 4px"></p><div class="lbl">Try saying it like this</div><div class="better"></div><div class="tools"><button class="btn" id="hearB">Hear it</button><button class="btn" id="recheck">Check my edited text</button></div><ul class="tips"></ul><p class="th" style="margin:4px 0"></p>`;
+    fb.querySelector('.good').textContent=v.good||'';fb.querySelector('.better').textContent=v.better||q[2];
+    fb.querySelector('.tips').innerHTML=(Array.isArray(v.changes)?v.changes:[]).slice(0,3).map(c=>`<li>${esc(c)}</li>`).join('');
+    fb.querySelector('p.th').textContent=v.thai||'';
+    $('#hearB').onclick=()=>say(v.better||q[2]);
+    $('#recheck').onclick=()=>{const t=$('#ans').value.trim();if(t)feedback(q,t)};
+  }catch(e){
+    if(e&&e.code==='not_granted')sample=null;
+    fallbackFb(q);
+  }
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.id==='mic'||b.id==='snd')return;sfx(b.id==='nextC'||b.id==='next'?'next':b.dataset.tab||b.dataset.lv||b.dataset.go?'tab':'tap')},true);
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.lv){store.level=+b.dataset.lv;openTheme=null;lastTopic=null;save();renderHome();return}
+  if(b.dataset.t){openTopic(b.dataset.t);return}
+  if(b.dataset.say!==undefined){say(b.dataset.say);return}
+  if(b.dataset.rm!==undefined){store.words.splice(+b.dataset.rm,1);save();renderHome();return}
+  if(b.dataset.line!==undefined){const i=+b.dataset.line;document.querySelectorAll('.bub').forEach(x=>x.classList.toggle('on',x===b));say(cur.t.lines[i][1],cur.t.lines[i][0]);return}
+  if(b.dataset.tab){if(session)session.stop();cur.tab=b.dataset.tab;renderLesson();return}
+  if(b.dataset.go){cur.tab=b.dataset.go;cur.line=0;renderLesson();return}
+  if(b.id==='back'){goHome();return}
+  if(b.id==='snd'){store.sound=store.sound===false;save();sndBtn();sfx('tap');return}
+  if(b.id==='nextC'){goNext();return}
+  if(b.dataset.vt){if(tts)tts.speak('Hello! This is voice '+(VOICES.indexOf(b.dataset.vt)+1)+'. How are you today?',{language:'en',voice:b.dataset.vt}).catch(()=>{});return}
+  if(b.id==='playAll'){playAll();return}
+  if(b.id==='slow'){slow=!slow;b.setAttribute('aria-pressed',slow);return}
+  if(b.id==='thaiT'){showThai=!showThai;b.setAttribute('aria-pressed',showThai);document.querySelectorAll('.bub .th').forEach(x=>x.hidden=!showThai)}
+});
+$('#q').addEventListener('input',renderTopics);
+Promise.all(DATA.map(d=>fetch('content/m'+d.lv+'.json').then(r=>r.ok?r.json():[]).catch(()=>[]).then(list=>{if(!Array.isArray(list))return;const have=new Set(d.topics.map(t=>t.id));for(const t of list)if(t&&t.id&&!have.has(t.id)&&Array.isArray(t.lines)&&Array.isArray(t.talk))d.topics.push(t)}))).then(()=>{if(!$('#home').hidden)renderHome()});
+function setupVoices(){
+  const opts=VOICES.map((v,i)=>`<option value="${v}">Voice ${i+1}</option>`).join('');
+  $('#vplay').innerHTML=VOICES.map((v,i)=>`<button data-vt="${v}">▶ Voice ${i+1}</button>`).join('');
+  $('#vF').innerHTML=opts;$('#vM').innerHTML=opts;$('#vF').value=CV()[0];$('#vM').value=CV()[1];
+  $('#vF').onchange=e=>{store.fv=e.target.value;save()};$('#vM').onchange=e=>{store.mv=e.target.value;save()};
+  $('#vset').hidden=false;
+}
+function sndBtn(){const on=store.sound!==false;$('#snd').setAttribute('aria-pressed',on);$('#snd').textContent=on?'Sound on':'Sound off'}
+sndBtn();
+renderHome();
+if('speechSynthesis' in window)speechSynthesis.getVoices();
+
+/* ---------- optional helpers from the Claude viewer ---------- */
+if(window.claude&&window.claude.use){
+  window.claude.use('tts').then(t=>{if(t){tts=t;setupVoices()}}).catch(()=>{});
+  window.claude.use('sample').then(s=>{if(s)sample=s}).catch(()=>{});
+  window.claude.use('dictation').then(d=>{
+    if(!d||(mode==='native'))return;
+    dict=d;mode='dict';
+    d.onPartial(({text})=>{if(session&&session.kind==='dict')session.partial(text)});
+    d.onFinal(({text})=>{if(session&&session.kind==='dict')session.final(text)});
+    d.onState(({state})=>{if(state==='idle'&&session&&session.kind==='dict')session.finish()});
+    if(!$('#lesson').hidden&&cur.tab!=='listen')renderLesson();
+  }).catch(()=>{});
+}
+}
+</script>
+</body>
+</html>
