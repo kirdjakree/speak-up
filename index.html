@@ -338,9 +338,10 @@ const inFrame=(()=>{try{return window.self!==window.top}catch(e){return true}})(
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 let dict=null,session=null;
 let mode=(!inFrame&&SR)?'native':'type';
-const canRecord=!inFrame&&!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&window.MediaRecorder);
+const canRecordHW=!inFrame&&!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&window.MediaRecorder);
+const canRec=()=>canRecordHW&&store.recOK!==false;
 function modeNote(){
-  if(mode==='native')return canRecord?'Tap the mic, speak, then tap again. Your voice is recorded on this phone so you can replay it.':'Tap the mic, speak, then tap again.';
+  if(mode==='native')return canRec()?'Tap the mic, speak, then tap again. Your voice is recorded on this phone so you can replay it.':'Tap the mic, speak, then tap again.';
   if(mode==='dict')return 'Tap the mic, speak, then tap again. In this preview the app checks your words; voice replay works in the full app.';
   return 'Speech input is not available in this browser, so type what you would say. Try Chrome for the microphone.';
 }
@@ -356,18 +357,25 @@ function startListening(ui){
     return;
   }
   const rec=new SR();rec.lang='en-US';rec.interimResults=true;rec.continuous=!!ui.long;rec.maxAlternatives=1;
-  let text='',mr=null,chunks=[],stream=null,ended=false;
+  let text='',mr=null,chunks=[],stream=null,ended=false,err='',usedRec=false;
   const s={kind:'native',stop(){try{rec.stop()}catch(e){}}};
   session=s;
   rec.onresult=e=>{text=Array.from(e.results).map(r=>r[0].transcript).join(' ');ui.partial(text)};
-  rec.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed'){mode='type';ui.fail('Microphone was not allowed. You can type instead.')}};
+  rec.onerror=e=>{err=e.error||'';if(err==='not-allowed'||err==='service-not-allowed'){ended=true;if(session===s)session=null;if(stream)stream.getTracks().forEach(t=>t.stop());mode='type';ui.fail('Microphone was not allowed. You can type instead.')}};
   rec.onend=()=>{
     if(ended)return;ended=true;if(session===s)session=null;
-    const fin=url=>{if(stream)stream.getTracks().forEach(t=>t.stop());ui.done(text.trim(),url)};
+    let why='';
+    if(!text.trim()){
+      if(usedRec&&err!=='network'){store.recOK=false;save();why="Your phone can't listen and record at the same time, so voice replay is now off. Tap the mic and try again."}
+      else if(err==='network')why='Speech checking needs the internet. Check your connection and try again.';
+      else if(err==='audio-capture')why='Another app is using the microphone. Close it and try again.';
+      else why='I did not hear anything. Hold the phone closer, speak a bit louder, and try again.';
+    }
+    const fin=url=>{if(stream)stream.getTracks().forEach(t=>t.stop());ui.done(text.trim(),url,why)};
     if(mr&&mr.state!=='inactive'){mr.onstop=()=>fin(chunks.length?URL.createObjectURL(new Blob(chunks,{type:mr.mimeType||'audio/webm'})):null);mr.stop()}else fin(null);
   };
   try{rec.start()}catch(e){session=null;ui.fail('Could not start the microphone. Try again.');return}
-  if(canRecord)navigator.mediaDevices.getUserMedia({audio:true}).then(st=>{stream=st;if(ended){st.getTracks().forEach(t=>t.stop());return}mr=new MediaRecorder(st);mr.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};mr.start()}).catch(()=>{});
+  if(canRec()){usedRec=true;navigator.mediaDevices.getUserMedia({audio:true}).then(st=>{stream=st;if(ended){st.getTracks().forEach(t=>t.stop());return}mr=new MediaRecorder(st);mr.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};mr.start()}).catch(()=>{});}
 }
 
 /* ---------- checking words ---------- */
@@ -469,7 +477,7 @@ function bindSpeak(long,onDone){
     $('#result').innerHTML='';heard.textContent='Listening...';mic.classList.add('live');mic.innerHTML=STOP;$('#eq').hidden=false;mic.setAttribute('aria-label','Stop');
     const reset=()=>{$('#eq').hidden=true;mic.disabled=false;mic.classList.remove('live');mic.innerHTML=MIC;mic.setAttribute('aria-label','Start speaking')};
     startListening({long,partial:t=>{heard.textContent=t||'Listening...'},
-      done:(t,url)=>{reset();heard.textContent='';if(!t){heard.textContent='I did not hear anything. Tap the mic and try again.';return}onDone(t,url)},
+      done:(t,url,why)=>{reset();heard.textContent='';if(!t){heard.innerHTML=esc(why||'I did not hear anything. Tap the mic and try again.')+'<br><button class="btn" id="typeInst" style="margin-top:8px">Type instead</button>';$('#typeInst').onclick=()=>{mode='type';renderLesson()};return}onDone(t,url)},
       fail:msg=>{reset();heard.textContent=msg;if(mode==='type')setTimeout(renderLesson,1600)}});
   };
 }
