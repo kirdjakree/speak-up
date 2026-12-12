@@ -91,6 +91,7 @@ button:focus-visible,textarea:focus-visible{outline:3px solid var(--pink);outlin
 .tools{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
 .btn{background:var(--card);border:3px solid var(--ink);box-shadow:var(--sh);padding:0 16px;font-weight:700}
 .btn.main{background:var(--pink);color:#fff}
+.btn.live{background:var(--sun);color:#1a1338;animation:pulse 1s infinite alternate}
 .btn[aria-pressed=true]{background:var(--lime);color:#1a1338}
 .chat{display:flex;flex-direction:column;gap:12px;margin-top:8px}
 .row{display:flex;align-items:flex-end;gap:8px;animation:pop .5s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--i,0)*140ms)}
@@ -484,6 +485,24 @@ function bindSpeak(long,onDone){
       fail:msg=>{reset();heard.textContent=msg;if(mode==='type')setTimeout(renderLesson,1600)}});
   };
 }
+
+/* record-only replay, for phones that can't record while checking */
+let selfRec=null;
+function bindSelfRec(){
+  const b=$('#recSelf');if(!b)return;let au=null;
+  const idle=()=>{b.textContent=au?'● Record again':'● Record and hear myself';b.classList.remove('live')};
+  const playBtn=()=>{let p=$('#selfPlay');if(!p){p=document.createElement('button');p.className='btn';p.id='selfPlay';p.textContent='▶ Play my voice';b.after(p);p.onclick=()=>{if(au){au.currentTime=0;au.play().catch(()=>{})}}}};
+  b.onclick=async()=>{
+    if(selfRec){selfRec.stop();return}
+    if(session)session.stop();if(window.speechSynthesis)speechSynthesis.cancel();
+    let st;try{st=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){$('#recNote')&&($('#recNote').textContent='The microphone could not start for recording.');return}
+    const mr=new MediaRecorder(st),ch=[];mr.ondataavailable=e=>{if(e.data.size)ch.push(e.data)};
+    const timer=setTimeout(()=>{if(mr.state!=='inactive')mr.stop()},12000);
+    mr.onstop=()=>{clearTimeout(timer);st.getTracks().forEach(t=>t.stop());selfRec=null;
+      if(ch.length){au=new Audio(URL.createObjectURL(new Blob(ch,{type:mr.mimeType||'audio/webm'})));playBtn();au.play().catch(()=>{})}idle()};
+    selfRec=mr;mr.start();b.textContent='■ Stop';b.classList.add('live');
+  };
+}
 function showRepeat(text,url){
   const l=cur.t.lines[cur.line],r=check(l[1],text);
   const a=store.ls[cur.t.id]=store.ls[cur.t.id]||[];a[cur.line]=Math.max(a[cur.line]||0,r.score);
@@ -493,11 +512,13 @@ function showRepeat(text,url){
   const last=cur.line>=cur.t.lines.length-1;
   $('#result').innerHTML=`<div class="res"><div class="score"><b id="sc" class="${r.score>=90?'':r.score>=70?'mid':'low'}">0%</b><span>${msg[0]} <span class="th">${msg[1]}</span></span></div>
   <div class="lbl" style="margin-top:8px">The app heard</div><div id="heardTxt"></div>
-  ${url?`<div class="tools"><button class="btn" id="mine">Play my voice</button><button class="btn" data-say="${esc(l[1])}">Play the model</button></div>`:''}
+  <div class="lbl" style="margin-top:10px">Compare <span class="th">ฟังเปรียบเทียบ</span></div>
+  <div class="tools">${url?'<button class="btn main" id="mine">▶ Play my voice</button>':canRecordHW?'<button class="btn main" id="recSelf">● Record and hear myself</button>':''}<button class="btn" data-say="${esc(l[1])}">▶ Play the model</button></div>
+  ${!url&&canRecordHW?'<p class="note" id="recNote">Your phone can\'t record while it checks, so say the line again here to hear yourself. <span class="th">พูดอีกครั้งเพื่อฟังเสียงตัวเอง</span></p>':''}
   ${missed.slice(0,3).map(w=>`<div class="tip"><button data-say="${esc(w.replace(/[^A-Za-z' ]/g,''))}">${esc(w.replace(/[^A-Za-z' ]/g,''))}</button><span>${esc(tipFor(w))}</span></div>`).join('')}
   <div class="tools"><button class="btn" id="again">Try again</button><button class="btn main" id="next">${last?'Next: talk':'Next line'}</button></div></div>`;
   $('#heardTxt').textContent='"'+text+'"';countUp($('#sc'),r.score);sfx(r.score>=90?'great':r.score>=70?'good':'retry');addXP(Math.max(2,Math.round(r.score/10)),600);if(r.score>=90)confetti();
-  if(url){const au=new Audio(url);$('#mine').onclick=()=>{au.currentTime=0;au.play().catch(()=>{})}}
+  if(url){const au=new Audio(url);$('#mine').onclick=()=>{au.currentTime=0;au.play().catch(()=>{})}}else bindSelfRec();
   $('#again').onclick=()=>paneRepeat();
   $('#next').onclick=()=>{if(last){cur.tab='talk';cur.q=0}else cur.line++;renderLesson()};
 }
@@ -514,11 +535,11 @@ function showTalk(text,url){
   const q=cur.t.talk[cur.q];practised();sfx('good');addXP(15,400);
   const last=cur.q>=cur.t.talk.length-1;
   $('#result').innerHTML=`<div class="res"><div class="lbl">The app heard (fix it if it heard you wrong)</div><textarea id="ans" rows="2"></textarea>
-  ${url?`<div class="tools"><button class="btn" id="mine">Play my voice</button></div>`:''}
+  ${url?'<div class="tools"><button class="btn main" id="mine">▶ Play my voice</button></div>':canRecordHW?'<div class="tools"><button class="btn main" id="recSelf">● Record and hear myself</button></div>':''}
   <div id="fb"></div>
   <div class="tools"><button class="btn" id="again">Try again</button><button class="btn main" id="next">${last?(nextTopic()?'Next conversation':'Back to topic list'):'Next question'}</button></div></div>`;
   $('#ans').value=text;
-  if(url){const au=new Audio(url);$('#mine').onclick=()=>{au.currentTime=0;au.play().catch(()=>{})}}
+  if(url){const au=new Audio(url);$('#mine').onclick=()=>{au.currentTime=0;au.play().catch(()=>{})}}else bindSelfRec();
   $('#again').onclick=()=>paneTalk();
   $('#next').onclick=()=>{if(last)goNext();else{cur.q++;renderLesson()}};
   feedback(q,text);
