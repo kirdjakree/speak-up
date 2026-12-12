@@ -314,7 +314,37 @@ function slotFor(text,who){
   const L=cur&&cur.t?cur.t.lines:[];if(!who){const f=L.find(l=>l[1]===text);who=f&&f[0]}
   if(!who)return 0;const names=[...new Set(L.map(l=>l[0]))];const k=names.indexOf(who);return k<0?0:k%2;
 }
+/* Natural Google voices (pre-recorded). Falls back to the phone's voice if a clip is missing. */
+let AU=null;
+const slug=t=>String(t).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,60);
+function clipFor(text){
+  const t=cur&&cur.t;
+  if(t&&t.id){
+    const f=t.id.split('-')[0];
+    let i=t.lines.findIndex(l=>l[1]===text);if(i>=0)return f+'/'+t.id+'-l'+i;
+    i=(t.talk||[]).findIndex(q=>q[0]===text);if(i>=0)return f+'/'+t.id+'-q'+i;
+    i=(t.talk||[]).findIndex(q=>q[2]===text);if(i>=0)return f+'/'+t.id+'-a'+i;
+  }
+  if(String(text).length<=40&&!/[.?!]$/.test(text))return 'w/'+slug(text);
+  return null;
+}
+function stopClip(){if(AU){const a=AU;AU=null;a.pause()}}
+function playClip(src){
+  return new Promise((res,rej)=>{
+    stopClip();const a=new Audio(src);AU=a;
+    a.playbackRate=slow?0.75:1;a.preservesPitch=true;
+    a.onended=()=>{if(AU===a)AU=null;res()};
+    a.onerror=()=>{if(AU===a)AU=null;rej()};
+    a.onpause=()=>{if(!a.ended)res()};
+    a.play().catch(e=>{if(AU===a)AU=null;rej(e)});
+  });
+}
 function say(text,who){
+  const c=store.natural===false?null:clipFor(text);
+  if(c)return playClip('audio/'+c+'.mp3').catch(()=>sayDevice(text,who));
+  return sayDevice(text,who);
+}
+function sayDevice(text,who){
   const slot=slotFor(text,who);
   if(tts){return tts.speak(text,{language:'en',voice:CV()[slot],rate:slow?0.75:1}).catch(e=>{if(e&&e.code==='not_granted')tts=null;if(!e||e.code!=='viewer_stopped')return synth(text,slot)})}
   return synth(text,slot);
@@ -440,7 +470,7 @@ function openTopic(id){
   const sb=siblings(),k=sb.indexOf(cur.t);$('#tPos').textContent=k>=0?(k+1)+' / '+sb.length:'';$('#nextC').hidden=!nextTopic();
   renderLesson();window.scrollTo(0,0);
 }
-function goHome(){if(session)session.stop();if(cur.t){openTheme=themeOf(cur.t);lastTopic=cur.t.id}$('#lesson').hidden=true;$('#home').hidden=false;quiet=true;renderHome();quiet=false;
+function goHome(){stopClip();if(session)session.stop();if(cur.t){openTheme=themeOf(cur.t);lastTopic=cur.t.id}$('#lesson').hidden=true;$('#home').hidden=false;quiet=true;renderHome();quiet=false;
   const el=lastTopic&&document.querySelector('.topic[data-t="'+lastTopic+'"]');if(el){el.scrollIntoView({block:'center'});el.focus({preventScroll:true})}}
 function renderLesson(){
   document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===cur.tab));
@@ -477,7 +507,7 @@ function bindSpeak(long,onDone){
   const mic=$('#mic'),heard=$('#heard');
   mic.onclick=()=>{
     if(session){mic.disabled=true;session.stop();return}
-    if(window.speechSynthesis)window.speechSynthesis.cancel();
+    stopClip();if(window.speechSynthesis)window.speechSynthesis.cancel();
     $('#result').innerHTML='';heard.textContent='Listening...';mic.classList.add('live');mic.innerHTML=STOP;$('#eq').hidden=false;mic.setAttribute('aria-label','Stop');
     const reset=()=>{$('#eq').hidden=true;mic.disabled=false;mic.classList.remove('live');mic.innerHTML=MIC;mic.setAttribute('aria-label','Start speaking')};
     startListening({long,partial:t=>{heard.textContent=t||'Listening...'},
@@ -494,7 +524,7 @@ function bindSelfRec(){
   const playBtn=()=>{let p=$('#selfPlay');if(!p){p=document.createElement('button');p.className='btn';p.id='selfPlay';p.textContent='▶ Play my voice';b.after(p);p.onclick=()=>{if(au){au.currentTime=0;au.play().catch(()=>{})}}}};
   b.onclick=async()=>{
     if(selfRec){selfRec.stop();return}
-    if(session)session.stop();if(window.speechSynthesis)speechSynthesis.cancel();
+    if(session)session.stop();stopClip();if(window.speechSynthesis)speechSynthesis.cancel();
     let st;try{st=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){$('#recNote')&&($('#recNote').textContent='The microphone could not start for recording.');return}
     const mr=new MediaRecorder(st),ch=[];mr.ondataavailable=e=>{if(e.data.size)ch.push(e.data)};
     const timer=setTimeout(()=>{if(mr.state!=='inactive')mr.stop()},12000);
@@ -583,7 +613,7 @@ document.addEventListener('click',e=>{
   if(b.dataset.say!==undefined){say(b.dataset.say);return}
   if(b.dataset.rm!==undefined){store.words.splice(+b.dataset.rm,1);save();renderHome();return}
   if(b.dataset.line!==undefined){const i=+b.dataset.line;document.querySelectorAll('.bub').forEach(x=>x.classList.toggle('on',x===b));say(cur.t.lines[i][1],cur.t.lines[i][0]);return}
-  if(b.dataset.tab){if(session)session.stop();cur.tab=b.dataset.tab;renderLesson();return}
+  if(b.dataset.tab){stopClip();if(session)session.stop();cur.tab=b.dataset.tab;renderLesson();return}
   if(b.dataset.go){cur.tab=b.dataset.go;cur.line=0;renderLesson();return}
   if(b.id==='back'){goHome();return}
   if(b.id==='snd'){store.sound=store.sound===false;save();sndBtn();sfx('tap');return}
