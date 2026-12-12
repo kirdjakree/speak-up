@@ -28,7 +28,7 @@ Target users are on phones (Android Chrome is the main case). The UI is English 
 | Path | What it is |
 | --- | --- |
 | `index.html` | The whole app: HTML, CSS and JavaScript in one file. Includes 4 starter conversations per level inline, then loads the rest from `content/`. |
-| `test.html` | A copy of the app that plays pre-recorded natural voices from `audio/` instead of the phone's voice. Used to try the voices before changing the live page. |
+| `test.html` | An older test copy of the app, used to try the natural voices before they went live. It's no longer needed and can be deleted. |
 | `content/m1.json` ... `m7.json` | The conversations, one file per level (`m7` = University). **Generated** from `content-src/`; do not edit by hand. |
 | `content-src/*.txt` | The conversation sources, written in a simple text format (below). This is where content is edited. |
 | `content-src/build.py` | Turns `content-src/*.txt` into `content/*.json`. |
@@ -39,7 +39,7 @@ Target users are on phones (Android Chrome is the main case). The UI is English 
 ### How the page works (code tour)
 
 - **Content loading**: near the end of `index.html`, `DATA` holds each level with its inline starter topics; a `Promise.all` then fetches `content/m{level}.json` and appends any topics whose `id` isn't already there.
-- **Speaking voice**: the phone's built-in voices (`speechSynthesis`). The first speaker in a dialogue uses a female voice and the second a male one. The home screen has a "Voices" panel where the student can pick the woman/man voice; choices are saved in `localStorage`.
+- **Speaking voice**: pre-recorded natural Google voices from `audio/` (see "Voices"). If a clip is missing or fails to load, it falls back to the phone's built-in voices (`speechSynthesis`), where the first speaker uses a female voice and the second a male one. The home screen's "Voices" panel picks those fallback phone voices; choices are saved in `localStorage`.
 - **Listening to the student**: `SpeechRecognition` / `webkitSpeechRecognition` (works in Chrome on Android and desktop; needs the internet on most phones). The student's own voice is recorded with `MediaRecorder` for replay. Some phones can't recognise and record at the same time; the app detects an empty result and switches to "Record and hear myself" for that phone (`recOK=false`).
 - **Feedback on answers**: on the public website, feedback is rule-based (`fallbackFb`): it compares the answer to the model answer. The code also contains hooks for `window.claude` (`tts`, `sample`, `dictation`). These only exist when the page runs inside a Claude artifact viewer, where the prototype was first built. On the normal website they are skipped, so you can ignore or remove them. If you want AI feedback for real students, you would need your own small backend; don't put an API key in the page.
 - **Sound effects**: made in code with Web Audio (`sfx()`), no audio files. There's a "Sound on/off" switch.
@@ -76,13 +76,13 @@ The page loads JSON with `fetch`, so open it through a local web server, not by 
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000/ (or `/test.html`). The microphone needs `localhost` or `https`; to test on a phone, use the live site or a tunnel.
+Then open http://localhost:8000/. The microphone needs `localhost` or `https`; to test on a phone, use the live site or a tunnel.
 
 ### Voices
 
-The live page (`index.html`) currently speaks with the phone's own voices. `test.html` plays natural pre-recorded Google voices instead, falling back to the phone's voice when a clip is missing (and when the student turns natural voices off).
+The live page (`index.html`) plays natural pre-recorded Google voices from `audio/` (every line, question, model answer and key word has a clip). If a clip is missing or fails, it falls back to the phone's own voice. In code, setting `store.natural=false` turns the clips off. Slow mode plays clips at 0.75 speed.
 
-**How clips are named** (see `clipFor()` in `test.html`):
+**How clips are named** (see `clipFor()` in `index.html`):
 
 - `audio/m{level}/{topic-id}-l{n}.mp3`: dialogue line `n` (0-3).
 - `audio/m{level}/{topic-id}-q{n}.mp3` and `-a{n}.mp3`: role-play question and model answer `n` (0-1).
@@ -110,14 +110,12 @@ The full library is about 26,500 clips and 918,000 characters.
 
 **Cost**: Google gives 1 million Chirp 3 HD characters free per month; after that it's about US$30 per million. The whole library is roughly 920,000 characters, so a full re-record fits in one free month, but check your own account's usage before a big run.
 
-**To make the natural voices live**, copy the voice parts of `test.html` (the `clipFor` / `playClip` block and the changes in `say()` and `goHome()`) into `index.html`, or diff the two files to see exactly what changed.
-
 ### Publishing
 
 The site is hosted free on GitHub Pages from the `main` branch, root folder. Any commit pushed to `main` goes live at https://kirdjakree.github.io/speak-up/ about a minute later. You can follow each deploy in the repository's **Actions** tab ("pages build and deployment").
 
-- Test changes on a branch, or in `test.html`, before pushing to `main`, because students use the live site.
-- GitHub Pages sites have a soft limit of 1 GB; the audio is around 220 MB when complete.
+- Test changes on a branch or a copy of the page before pushing to `main`, because students use the live site.
+- GitHub Pages sites have a soft limit of 1 GB; the audio is around 220 MB.
 - Students' progress is stored on their phones, so changing the page doesn't reset it. If you change the shape of the saved data, keep reading the old `speakup-v1` format.
 
 ### Keys and secrets
