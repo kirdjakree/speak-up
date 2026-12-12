@@ -1,0 +1,233 @@
+# talk | Talking about a scary experience | คุยเรื่องประสบการณ์น่ากลัว
+Kai: What's the scariest thing that's happened to you? | เรื่องที่น่ากลัวที่สุดที่เคยเจอคืออะไร
+Fern: I got stuck in a lift for twenty minutes. | ติดลิฟต์ยี่สิบนาที
+Kai: No way! What did you do? | ไม่จริงน่า แล้วทำยังไง
+Fern: I pressed the alarm button and tried to stay calm. | กดปุ่มฉุกเฉินแล้วพยายามตั้งสติ
+= scary | น่ากลัว ; lift | ลิฟต์ ; calm | สงบ ใจเย็น
+? What is a scary experience you've had? | เธอเคยเจอเรื่องน่ากลัวอะไร | I got lost in a big market.
+? React with interest to a story. | ตอบรับเรื่องเล่าอย่างสนใจ | No way! What happened next?
+
+# talk | Asking for recommendations | ขอคำแนะนำ
+Ploy: Can you recommend a good series to watch? | แนะนำซีรีส์ดีๆ ให้ดูหน่อยได้ไหม
+Ton: Do you like mysteries or comedies? | ชอบแนวลึกลับหรือตลก
+Ploy: Mysteries, definitely. | ลึกลับแน่นอน
+Ton: Then try "The Lost Island". Every episode ends with a surprise. | งั้นลอง "เกาะที่หายไป" ทุกตอนจบแบบเซอร์ไพรส์
+= recommend | แนะนำ ; mystery | ลึกลับ ; episode | ตอน
+? What would you recommend to a friend? | เธอจะแนะนำอะไรให้เพื่อน | I'd recommend a café near my school.
+? Ask a question to give a better recommendation. | ถามเพื่อให้คำแนะนำที่ดีขึ้น | Do you prefer sweet or spicy food?
+
+# talk | Talking about a family tradition | คุยเรื่องประเพณีครอบครัว
+Lisa: Does your family have any special traditions? | ครอบครัวเธอมีประเพณีพิเศษไหม
+Kai: Every New Year's Eve, we cook a big dinner together. | ทุกวันสิ้นปี เราทำอาหารมื้อใหญ่ด้วยกัน
+Lisa: That's lovely. We go to the temple at midnight. | น่ารักจัง ของเราไปวัดตอนเที่ยงคืน
+Kai: That sounds peaceful. | ฟังดูสงบดี
+= tradition | ประเพณี ; New Year's Eve | วันสิ้นปี ; peaceful | สงบ
+? What does your family do on special days? | ครอบครัวเธอทำอะไรในวันพิเศษ | We visit our grandparents.
+? Compare your experience with someone else's. | เปรียบเทียบประสบการณ์ของตัวเองกับคนอื่น | We do something similar, but at home.
+
+# phone | Calling to check a train time | โทรเช็กเวลารถไฟ
+Staff: State Railway information. | ฝ่ายข้อมูลการรถไฟค่ะ
+Ton: Hello. What time does the night train to Chiang Mai leave? | สวัสดีครับ รถไฟกลางคืนไปเชียงใหม่ออกกี่โมงครับ
+Staff: At six ten p.m. from Krung Thep Aphiwat. | หกโมงสิบนาทีเย็น จากกรุงเทพอภิวัฒน์
+Ton: Are there any sleeper beds left for Friday? | วันศุกร์ยังมีเตียงนอนเหลือไหมครับ
+= information | ข้อมูล ; leave | ออก ; sleeper | ตู้นอน
+? Have you taken a night train? | เธอเคยนั่งรถไฟกลางคืนไหม | Yes, to Nong Khai.
+? Ask about availability. | ถามว่ายังว่างไหม | Are there any seats left?
+
+# phone | Calling a friend to say sorry | โทรขอโทษเพื่อน
+Mint: Hi Ploy. I'm sorry I forgot your birthday. | หวัดดีพลอย ขอโทษที่ลืมวันเกิดเธอ
+Ploy: It's OK. I was a bit sad, though. | ไม่เป็นไร แต่ก็เสียใจนิดหน่อยนะ
+Mint: Can I take you for ice cream on Saturday? | วันเสาร์พาไปกินไอศกรีมได้ไหม
+Ploy: That sounds great. Thanks for calling. | ดีเลย ขอบใจที่โทรมา
+= forget | ลืม ; a bit | นิดหน่อย ; take | พาไป
+? How do you say sorry to a friend? | เธอขอโทษเพื่อนอย่างไร | I say sorry and do something kind.
+? Apologise and offer to make it up. | ขอโทษและเสนอชดเชย | Sorry I was late. Lunch is on me.
+
+# phone | A message from the school app | ข้อความจากแอปโรงเรียน
+Kai: Mum, the school app says there's no school on Monday. | แม่ แอปโรงเรียนบอกว่าวันจันทร์ไม่มีเรียน
+Mum: Why not? | ทำไมล่ะ
+Kai: There's an exam for the M6 students. | มีสอบของนักเรียน ม.6
+Mum: OK. Then you can help me at the shop. | โอเค งั้นมาช่วยแม่ที่ร้าน
+= app | แอป ; exam | การสอบ ; shop | ร้าน
+? How does your school send messages to parents? | โรงเรียนเธอส่งข้อความถึงผู้ปกครองอย่างไร | They use LINE and an app.
+? Pass on information from a message. | ส่งต่อข้อมูลจากข้อความ | The message says the trip is on Friday.
+
+# sos | Someone collapsed in the heat | มีคนหมดสติเพราะความร้อน
+Fern: Help! An old man fell down at the market! | ช่วยด้วย คุณลุงล้มที่ตลาด
+Kai: Move him into the shade. I'll get water. | พาเขาไปที่ร่ม เราจะไปเอาน้ำ
+Fern: He's awake but very hot. | ฟื้นแล้ว แต่ตัวร้อนมาก
+Kai: Put a wet cloth on his neck and call 1669. | เอาผ้าเปียกวางที่คอแล้วโทร 1669
+= collapse | ล้มหมดสติ ; shade | ที่ร่ม ; wet | เปียก
+? What would you do if someone fainted in the heat? | ถ้ามีคนเป็นลมเพราะร้อนเธอจะทำอย่างไร | Move them to the shade and give water.
+? Give instructions in an emergency. | ให้คำสั่งในเหตุฉุกเฉิน | You call for help. I'll stay here.
+
+# sos | A motorbike accident outside school | อุบัติเหตุมอเตอร์ไซค์หน้าโรงเรียน
+Ton: Teacher, a motorbike hit a student at the gate! | ครูครับ มอเตอร์ไซค์ชนนักเรียนที่ประตู
+Teacher: Don't move him. Is he conscious? | อย่าขยับเขา เขารู้สึกตัวไหม
+Ton: Yes, but his leg is bleeding a lot. | รู้สึกตัวครับ แต่ขาเลือดออกเยอะ
+Teacher: Press a clean cloth on it. I'm calling the ambulance. | กดผ้าสะอาดไว้ ครูกำลังเรียกรถพยาบาล
+= accident | อุบัติเหตุ ; conscious | รู้สึกตัว ; ambulance | รถพยาบาล
+? Why shouldn't you move an injured person? | ทำไมไม่ควรขยับคนบาดเจ็บ | Because it can make injuries worse.
+? Report what you see. | รายงานสิ่งที่เห็น | He's awake, but he can't move his arm.
+
+# sos | Lost in the forest on a school trip | หลงในป่าระหว่างทัศนศึกษา
+Mint: I think we're lost. I can't see the group. | เราว่าหลงแล้ว มองไม่เห็นกลุ่ม
+Ploy: Let's stop walking and blow the whistle. | หยุดเดินแล้วเป่านกหวีดกัน
+Mint: Good idea. Three short blows means help. | ความคิดดี เป่าสั้นสามครั้งแปลว่าขอความช่วยเหลือ
+Ploy: Listen! I can hear the teacher calling. | ฟังสิ ได้ยินครูเรียก
+= forest | ป่า ; whistle | นกหวีด ; blow | เป่า
+? What should you do if you get lost outdoors? | ถ้าหลงกลางแจ้งควรทำอย่างไร | Stay in one place and make noise.
+? Suggest a safe action. | เสนอการกระทำที่ปลอดภัย | Let's stay here and wait.
+
+# fix | The wrong bus | ขึ้นรถผิดสาย
+Lisa: Wait, this bus isn't going to the mall! | เดี๋ยว รถคันนี้ไม่ได้ไปห้าง
+Ton: Oh no. Let's get off at the next stop. | แย่แล้ว ลงป้ายหน้ากัน
+Lisa: Then what? | แล้วยังไงต่อ
+Ton: We'll cross the road and take bus 29 back. | ข้ามถนนแล้วขึ้นสาย 29 กลับ
+= get off | ลง (รถ) ; cross | ข้าม ; back | กลับ
+? Have you ever taken the wrong bus? | เธอเคยขึ้นรถผิดสายไหม | Yes, and I ended up at the airport!
+? Make a plan to fix a mistake. | วางแผนแก้ความผิดพลาด | We'll go back and try again.
+
+# fix | My friend broke my headphones | เพื่อนทำหูฟังพัง
+Kai: Ton, my headphones don't work since you borrowed them. | ต้น หูฟังเราใช้ไม่ได้ตั้งแต่เธอยืมไป
+Ton: Really? I'm so sorry. I think I sat on them. | จริงเหรอ ขอโทษจริงๆ เราคิดว่าเผลอนั่งทับ
+Kai: They were a birthday present. | เป็นของขวัญวันเกิด
+Ton: I'll pay for half, and help you find a new pair. | เราจะจ่ายครึ่งหนึ่ง แล้วช่วยหาคู่ใหม่
+= borrow | ยืม ; sit on | นั่งทับ ; pair | คู่
+? What would you do if you broke a friend's thing? | ถ้าทำของเพื่อนพังเธอจะทำอย่างไร | I'd say sorry and pay for it.
+? Explain a problem without being angry. | อธิบายปัญหาโดยไม่โกรธ | I'm not angry, but we need to fix this.
+
+# fix | The air-con is leaking | แอร์น้ำหยด
+Ploy: Dad, water is dripping from the air-con. | พ่อคะ น้ำหยดจากแอร์
+Dad: It probably needs cleaning. | น่าจะต้องล้างแล้ว
+Ploy: Should I call the repair shop? | ควรโทรเรียกช่างไหมคะ
+Dad: Yes, please. Ask if they can come tomorrow. | ได้ลูก ถามว่ามาพรุ่งนี้ได้ไหม
+= drip | หยด ; probably | น่าจะ ; repair | ซ่อม
+? What things at home often need fixing? | ของในบ้านอะไรต้องซ่อมบ่อย | The air-con and the taps.
+? Offer to make a call. | อาสาโทรติดต่อ | I can call them for you.
+
+# feel | Feeling relieved after a test | โล่งใจหลังสอบ
+Ton: The science test is finally over! | สอบวิทย์เสร็จแล้วในที่สุด
+Mint: How do you think you did? | คิดว่าทำได้ไหม
+Ton: Better than I expected. I knew most of the answers. | ดีกว่าที่คิด รู้คำตอบเกือบหมด
+Mint: I'm so relieved too. Let's celebrate with mango sticky rice! | เราก็โล่งใจมาก ฉลองด้วยข้าวเหนียวมะม่วงกัน
+= relieved | โล่งใจ ; expect | คาดหวัง ; celebrate | ฉลอง
+? How do you feel after exams? | หลังสอบเธอรู้สึกอย่างไร | I feel relieved and tired.
+? Suggest celebrating. | ชวนฉลอง | Let's go out for dinner to celebrate!
+
+# feel | Feeling guilty | รู้สึกผิด
+Kai: I feel bad. I laughed when Nat fell in PE. | รู้สึกแย่ เราหัวเราะตอนนัทล้มในคาบพละ
+Fern: Did he see you? | เขาเห็นไหม
+Kai: Yes. He looked really embarrassed. | เห็น เขาดูอายมาก
+Fern: Go and say sorry. He'll appreciate it. | ไปขอโทษสิ เขาจะซาบซึ้ง
+= guilty | รู้สึกผิด ; embarrassed | อาย ; appreciate | ซาบซึ้ง
+? When did you last feel guilty? | ครั้งล่าสุดที่รู้สึกผิดคือเมื่อไร | When I forgot to help my mum.
+? Encourage someone to apologise. | ชวนให้คนไปขอโทษ | You should talk to her. She'll understand.
+
+# feel | Feeling curious | รู้สึกอยากรู้
+Lisa: Why is the sky blue? | ทำไมท้องฟ้าเป็นสีฟ้า
+Ton: I'm not sure. Let's look it up. | ไม่แน่ใจ ลองหาข้อมูลกัน
+Lisa: It says sunlight hits the air and blue light spreads the most. | บอกว่าแสงแดดกระทบอากาศ แล้วแสงสีฟ้ากระจายมากที่สุด
+Ton: Interesting! Now I want to know why sunsets are orange. | น่าสนใจ ตอนนี้อยากรู้ว่าทำไมพระอาทิตย์ตกเป็นสีส้ม
+= curious | อยากรู้ ; look up | หาข้อมูล ; spread | กระจาย
+? What are you curious about? | เธออยากรู้เรื่องอะไร | I'm curious about space.
+? Admit you don't know and find out. | ยอมรับว่าไม่รู้แล้วหาคำตอบ | I don't know. Let's check.
+
+# news | A new walking street in town | ถนนคนเดินใหม่ในเมือง
+Mint: Did you hear? There's a new walking street on Sundays. | ได้ยินไหม มีถนนคนเดินใหม่ทุกวันอาทิตย์
+Kai: What do they sell? | ขายอะไรบ้าง
+Mint: Local food, crafts, and there's live music too. | อาหารท้องถิ่น งานฝีมือ แล้วมีดนตรีสดด้วย
+Kai: Let's go this weekend! | ไปสุดสัปดาห์นี้กัน
+= walking street | ถนนคนเดิน ; craft | งานฝีมือ ; live music | ดนตรีสด
+? What's happening in your town? | ในเมืองเธอมีอะไรเกิดขึ้นบ้าง | There's a food festival next month.
+? Ask for more details about news. | ถามรายละเอียดเพิ่มเติมเกี่ยวกับข่าว | When does it start?
+
+# news | A student found a wallet and returned it | นักเรียนเก็บกระเป๋าสตางค์ได้แล้วคืน
+Ploy: A student from our school was on the news! | นักเรียนโรงเรียนเราออกข่าว
+Ton: Why? | ทำไม
+Ploy: He found a wallet with ten thousand baht and gave it to the police. | เขาเก็บกระเป๋าสตางค์ที่มีหนึ่งหมื่นบาทได้แล้วเอาไปให้ตำรวจ
+Ton: That's so honest. He's a real hero. | ซื่อสัตย์มาก ฮีโร่ตัวจริง
+= wallet | กระเป๋าสตางค์ ; honest | ซื่อสัตย์ ; hero | ฮีโร่
+? What would you do if you found money? | ถ้าเจอเงินเธอจะทำอย่างไร | I'd take it to the police.
+? Praise someone's good action. | ชื่นชมการกระทำที่ดี | That was really kind of him.
+
+# news | Floods in the south | น้ำท่วมภาคใต้
+Fern: There are big floods in Hat Yai. | น้ำท่วมใหญ่ที่หาดใหญ่
+Kai: That's terrible. Is your family OK? | แย่จัง ครอบครัวเธอโอเคไหม
+Fern: Yes, they live on high ground. But many people lost their homes. | โอเค เขาอยู่ที่สูง แต่หลายคนเสียบ้าน
+Kai: Our school is collecting donations. Let's help. | โรงเรียนเรารับบริจาค ไปช่วยกัน
+= flood | น้ำท่วม ; high ground | ที่สูง ; donation | การบริจาค
+? How can students help after a disaster? | นักเรียนช่วยหลังภัยพิบัติได้อย่างไร | We can donate clothes and money.
+? Show concern for someone's family. | แสดงความห่วงใยครอบครัวของคนอื่น | I hope your family is safe.
+
+# service | At the hospital pharmacy | ที่ห้องยาโรงพยาบาล
+Pharmacist: Take one tablet three times a day after meals. | กินยาครั้งละหนึ่งเม็ด วันละสามครั้งหลังอาหาร
+Ton: For how many days? | กี่วันครับ
+Pharmacist: Five days. Finish them all, even if you feel better. | ห้าวัน กินให้หมด แม้รู้สึกดีขึ้นแล้ว
+Ton: OK. Can I take it with milk? | ครับ กินกับนมได้ไหมครับ
+= tablet | เม็ดยา ; meal | มื้ออาหาร ; finish | ทำให้หมด
+? Do you always finish your medicine? | เธอกินยาจนหมดทุกครั้งไหม | Yes, because the doctor says so.
+? Check instructions. | ตรวจสอบคำแนะนำ | Before or after meals?
+
+# service | Fixing my bike at the shop | ซ่อมจักรยานที่ร้าน
+Mechanic: What's wrong with it? | เป็นอะไร
+Mint: The chain keeps coming off. | โซ่หลุดตลอดเลยค่ะ
+Mechanic: It's too loose. I can fix it in ten minutes. | หลวมเกินไป ซ่อมสิบนาทีเสร็จ
+Mint: Great. How much will it cost? | ดีค่ะ ราคาเท่าไรคะ
+= chain | โซ่ ; come off | หลุด ; loose | หลวม
+? Where do you take things to be repaired? | เธอนำของไปซ่อมที่ไหน | To a small shop near the market.
+? Describe what's wrong with something. | อธิบายว่าของเสียอย่างไร | The brakes make a loud noise.
+
+# service | Ordering at a café counter | สั่งที่เคาน์เตอร์คาเฟ่
+Barista: What can I get you? | รับอะไรดีคะ
+Kai: An iced cocoa, please. Less sweet. | โกโก้เย็นหนึ่งแก้วครับ หวานน้อย
+Barista: Small or large? | เล็กหรือใหญ่
+Kai: Large, please. And can I have it to go? | ใหญ่ครับ ขอใส่แก้วกลับบ้านได้ไหมครับ
+= iced | เย็น ใส่น้ำแข็ง ; less sweet | หวานน้อย ; to go | กลับบ้าน
+? What do you order at a café? | เธอสั่งอะไรที่คาเฟ่ | I order a Thai milk tea.
+? Order with special requests. | สั่งพร้อมขอพิเศษ | No ice, please.
+
+# sport | Learning to dribble | หัดเลี้ยงบอล
+Coach: Keep the ball close to your feet. | เลี้ยงบอลให้ชิดเท้า
+Ton: I keep losing it. | ผมเสียบอลตลอดเลยครับ
+Coach: Look up sometimes, not only at the ball. | เงยหน้ามองบ้าง ไม่ใช่มองแต่บอล
+Ton: That's hard! But I'll practise. | ยากจัง แต่จะฝึกครับ
+= dribble | เลี้ยงบอล ; close | ใกล้ ชิด ; look up | เงยหน้า
+? What skill do you want to improve in sport? | เธออยากพัฒนาทักษะกีฬาอะไร | My shooting in basketball.
+? Accept advice and commit to practice. | รับคำแนะนำและตั้งใจฝึก | OK, I'll try that every day.
+
+# sport | Watching a takraw match | ดูการแข่งตะกร้อ
+Emma: How do they kick so high? | เขาเตะสูงขนาดนั้นได้ยังไง
+Kai: Years of practice. That's called a "roll spike". | ฝึกมาหลายปี ท่านั้นเรียกว่า "ลังกาฟาด"
+Emma: It looks like a gymnastics move! | ดูเหมือนท่ายิมนาสติกเลย
+Kai: Takraw players are very flexible. | นักตะกร้อยืดหยุ่นมาก
+= practice | การฝึกซ้อม ; spike | การตบ ฟาด ; flexible | ยืดหยุ่น
+? What Thai sport would you show a foreigner? | เธอจะพาชาวต่างชาติดูกีฬาไทยอะไร | Takraw or Muay Thai.
+? Explain a sport move. | อธิบายท่าทางในกีฬา | He jumps and kicks the ball over his head.
+
+# sport | Joining a cycling group | เข้าร่วมกลุ่มปั่นจักรยาน
+Lisa: There's a cycling group that rides every Sunday morning. | มีกลุ่มปั่นจักรยานทุกเช้าวันอาทิตย์
+Fern: How far do they ride? | ปั่นไกลแค่ไหน
+Lisa: About twenty kilometres, then they stop for breakfast. | ประมาณยี่สิบกิโล แล้วแวะกินข้าวเช้า
+Fern: I'm in! But I need a helmet first. | เอาด้วย แต่ต้องมีหมวกกันน็อกก่อน
+= cycling | การปั่นจักรยาน ; kilometre | กิโลเมตร ; helmet | หมวกกันน็อก
+? Would you join a sports group? | เธอจะเข้ากลุ่มกีฬาไหม | Yes, a running club.
+? Say yes and mention what you need. | ตอบรับและบอกสิ่งที่ต้องเตรียม | Sounds great! I just need new shoes.
+
+# school | Presenting in English for the first time | นำเสนอเป็นภาษาอังกฤษครั้งแรก
+Mint: I have to present in English tomorrow. I'm so nervous. | พรุ่งนี้ต้องพรีเซนต์เป็นภาษาอังกฤษ ตื่นเต้นมาก
+Ploy: Practise in front of me. I'll listen. | ซ้อมให้เราฟังสิ
+Mint: "Good morning, everyone. Today I'll talk about recycling." | "สวัสดีตอนเช้าทุกคน วันนี้จะพูดเรื่องรีไซเคิล"
+Ploy: Great start! Just speak a little slower. | เริ่มต้นดีมาก แค่พูดช้าลงหน่อย
+= present | นำเสนอ ; practise | ซ้อม ; slower | ช้าลง
+? How do you prepare for speaking in English? | เธอเตรียมพูดภาษาอังกฤษอย่างไร | I practise with a friend.
+? Give helpful feedback. | ให้คำติชมที่เป็นประโยชน์ | Good job! Try to look at the audience more.
+
+# food | Trying a food from another region | ลองอาหารต่างภาค
+Ton: Have you tried khanom jeen nam ngiao? | เคยกินขนมจีนน้ำเงี้ยวไหม
+Lisa: No. Where's it from? | ไม่เคย มาจากไหน
+Ton: The north. It's a tomato and pork soup with noodles. | ภาคเหนือ ซุปมะเขือเทศกับหมูกินกับเส้น
+Lisa: Sounds good. Let's order two! | ฟังดูอร่อย สั่งสองชามเลย
+= region | ภูมิภาค ; tomato | มะเขือเทศ ; order | สั่ง
+? What regional food do you like? | เธอชอบอาหารภาคไหน | I like southern curry.
+? Explain what a dish is made of. | อธิบายว่าอาหารทำจากอะไร | It's rice cooked with chicken and spices.
