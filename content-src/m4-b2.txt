@@ -1,0 +1,215 @@
+# talk | Talking to a foreign tourist | คุยกับนักท่องเที่ยวต่างชาติ
+Nok: Hi! Is this your first time in Thailand? | สวัสดี มาไทยครั้งแรกเหรอ
+Tourist: Yes, I arrived three days ago. I love it here. | ใช่ มาถึงสามวันแล้ว ชอบที่นี่มาก
+Nok: Where are you from, if you don't mind me asking? | มาจากไหน ถ้าไม่รังเกียจที่ถาม
+Tourist: I'm from Germany. What would you recommend I see here? | มาจากเยอรมนี แนะนำให้ไปดูอะไรที่นี่ดี
+= if you don't mind | ถ้าไม่รังเกียจ ; arrive | มาถึง ; recommend | แนะนำ
+? Start a friendly conversation with a tourist. | เริ่มบทสนทนาอย่างเป็นมิตรกับนักท่องเที่ยว | Hi! Are you enjoying Thailand? Where have you visited so far?
+? A tourist asks what to eat. What do you recommend? | นักท่องเที่ยวถามว่าควรกินอะไร เธอแนะนำอะไร | You should try khao man gai. It's simple but really delicious.
+
+# talk | Ending a conversation politely | จบบทสนทนาอย่างสุภาพ
+Ben: Anyway, I should get going. My bus is coming. | เอาล่ะ ต้องไปแล้ว รถเมล์มาแล้ว
+Mai: OK! It was great talking to you. | โอเค คุยด้วยแล้วสนุกมาก
+Ben: You too. Let's catch up again soon. | เช่นกัน ไว้คุยกันอีกนะ
+Mai: Definitely. Take care! | แน่นอน ดูแลตัวเองนะ!
+= get going | ต้องไปแล้ว ; catch up | คุยอัปเดตกัน ; take care | ดูแลตัวเอง
+? End a conversation politely because you have to leave. | จบบทสนทนาอย่างสุภาพเพราะต้องไป | Sorry, I have to go now. My mum is waiting. See you tomorrow!
+? Someone says, "Nice talking to you." How do you answer? | มีคนบอกว่า "ยินดีที่ได้คุยด้วย" เธอจะตอบว่าอะไร | You too! Have a good evening.
+
+# talk | Asking for an opinion | ถามความคิดเห็น
+Mook: What do you think of my new haircut? Be honest. | คิดยังไงกับทรงผมใหม่ บอกตรงๆ นะ
+Tom: Honestly, it suits you. It makes you look older. | พูดตรงๆ เหมาะกับเธอ ดูโตขึ้น
+Mook: In a good way? | ในทางที่ดีใช่ไหม
+Tom: In a good way! | ในทางที่ดี!
+= honest | ซื่อสัตย์ / ตรงไปตรงมา ; suit | เหมาะกับ ; in a good way | ในทางที่ดี
+? Ask a friend for their honest opinion. | ขอความเห็นตรงๆ จากเพื่อน | What do you think of my presentation? Please be honest.
+? Give a kind but honest opinion. | ให้ความเห็นที่จริงใจแต่สุภาพ | I like the colours, but I think the text is a bit too small.
+
+# phone | Asking for information by phone | โทรสอบถามข้อมูล
+Staff: Good afternoon, City Swimming Pool. | สวัสดีค่ะ สระว่ายน้ำเทศบาลค่ะ
+Tom: Hi, could you tell me your opening hours? | สวัสดีครับ ช่วยบอกเวลาเปิดปิดได้ไหมครับ
+Staff: We're open from six a.m. to eight p.m., except Mondays. | เปิดหกโมงเช้าถึงสองทุ่ม ยกเว้นวันจันทร์
+Tom: And how much is it for students? | แล้วนักเรียนราคาเท่าไหร่ครับ
+= opening hours | เวลาทำการ ; except | ยกเว้น ; how much | เท่าไหร่
+? Call a museum and ask two questions. | โทรไปพิพิธภัณฑ์และถามสองคำถาม | What time do you open on Saturday? Is there a student discount?
+? Repeat information to check it. | ทวนข้อมูลเพื่อเช็ก | So you're open from nine to five, and it's fifty baht for students. Is that right?
+
+# phone | Leaving a message | ฝากข้อความ
+Receptionist: I'm sorry, Mr. Somsak is in a meeting. Can I take a message? | ขออภัย คุณสมศักดิ์ติดประชุม ฝากข้อความไว้ไหมคะ
+Mai: Yes, please. This is Mai from Wittaya School. | ค่ะ นี่มายจากโรงเรียนวิทยาค่ะ
+Mai: Could you ask him to call me back about the volunteer program? | ช่วยบอกให้เขาโทรกลับเรื่องโครงการอาสาได้ไหมคะ
+Receptionist: Of course. What's your number? | ได้ค่ะ เบอร์อะไรคะ
+= take a message | รับฝากข้อความ ; call back | โทรกลับ ; program | โครงการ
+? Leave a message for someone who isn't available. | ฝากข้อความถึงคนที่ไม่ว่าง | Could you tell her that Ben called? Please ask her to call me back this afternoon.
+? Give your phone number clearly. | บอกเบอร์โทรศัพท์ให้ชัดเจน | My number is zero eight one, two three four, five six seven eight.
+
+# phone | Video interview for a club | สัมภาษณ์ออนไลน์เข้าชมรม
+Senior: Hi Ben, can you hear and see me OK? | หวัดดีเบน ได้ยินและเห็นพี่ชัดไหม
+Ben: Yes, clearly. Thank you for the interview. | ชัดครับ ขอบคุณที่ให้สัมภาษณ์
+Senior: Why do you want to join the photography club? | ทำไมอยากเข้าชมรมถ่ายภาพ
+Ben: I love taking photos of street life, and I want to improve my skills. | ผมชอบถ่ายภาพชีวิตบนถนน และอยากพัฒนาฝีมือ
+= interview | สัมภาษณ์ ; clearly | ชัดเจน ; skill | ทักษะ
+? Answer: Why do you want to join our club? | ตอบ: ทำไมอยากเข้าชมรมของเรา | I want to join because I enjoy science and I want to work on real projects.
+? The video freezes. What do you say? | วิดีโอค้าง เธอจะพูดว่าอะไร | Sorry, my screen froze. Could you repeat the last question?
+
+# sos | Flooded street | ถนนน้ำท่วม
+Mook: The street outside is flooded. Should we walk home? | ถนนข้างนอกน้ำท่วม เดินกลับบ้านดีไหม
+Tom: No, it's dangerous. There could be holes or electric wires. | ไม่ อันตราย อาจมีหลุมหรือสายไฟ
+Mook: You're right. Let's wait at school and call our parents. | จริง รอที่โรงเรียนแล้วโทรหาพ่อแม่กัน
+Tom: I'll check the news for updates. | ฉันจะดูข่าวอัปเดต
+= flooded | น้ำท่วม ; electric wire | สายไฟ ; update | ข่าวอัปเดต
+? What should you do if your street floods? | ถ้าถนนน้ำท่วมควรทำอย่างไร | Stay inside, turn off the electricity and move important things upstairs.
+? Tell your parents you will be late because of rain. | บอกพ่อแม่ว่าจะกลับช้าเพราะฝนตก | Mum, it's raining heavily. I'll wait at school until it stops.
+
+# sos | Scam message | ข้อความหลอกลวง
+Mai: I got a message saying I won a prize. I just need to click a link. | ได้ข้อความบอกว่าได้รางวัล แค่กดลิงก์
+Ben: Don't click it! It's probably a scam. | อย่ากด! น่าจะเป็นมิจฉาชีพ
+Mai: How can you tell? | รู้ได้ยังไง
+Ben: You didn't enter any competition, and they want your bank details. | เธอไม่ได้ร่วมการแข่งขันอะไร และเขาต้องการข้อมูลบัญชีธนาคาร
+= scam | การหลอกลวง ; prize | รางวัล ; bank details | ข้อมูลบัญชีธนาคาร
+? Warn your grandparent about phone scams. | เตือนปู่ย่าตายายเรื่องมิจฉาชีพทางโทรศัพท์ | Grandma, never give your bank number to anyone on the phone, even if they say they're from the bank.
+? What should you do if you get a strange link? | ถ้าได้ลิงก์แปลกๆ ควรทำอย่างไร | Don't click it. Delete it and tell an adult.
+
+# sos | Someone is following me | มีคนเดินตาม
+Mook: Tom, I think a man is following me. | ทอม คิดว่ามีผู้ชายเดินตามฉัน
+Tom: Where are you? | อยู่ที่ไหน
+Mook: Near the park. I'm scared. | ใกล้สวนสาธารณะ กลัว
+Tom: Go into the nearest shop where there are people. Stay on the phone with me. | เข้าร้านที่ใกล้ที่สุดที่มีคนเยอะ อยู่ในสายกับฉันไว้
+= follow | ตาม ; nearest | ใกล้ที่สุด ; stay on the phone | อยู่ในสาย
+? You feel unsafe walking home. Who do you call and what do you say? | รู้สึกไม่ปลอดภัยตอนเดินกลับบ้าน โทรหาใครและพูดอะไร | I call my dad and say, "Can you come and get me? I don't feel safe."
+? Give safety tips for walking home at night. | ให้เคล็ดลับความปลอดภัยเวลาเดินกลับบ้านตอนกลางคืน | Walk on busy, bright streets, and tell someone where you are.
+
+# fix | A problem with a hotel room | ปัญหาห้องพักโรงแรม
+Mai: Excuse me, the air conditioner in room 304 isn't working. | ขอโทษค่ะ แอร์ห้อง 304 ไม่ทำงาน
+Receptionist: I'm sorry about that. I'll send someone to fix it. | ขออภัยค่ะ จะส่งช่างไปซ่อม
+Mai: Thank you. Is it possible to change rooms if they can't fix it? | ขอบคุณค่ะ ถ้าซ่อมไม่ได้ขอเปลี่ยนห้องได้ไหมคะ
+Receptionist: Of course. We'll call you in fifteen minutes. | ได้แน่นอน อีกสิบห้านาทีจะโทรแจ้ง
+= air conditioner | เครื่องปรับอากาศ ; fix | ซ่อม ; possible | เป็นไปได้
+? Complain about a problem in your hotel room. | ร้องเรียนปัญหาในห้องพักโรงแรม | Excuse me, there's no hot water in my room. Could someone check it, please?
+? Ask for a solution politely. | ขอทางแก้ไขอย่างสุภาพ | If it can't be fixed today, could I move to another room?
+
+# fix | Group member is late | เพื่อนในกลุ่มมาสาย
+Tom: Ben, you're thirty minutes late again. | เบน มาสายสามสิบนาทีอีกแล้ว
+Ben: Sorry, I overslept. | ขอโทษ นอนเพลิน
+Tom: It's the third time this week. It's not fair to everyone else. | ครั้งที่สามในสัปดาห์นี้แล้ว ไม่ยุติธรรมกับคนอื่น
+Ben: You're right. I'll set two alarms from now on. | จริง จากนี้จะตั้งนาฬิกาปลุกสองอัน
+= oversleep | นอนเพลิน / ตื่นสาย ; fair | ยุติธรรม ; from now on | จากนี้ไป
+? Tell a friend politely that their behaviour is a problem. | บอกเพื่อนอย่างสุภาพว่าพฤติกรรมของเขาเป็นปัญหา | I know you're busy, but when you're late, we can't start. Can you try to be on time?
+? Someone complains about you. How do you respond? | มีคนร้องเรียนเกี่ยวกับเธอ เธอจะตอบอย่างไร | You're right, I'm sorry. I'll do better next time.
+
+# fix | A neighbour's noise | เสียงดังจากเพื่อนบ้าน
+Dad: The neighbours have been playing loud music every night. | เพื่อนบ้านเปิดเพลงดังทุกคืน
+Mook: Should we call someone? | ควรโทรแจ้งใครไหม
+Dad: Let's talk to them first. Maybe they don't know. | คุยกับเขาก่อน เขาอาจไม่รู้ตัว
+Mook: Good idea. I'll come with you. | ความคิดดี หนูไปด้วย
+= neighbour | เพื่อนบ้าน ; loud | ดัง ; maybe | บางที
+? Ask your neighbour politely to be quieter. | ขอให้เพื่อนบ้านเบาเสียงอย่างสุภาพ | Sorry to bother you, but the music is quite loud. My little brother can't sleep.
+? Is it better to talk directly or complain to someone else? Why? | คุยกันตรงๆ หรือร้องเรียนคนอื่นดีกว่า เพราะอะไร | Talking directly is better first, because it's friendlier and faster.
+
+# feel | Feeling stressed about the future | เครียดเรื่องอนาคต
+Mai: Everyone seems to know what they want to do. I have no idea. | ดูเหมือนทุกคนรู้ว่าอยากทำอะไร ฉันไม่รู้เลย
+Ben: Honestly, I don't know either. I just pretend. | พูดตรงๆ ฉันก็ไม่รู้ แค่ทำเป็นรู้
+Mai: Really? That makes me feel better. | จริงเหรอ ทำให้รู้สึกดีขึ้น
+Ben: We're only sixteen. We have time to figure it out. | เราแค่สิบหกเอง มีเวลาหาคำตอบ
+= have no idea | ไม่รู้เลย ; pretend | แกล้งทำ / ทำเป็น ; figure out | หาคำตอบ
+? How do you feel about your future? | เธอรู้สึกอย่างไรกับอนาคตของตัวเอง | I'm excited but a little worried because I don't know which job to choose.
+? Give advice to someone who doesn't know what to study. | ให้คำแนะนำคนที่ไม่รู้ว่าจะเรียนอะไร | Try different activities and talk to people who do jobs you find interesting.
+
+# feel | Being left out | ถูกกีดกัน
+Tom: They all went to the café without inviting me. | ทุกคนไปคาเฟ่โดยไม่ชวนฉัน
+Mook: Maybe it was a last-minute plan. | อาจเป็นแผนกะทันหัน
+Tom: Maybe, but it still hurts. | อาจจะ แต่ก็ยังเจ็บอยู่ดี
+Mook: You could tell them how you feel. Or come with me to the cinema! | ลองบอกความรู้สึกให้เขารู้ หรือไปดูหนังกับฉันก็ได้!
+= left out | ถูกทิ้งไว้ข้างหลัง / ถูกกีดกัน ; last-minute | กะทันหัน ; hurt | เจ็บ (ใจ)
+? Tell a friend you felt left out, without being angry. | บอกเพื่อนว่าเธอรู้สึกถูกทิ้ง โดยไม่โกรธ | I felt a bit sad when I wasn't invited. Next time, can you ask me too?
+? How can you include someone who is alone? | เธอจะชวนคนที่อยู่คนเดียวมาร่วมอย่างไร | I can invite them to join our group for lunch or a project.
+
+# feel | Talking about a crush | คุยเรื่องคนที่แอบชอบ
+Mook: Can I tell you a secret? I think I have a crush on someone. | บอกความลับหน่อยได้ไหม คิดว่าแอบชอบใครบางคน
+Mai: Ooh! Do I know them? | โอ้! ฉันรู้จักไหม
+Mook: Maybe. But please don't tell anyone! | อาจจะ แต่อย่าบอกใครนะ!
+Mai: Of course. Your secret is safe with me. | แน่นอน ความลับเธอปลอดภัยกับฉัน
+= secret | ความลับ ; crush | คนที่แอบชอบ ; safe | ปลอดภัย
+? A friend tells you a secret. What do you say? | เพื่อนบอกความลับ เธอจะพูดว่าอะไร | Don't worry, I won't tell anyone. Thanks for trusting me.
+? What makes a good friend? | เพื่อนที่ดีเป็นอย่างไร | A good friend keeps secrets, listens and tells you the truth.
+
+# news | Discussing a news story | อภิปรายข่าว
+Ben: Did you read about the new rule on single-use plastic bags? | อ่านข่าวเรื่องกฎใหม่เกี่ยวกับถุงพลาสติกใช้ครั้งเดียวหรือยัง
+Mai: Yes. Big stores won't give free bags anymore. | อ่านแล้ว ห้างใหญ่จะไม่แจกถุงฟรีอีก
+Ben: What do you think about it? | คิดยังไงกับเรื่องนี้
+Mai: I think it's a good start, but small shops should join too. | เป็นจุดเริ่มต้นที่ดี แต่ร้านเล็กควรร่วมด้วย
+= single-use | ใช้ครั้งเดียว ; anymore | อีกต่อไป ; a good start | จุดเริ่มต้นที่ดี
+? Tell me about a news story you heard recently. | เล่าข่าวที่เธอเพิ่งได้ยิน | I heard that a Thai student won an international science competition.
+? Give your opinion about a rule you heard about. | ให้ความเห็นเกี่ยวกับกฎที่เธอได้ยินมา | I think the helmet rule is good because it saves lives.
+
+# news | Agreeing partly | เห็นด้วยบางส่วน
+Tom: I think everyone should learn to code at school. | ฉันคิดว่าทุกคนควรเรียนเขียนโค้ดในโรงเรียน
+Mook: I partly agree. It's useful, but not everyone wants to be a programmer. | เห็นด้วยบางส่วน มีประโยชน์ แต่ไม่ใช่ทุกคนอยากเป็นโปรแกรมเมอร์
+Tom: That's true, but coding teaches problem-solving too. | จริง แต่การเขียนโค้ดสอนการแก้ปัญหาด้วย
+Mook: OK, maybe a basic course for everyone. | โอเค งั้นอาจเป็นวิชาพื้นฐานสำหรับทุกคน
+= partly | บางส่วน ; useful | มีประโยชน์ ; problem-solving | การแก้ปัญหา
+? Say you partly agree: "Students should wear their own clothes on Fridays." | บอกว่าเห็นด้วยบางส่วน: "นักเรียนควรใส่ชุดไปรเวทวันศุกร์" | I partly agree. It's fun, but some students might feel pressure to buy new clothes.
+? Should everyone learn a second foreign language? | ทุกคนควรเรียนภาษาต่างประเทศที่สองไหม | Yes, I think so, because it opens more job opportunities.
+
+# news | A local problem | ปัญหาในท้องถิ่น
+Mai: The road near our school has so many potholes. | ถนนใกล้โรงเรียนมีหลุมเยอะมาก
+Ben: Someone fell off a motorbike there last week. | สัปดาห์ที่แล้วมีคนตกมอเตอร์ไซค์ตรงนั้น
+Mai: We should write to the local council. | เราควรเขียนจดหมายถึงเทศบาล
+Ben: Let's take photos and collect signatures from students. | ถ่ายรูปแล้วรวบรวมรายชื่อนักเรียนกัน
+= pothole | หลุมบนถนน ; council | เทศบาล / สภา ; signature | ลายเซ็น / รายชื่อ
+? Describe a problem in your community. | อธิบายปัญหาในชุมชนของเธอ | There's a lot of rubbish near the river, and it smells bad.
+? Suggest a way to solve it. | เสนอวิธีแก้ | We could organise a clean-up day and ask the council for more bins.
+
+# service | Renting a bicycle | เช่าจักรยาน
+Tourist: Hi, how much is it to rent a bike for a day? | สวัสดี เช่าจักรยานหนึ่งวันเท่าไหร่
+Nok: Fifty baht a day. You need to leave your ID card. | วันละห้าสิบบาท ต้องฝากบัตรประชาชนไว้
+Tourist: Do you have helmets? | มีหมวกกันน็อกไหม
+Nok: Yes, they're free. Please bring the bike back by six. | มี ฟรี กรุณาคืนจักรยานก่อนหกโมงเย็น
+= rent | เช่า ; helmet | หมวกกันน็อก ; bring back | นำมาคืน
+? Rent something and ask about the rules. | เช่าของและถามกฎ | How much is it to rent a kayak? What time do I need to bring it back?
+? You're renting things to a tourist. Explain the price and rules. | เธอให้นักท่องเที่ยวเช่าของ อธิบายราคาและกฎ | It's one hundred baht per hour, and you must wear a life jacket.
+
+# service | Asking for help in a library | ขอความช่วยเหลือในห้องสมุด
+Mook: Excuse me, how do I find books on the computer system? | ขอโทษค่ะ ค้นหนังสือในระบบคอมพิวเตอร์ยังไง
+Librarian: Type the title or the author's name here. | พิมพ์ชื่อหนังสือหรือชื่อผู้แต่งตรงนี้
+Mook: It says "on loan". What does that mean? | ขึ้นว่า "ถูกยืม" หมายความว่าอะไร
+Librarian: Someone has borrowed it. You can reserve it. | มีคนยืมไปแล้ว จองไว้ได้
+= author | ผู้แต่ง ; on loan | ถูกยืม ; reserve | จอง
+? Ask a librarian how to find a book. | ถามบรรณารักษ์วิธีหาหนังสือ | Excuse me, I'm looking for a book about World War Two. Where can I find it?
+? Ask what a word on a sign means. | ถามความหมายของคำบนป้าย | Excuse me, what does "staff only" mean?
+
+# service | At the mobile phone shop | ที่ร้านโทรศัพท์มือถือ
+Staff: Can I help you? | ให้ช่วยอะไรไหม
+Tom: My screen is cracked. How much is a new one? | จอแตก เปลี่ยนจอใหม่เท่าไหร่
+Staff: For this model, about one thousand two hundred baht. | รุ่นนี้ประมาณหนึ่งพันสองร้อยบาท
+Tom: How long will it take? | ใช้เวลานานแค่ไหน
+= cracked | แตกร้าว ; screen | หน้าจอ ; model | รุ่น
+? Ask a shop to repair your phone. | ขอให้ร้านซ่อมโทรศัพท์ | My phone won't charge. Can you check it? How much will it cost?
+? Compare two options and choose one. | เปรียบเทียบสองทางเลือกแล้วเลือกหนึ่ง | Repairing it is cheaper, but a new phone will last longer. I'll repair it this time.
+
+# sport | Joining a gym class | เข้าคลาสออกกำลังกาย
+Instructor: Is this your first yoga class? | คลาสโยคะครั้งแรกเหรอ
+Mai: Yes. I'm not very flexible. | ใช่ค่ะ ตัวไม่ค่อยอ่อน
+Instructor: That's fine. Just do what feels comfortable. | ไม่เป็นไร ทำเท่าที่รู้สึกสบาย
+Mai: Thanks. Should I tell you if anything hurts? | ขอบคุณค่ะ ถ้าเจ็บตรงไหนต้องบอกไหมคะ
+= flexible | ยืดหยุ่น / ตัวอ่อน ; comfortable | สบาย ; hurt | เจ็บ
+? Tell a coach about your experience level. | บอกโค้ชเกี่ยวกับระดับประสบการณ์ | I'm a beginner. I've only played tennis a few times.
+? Ask a coach for advice to improve. | ขอคำแนะนำจากโค้ชเพื่อพัฒนา | What should I practise at home to get better?
+
+# sport | Discussing a football match | คุยเรื่องการแข่งฟุตบอล
+Ben: Did you watch the match last night? | ดูบอลเมื่อคืนไหม
+Tom: Yes! What a comeback! They were losing two-nil at half-time. | ดู! พลิกกลับมาสุดยอด! ครึ่งแรกตามอยู่สองศูนย์
+Ben: The last goal in the ninetieth minute was incredible. | ประตูสุดท้ายนาทีที่เก้าสิบสุดยอดมาก
+Tom: I jumped so high I woke up my parents! | กระโดดจนพ่อแม่ตื่นเลย!
+= comeback | การพลิกกลับมา ; half-time | พักครึ่ง ; incredible | เหลือเชื่อ
+? Describe an exciting moment in a game you watched. | อธิบายช่วงเวลาที่น่าตื่นเต้นในเกมที่เธอดู | In the last second, our player scored a three-point shot and we won!
+? Which sport is the most exciting to watch? Why? | กีฬาอะไรน่าดูที่สุด เพราะอะไร | Football, because anything can happen until the final whistle.
+
+# sport | Fair play | น้ำใจนักกีฬา
+Coach: Why did you stop playing? | ทำไมหยุดเล่น
+Mook: A player from the other team fell. I wanted to check she was OK. | ผู้เล่นทีมตรงข้ามล้ม อยากดูว่าเขาเป็นอะไรไหม
+Coach: That's great sportsmanship. I'm proud of you. | น้ำใจนักกีฬาดีมาก ภูมิใจในตัวเธอ
+Mook: Winning isn't everything. | ชัยชนะไม่ใช่ทุกอย่าง
+= sportsmanship | น้ำใจนักกีฬา ; check | ตรวจดู ; proud | ภูมิใจ
+? What does fair play mean to you? | น้ำใจนักกีฬาหมายถึงอะไรสำหรับเธอ | It means respecting the rules, the referee and the other team.
+? A teammate is cheating. What do you say? | เพื่อนร่วมทีมโกง เธอจะพูดว่าอะไร | Hey, that's not fair. Let's win the right way.

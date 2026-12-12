@@ -1,0 +1,215 @@
+# talk | Talking to a guest speaker | คุยกับวิทยากรรับเชิญ
+Ploy: Thank you for your talk. It was really eye-opening. | ขอบคุณสำหรับการบรรยาย เปิดหูเปิดตามากค่ะ
+Speaker: I'm glad you enjoyed it. Do you have a question? | ดีใจที่ชอบ มีคำถามไหมคะ
+Ploy: Yes. What was the hardest moment in your career? | ค่ะ ช่วงที่ยากที่สุดในอาชีพของคุณคืออะไรคะ
+Speaker: My first company failed. But I learned more from that than from success. | บริษัทแรกล้มเหลว แต่ได้เรียนรู้มากกว่าความสำเร็จ
+= eye-opening | เปิดหูเปิดตา ; career | อาชีพ ; fail | ล้มเหลว
+? Thank a speaker and ask a thoughtful question. | ขอบคุณวิทยากรและถามคำถามที่ดี | Thank you. What advice would you give to students like us?
+? Respond to an interesting answer. | ตอบรับคำตอบที่น่าสนใจ | That's really interesting. I never thought of failure that way.
+
+# talk | Expressing an opinion tactfully | แสดงความเห็นอย่างมีชั้นเชิง
+Max: I think our class trip should be to the beach again. | ผมว่าทริปห้องเราควรไปทะเลอีก
+Lin: That could be fun. Although, some people might prefer something new. | ก็สนุกนะ แต่บางคนอาจอยากไปที่ใหม่
+Max: Like what? | เช่นอะไร
+Lin: Maybe a farm stay or Khao Yai. We could do a quick vote. | อาจพักฟาร์มหรือเขาใหญ่ เราโหวตเร็วๆ กันได้
+= tactfully | อย่างมีชั้นเชิง ; although | แม้ว่า ; vote | โหวต
+? Disagree without sounding rude. | ไม่เห็นด้วยโดยไม่หยาบคาย | That's one option. Another idea could be...
+? Suggest a fair way to decide. | เสนอวิธีตัดสินใจที่ยุติธรรม | Let's list the options and vote anonymously.
+
+# talk | Talking about pet peeves | คุยเรื่องสิ่งที่รำคาญใจ
+Fah: My biggest pet peeve is people who talk during films. | สิ่งที่รำคาญที่สุดคือคนคุยระหว่างดูหนัง
+Kai: Mine is when people walk slowly in the middle of the pavement. | ของผมคือคนเดินช้าๆ กลางทางเท้า
+Fah: Ha! That's so annoying when you're late. | ฮ่า! น่ารำคาญมากตอนรีบ
+Kai: Exactly. What about people who don't reply to messages? | ใช่เลย แล้วคนที่ไม่ตอบข้อความล่ะ
+= pet peeve | สิ่งที่รำคาญใจ ; pavement | ทางเท้า ; reply | ตอบ
+? Describe something small that annoys you. | อธิบายเรื่องเล็กๆ ที่ทำให้รำคาญ | I hate it when people chew loudly.
+? Keep a light conversation going. | ทำให้บทสนทนาเบาๆ ดำเนินต่อ | Same here! What else drives you crazy?
+
+# phone | Calling to complain about noise | โทรร้องเรียนเรื่องเสียงดัง
+Security: Condo security, how can I help? | รปภ.คอนโด มีอะไรให้ช่วยครับ
+Nam: There's very loud music from room 1204. It's past midnight. | ห้อง 1204 เปิดเพลงดังมาก เลยเที่ยงคืนแล้ว
+Security: I'm sorry. I'll go up and speak to them now. | ขออภัยครับ ผมจะขึ้นไปคุยเดี๋ยวนี้
+Nam: Thank you. I have an exam in the morning. | ขอบคุณครับ ผมมีสอบตอนเช้า
+= security | รปภ. ความปลอดภัย ; past midnight | เลยเที่ยงคืน ; speak to | คุยกับ
+? Make a polite complaint by phone. | ร้องเรียนอย่างสุภาพทางโทรศัพท์ | Hi, there's water leaking from the ceiling in my room.
+? Explain why it's urgent. | อธิบายว่าทำไมเร่งด่วน | My baby sister can't sleep.
+
+# phone | Checking a reservation | ตรวจสอบการจอง
+Staff: Green Hostel, good evening. | กรีนโฮสเทล สวัสดีตอนเย็นค่ะ
+Ice: Hi. I booked online, but I didn't get a confirmation email. | สวัสดีค่ะ หนูจองออนไลน์ แต่ไม่ได้อีเมลยืนยัน
+Staff: What name is the booking under? | จองในชื่ออะไรคะ
+Ice: Ice Siriporn, for two nights from Friday. | ไอซ์ ศิริพร สองคืนตั้งแต่วันศุกร์ค่ะ
+= reservation | การจอง ; confirmation | การยืนยัน ; under | ภายใต้ชื่อ
+? Call to check a booking. | โทรตรวจสอบการจอง | I'd like to check my table booking for tonight.
+? Give booking details clearly. | ให้รายละเอียดการจองอย่างชัดเจน | It's for four people, under the name Wong, at seven.
+
+# phone | Asking a teacher for help by message | ส่งข้อความขอความช่วยเหลือจากครู
+Tee: Good evening, Ms. Pim. Sorry to message so late. | สวัสดีตอนเย็นครับครูพิม ขอโทษที่ส่งข้อความดึก
+Ms. Pim: That's OK, Tee. What's the problem? | ไม่เป็นไรตี๋ มีปัญหาอะไร
+Tee: I can't open the file for tomorrow's assignment. | ผมเปิดไฟล์งานที่ต้องส่งพรุ่งนี้ไม่ได้ครับ
+Ms. Pim: I'll send it again as a PDF. Let me know if it works. | ครูจะส่งใหม่เป็นพีดีเอฟ บอกครูด้วยว่าเปิดได้ไหม
+= assignment | งานที่มอบหมาย ; file | ไฟล์ ; let me know | บอกให้รู้
+? Write a polite message to a teacher. | เขียนข้อความสุภาพถึงครู | Dear Mr. Lee, could you explain question 4 again?
+? Apologise for contacting someone late. | ขอโทษที่ติดต่อดึก | Sorry to bother you in the evening.
+
+# sos | A fire in the school lab | ไฟไหม้ในห้องแล็บ
+Teacher: Everyone, step back! The beaker caught fire! | ทุกคนถอยออกมา! บีกเกอร์ติดไฟ!
+Win: Should I throw water on it? | ควรสาดน้ำไหมครับ
+Teacher: No! It's oil. Pass me the fire blanket. | ไม่! เป็นน้ำมัน ส่งผ้าห่มกันไฟมา
+Win: Here! It's out now. | นี่ครับ! ดับแล้ว
+= beaker | บีกเกอร์ ; caught fire | ติดไฟ ; fire blanket | ผ้าห่มกันไฟ
+? Explain why some fires need special treatment. | อธิบายว่าทำไมไฟบางชนิดต้องดับแบบพิเศษ | You can't use water on oil fires because it makes them spread.
+? Follow emergency instructions. | ทำตามคำสั่งในเหตุฉุกเฉิน | OK, I'll open the windows and get the extinguisher.
+
+# sos | A friend took something unknown at a party | เพื่อนกินอะไรไม่รู้ในงานเลี้ยง
+Kai: Ben is acting strangely. Someone gave him a drink. | เบนทำตัวแปลกๆ มีคนให้เครื่องดื่มเขา
+Fon: He can barely stand. We need help now. | เขายืนแทบไม่ไหว ต้องขอความช่วยเหลือเดี๋ยวนี้
+Kai: Should we call his parents or an ambulance? | ควรโทรหาพ่อแม่เขาหรือรถพยาบาล
+Fon: Ambulance first. Then his parents. Stay with him. | รถพยาบาลก่อน แล้วพ่อแม่ อยู่กับเขาไว้
+= strangely | แปลกๆ ; barely | แทบไม่ ; ambulance | รถพยาบาล
+? Explain what to do if a friend seems unwell at a party. | อธิบายว่าทำอย่างไรเมื่อเพื่อนดูไม่สบายในงานเลี้ยง | Don't leave them alone, and get medical help quickly.
+? Give a safety tip about drinks. | ให้คำแนะนำความปลอดภัยเรื่องเครื่องดื่ม | Never leave your drink alone or accept one from a stranger.
+
+# sos | A motorbike accident in the rain | อุบัติเหตุมอเตอร์ไซค์ตอนฝนตก
+Nok: My brother slipped on his motorbike. His arm might be broken. | พี่ชายรถลื่นล้ม แขนอาจหัก
+Operator: Is he conscious and breathing normally? | เขารู้สึกตัวและหายใจปกติไหม
+Nok: Yes, but he's in a lot of pain. | ค่ะ แต่เจ็บมาก
+Operator: Keep his arm still. An ambulance will be there in ten minutes. | ให้แขนอยู่นิ่งๆ รถพยาบาลจะไปถึงในสิบนาที
+= slip | ลื่น ; conscious | รู้สึกตัว ; still | นิ่ง
+? Answer an emergency operator's questions. | ตอบคำถามเจ้าหน้าที่ฉุกเฉิน | Yes, he's awake. He's bleeding from his leg.
+? Give your exact location. | บอกตำแหน่งที่แน่นอน | We're on Nimman Road, in front of the coffee shop.
+
+# fix | Correcting a mistake in a hotel bill | แก้ไขบิลโรงแรมที่ผิด
+Dad: There's a charge for the minibar, but we didn't use it. | มีค่ามินิบาร์ แต่เราไม่ได้ใช้
+Receptionist: Let me check... Housekeeping says two drinks were missing. | ขอตรวจสอบ... แม่บ้านบอกว่าเครื่องดื่มหายไปสองขวด
+Ploy: Those were our own drinks from the 7-Eleven. | นั่นเครื่องดื่มของเราเองจากร้านสะดวกซื้อ
+Receptionist: I'm sorry for the mistake. I'll remove the charge. | ขออภัยในความผิดพลาด จะลบรายการให้
+= charge | ค่าใช้จ่าย ; minibar | มินิบาร์ ; remove | ลบออก
+? Question a charge politely. | สอบถามค่าใช้จ่ายอย่างสุภาพ | I think we've been charged for a meal we didn't order.
+? Explain the facts clearly. | อธิบายข้อเท็จจริงอย่างชัดเจน | We checked out at 10, so we shouldn't pay for late checkout.
+
+# fix | Disagreement over a group grade | ความเห็นไม่ตรงกันเรื่องคะแนนกลุ่ม
+Mint: Teacher, could we talk about our group grade? | ครูคะ ขอคุยเรื่องคะแนนกลุ่มได้ไหมคะ
+Teacher: Of course. What's the concern? | ได้สิ กังวลเรื่องอะไร
+Mint: One member didn't contribute, but we all got the same mark. | สมาชิกคนหนึ่งไม่ได้ช่วยเลย แต่ทุกคนได้คะแนนเท่ากัน
+Teacher: I see. Next time, let's use peer evaluation forms. | เข้าใจ ครั้งหน้ามาใช้แบบประเมินเพื่อนกัน
+= concern | ความกังวล ; contribute | มีส่วนร่วม ; peer evaluation | การประเมินโดยเพื่อน
+? Raise a fairness issue with a teacher. | หยิบยกเรื่องความยุติธรรมกับครู | I don't think the grading was fair. Could you explain the criteria?
+? Suggest a fairer system. | เสนอระบบที่ยุติธรรมกว่า | Each person could write what they did.
+
+# fix | A problem with an online class | ปัญหาคลาสออนไลน์
+Tee: Teacher, I keep getting kicked out of the meeting. | ครูครับ ผมหลุดจากห้องประชุมตลอด
+Teacher: Is your internet stable? | อินเทอร์เน็ตเสถียรไหม
+Tee: It's a storm here. Can I watch the recording later? | ที่นี่พายุเข้าครับ ผมดูบันทึกทีหลังได้ไหมครับ
+Teacher: Yes, I'll upload it tonight. | ได้ ครูจะอัปโหลดคืนนี้
+= kicked out | ถูกเตะออก หลุด ; stable | เสถียร ; recording | บันทึก
+? Explain a technical problem in class. | อธิบายปัญหาทางเทคนิคในชั้นเรียน | My microphone isn't working. I'll type my answers.
+? Ask for an alternative. | ขอทางเลือกอื่น | Could you send me the slides by email?
+
+# feel | Feeling insecure | รู้สึกไม่มั่นใจในตัวเอง
+Ann: Everyone in the English club speaks so well. I feel stupid. | ทุกคนในชมรมภาษาอังกฤษพูดเก่งมาก ฉันรู้สึกโง่
+Bank: You're not stupid. You only joined last month. | เธอไม่โง่ เพิ่งเข้าเดือนที่แล้วเอง
+Ann: But my accent is so strong. | แต่สำเนียงฉันแรงมาก
+Bank: Accents are fine. People understand you, and that's what matters. | สำเนียงไม่เป็นไร คนเข้าใจเธอ นั่นคือสิ่งสำคัญ
+= insecure | ไม่มั่นใจในตัวเอง ; accent | สำเนียง ; matter | สำคัญ
+? Describe a time you felt less confident. | เล่าเรื่องที่รู้สึกไม่มั่นใจ | I felt insecure when I moved to a school where everyone was rich.
+? Reassure someone who feels insecure. | ทำให้คนที่ไม่มั่นใจสบายใจ | Everyone starts somewhere. You're improving every week.
+
+# feel | Feeling grateful for a teacher | รู้สึกขอบคุณครู
+Por: Mr. Somchai, I just wanted to say thank you. | ครูสมชายครับ ผมแค่อยากขอบคุณ
+Mr. Somchai: For what, Por? | เรื่องอะไรล่ะ ปอ
+Por: In M2, you stayed after school to help me with maths. Now I want to be an engineer. | ตอน ม.2 ครูอยู่หลังเลิกเรียนช่วยผมเรื่องคณิต ตอนนี้ผมอยากเป็นวิศวกร
+Mr. Somchai: That means so much. I'm proud of you. | มีความหมายมากเลย ครูภูมิใจในตัวเธอ
+= grateful | ขอบคุณ ซาบซึ้ง ; stay after | อยู่ต่อหลัง ; means so much | มีความหมายมาก
+? Thank someone for something they did in the past. | ขอบคุณใครสักคนสำหรับสิ่งที่เขาทำในอดีต | Thank you for believing in me when I wanted to quit.
+? Explain how their help changed you. | อธิบายว่าความช่วยเหลือของเขาเปลี่ยนเธออย่างไร | Because of you, I started reading every day.
+
+# feel | Feeling frustrated with slow progress | หงุดหงิดที่พัฒนาช้า
+Jay: I've practised guitar for six months, and I'm still bad. | ผมฝึกกีตาร์หกเดือนแล้ว ยังเล่นไม่ดีเลย
+Teacher: Record yourself today and compare it with your first video. | อัดตัวเองวันนี้แล้วเทียบกับคลิปแรก
+Jay: Oh wow. I didn't realise how much better I am now. | ว้าว ไม่รู้เลยว่าตอนนี้ดีขึ้นมากขนาดนี้
+Teacher: Progress is slow day to day, but big over months. | พัฒนาการช้าในแต่ละวัน แต่มากในหลายเดือน
+= frustrated | หงุดหงิด ; progress | ความก้าวหน้า ; realise | ตระหนัก
+? Describe something you're frustrated with. | อธิบายสิ่งที่ทำให้หงุดหงิด | I'm frustrated because my English listening isn't improving.
+? Suggest a way to see progress. | เสนอวิธีมองเห็นความก้าวหน้า | Keep a diary of what you learn each week.
+
+# news | A protest in the news | การประท้วงในข่าว
+Lin: Farmers protested in Bangkok about low rice prices. | ชาวนาประท้วงในกรุงเทพฯ เรื่องราคาข้าวต่ำ
+Ken: Did it cause traffic problems? | ทำให้รถติดไหม
+Lin: Yes, but many people supported them online. | ใช่ แต่หลายคนสนับสนุนพวกเขาในออนไลน์
+Ken: It's a hard balance between their rights and daily life. | เป็นการหาสมดุลที่ยากระหว่างสิทธิของเขากับชีวิตประจำวัน
+= protest | ประท้วง ; support | สนับสนุน ; rights | สิทธิ
+? Summarise a news event neutrally. | สรุปข่าวอย่างเป็นกลาง | Students gathered to ask for cheaper public transport.
+? Discuss two sides of an issue. | อภิปรายสองด้านของประเด็น | People have the right to protest, but others need to get to work.
+
+# news | Social media trends in the news | กระแสโซเชียลในข่าว
+Mai: There's a dangerous challenge going viral where teens jump off bridges. | มีชาเลนจ์อันตรายที่วัยรุ่นกระโดดจากสะพานกำลังเป็นไวรัล
+Tee: That's crazy. Why do people do it? | บ้ามาก ทำไมคนทำ
+Mai: For views and likes, I guess. | เพื่อยอดวิวกับไลก์มั้ง
+Tee: Platforms should remove those videos faster. | แพลตฟอร์มควรลบคลิปพวกนั้นเร็วกว่านี้
+= challenge | การท้าทาย ; viral | แพร่กระจาย ไวรัล ; platform | แพลตฟอร์ม
+? Discuss a risk of social media trends. | อภิปรายความเสี่ยงจากกระแสโซเชียล | Some trends make people spend money they don't have.
+? Suggest who should take responsibility. | เสนอว่าใครควรรับผิดชอบ | Parents, schools and apps all need to work together.
+
+# news | Talking about a new education policy | คุยเรื่องนโยบายการศึกษาใหม่
+Fah: The government wants every school to teach coding from primary level. | รัฐบาลอยากให้ทุกโรงเรียนสอนโค้ดดิ้งตั้งแต่ประถม
+Ben: Good idea, but do rural schools have enough computers? | ไอเดียดี แต่โรงเรียนชนบทมีคอมพิวเตอร์พอไหม
+Fah: Probably not. And they need trained teachers. | คงไม่พอ แล้วต้องมีครูที่ผ่านการอบรมด้วย
+Ben: So the policy needs real funding to work. | ดังนั้นนโยบายต้องมีงบจริงจึงจะได้ผล
+= policy | นโยบาย ; rural | ชนบท ; funding | เงินทุน
+? Evaluate a new policy. | ประเมินนโยบายใหม่ | It's a good idea, but it might be hard to put into practice.
+? Point out what's needed for success. | ชี้สิ่งที่จำเป็นต่อความสำเร็จ | They need to train teachers before they start.
+
+# service | Booking a medical check-up | จองตรวจสุขภาพ
+Receptionist: Which health package would you like? | ต้องการแพ็กเกจตรวจสุขภาพแบบไหนคะ
+Mum: The basic one for my daughter, before she starts university. | แบบพื้นฐานสำหรับลูกสาว ก่อนเข้ามหาวิทยาลัยค่ะ
+Receptionist: It includes a blood test and chest X-ray. She shouldn't eat for eight hours before. | รวมตรวจเลือดและเอกซเรย์ปอด ต้องงดอาหารแปดชั่วโมงก่อนตรวจ
+Mint: Can I drink water? | ดื่มน้ำได้ไหมคะ
+= package | แพ็กเกจ ; blood test | ตรวจเลือด ; X-ray | เอกซเรย์
+? Ask about what a service includes. | ถามว่าบริการรวมอะไรบ้าง | Does the package include an eye test?
+? Ask about preparation rules. | ถามเรื่องการเตรียมตัว | Should I bring anything with me?
+
+# service | Asking for a bank loan for study | ขอสินเชื่อการศึกษา
+Officer: The student loan fund can cover your tuition fees. | กองทุนเงินให้กู้ยืมเพื่อการศึกษาครอบคลุมค่าเล่าเรียนได้
+Kai: When do I need to start paying it back? | ต้องเริ่มคืนเมื่อไรครับ
+Officer: Two years after you graduate, with very low interest. | สองปีหลังจบการศึกษา ดอกเบี้ยต่ำมาก
+Kai: What documents do I need to apply? | ต้องใช้เอกสารอะไรในการสมัครครับ
+= loan | เงินกู้ ; tuition fees | ค่าเล่าเรียน ; interest | ดอกเบี้ย
+? Ask key questions about borrowing money. | ถามคำถามสำคัญเกี่ยวกับการกู้เงิน | How much can I borrow, and what's the interest rate?
+? Ask about the application process. | ถามเรื่องขั้นตอนการสมัคร | Is there a deadline to apply?
+
+# service | At a car rental counter | ที่เคาน์เตอร์เช่ารถ
+Staff: Can I see your driving licence and passport? | ขอดูใบขับขี่และหนังสือเดินทางค่ะ
+Dad: Here. Is insurance included in the price? | นี่ครับ ราคารวมประกันไหมครับ
+Staff: Basic insurance, yes. Full cover is 300 baht extra per day. | ประกันพื้นฐานรวมค่ะ แบบคุ้มครองเต็มเพิ่มวันละ 300 บาท
+Fah: Dad, let's get full cover. The roads up north are steep. | พ่อ เอาแบบคุ้มครองเต็มเถอะ ถนนทางเหนือชัน
+= rental | การเช่า ; full cover | คุ้มครองเต็มรูปแบบ ; steep | ชัน
+? Ask about options when renting something. | ถามตัวเลือกเมื่อเช่าของ | Is there a GPS in the car?
+? Give a reason for choosing an option. | ให้เหตุผลในการเลือก | Let's take the bigger car because we have a lot of bags.
+
+# sport | Starting a school sports club | ตั้งชมรมกีฬาในโรงเรียน
+Ice: There's no frisbee club at our school. Let's start one! | โรงเรียนเราไม่มีชมรมจานร่อน มาตั้งกัน!
+Nam: We need a teacher advisor and at least ten members. | ต้องมีครูที่ปรึกษาและสมาชิกอย่างน้อยสิบคน
+Ice: Ms. Fon plays frisbee on weekends. I'll ask her. | ครูฝนเล่นจานร่อนวันหยุด ฉันจะไปถาม
+Nam: I'll make a poster and post it on the school page. | ผมจะทำโปสเตอร์แล้วโพสต์ในเพจโรงเรียน
+= advisor | ที่ปรึกษา ; member | สมาชิก ; poster | โปสเตอร์
+? Propose starting a new club. | เสนอตั้งชมรมใหม่ | I'd like to start a chess club. Who wants to join?
+? Plan the first steps. | วางแผนขั้นแรก | First we need a room and a time to meet.
+
+# sport | Sports and friendship | กีฬากับมิตรภาพ
+Por: I didn't know anyone when I joined the basketball team. | ตอนเข้าทีมบาสผมไม่รู้จักใครเลย
+Ann: And now? | แล้วตอนนี้ล่ะ
+Por: They're my closest friends. We've been through so many games together. | เป็นเพื่อนสนิทที่สุด ผ่านการแข่งมาด้วยกันเยอะ
+Ann: Sport really brings people together. | กีฬาทำให้คนใกล้ชิดกันจริงๆ
+= closest | ใกล้ชิดที่สุด ; through | ผ่าน ; bring together | ทำให้ใกล้ชิดกัน
+? Explain how sport or a club helped you make friends. | อธิบายว่ากีฬาหรือชมรมช่วยให้มีเพื่อนอย่างไร | I met my best friend in the swimming team.
+? Describe the value of teamwork. | อธิบายคุณค่าของการทำงานเป็นทีม | You learn to trust others and share success.
+
+# sport | Too much pressure in sport | แรงกดดันในกีฬามากเกินไป
+Mint: My coach shouts at us every time we make a mistake. | โค้ชตะโกนใส่เราทุกครั้งที่ทำพลาด
+Dad: How does that make you feel? | ทำให้ลูกรู้สึกยังไง
+Mint: Scared to try new things. I don't enjoy it anymore. | กลัวที่จะลองอะไรใหม่ ไม่สนุกแล้ว
+Dad: Let's talk to the coach together. Sport should be challenging, not frightening. | ไปคุยกับโค้ชด้วยกัน กีฬาควรท้าทาย ไม่ใช่น่ากลัว
+= shout | ตะโกน ; challenging | ท้าทาย ; frightening | น่ากลัว
+? Explain how pressure affects performance. | อธิบายว่าแรงกดดันส่งผลต่อผลงานอย่างไร | When I'm scared of mistakes, I play worse.
+? Suggest a healthier coaching style. | เสนอวิธีโค้ชที่ดีกว่า | Coaches should explain mistakes calmly and praise effort.

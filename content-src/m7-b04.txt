@@ -1,0 +1,539 @@
+# life | Cooking for myself on a tight budget | ทำอาหารกินเองงบน้อย
+Nok: I spent too much on food delivery last month. | เดือนที่แล้วฉันจ่ายค่าส่งอาหารมากเกินไป
+Ben: Why not cook rice and simple dishes in your room? | ทำไมไม่หุงข้าวกับทำกับข้าวง่าย ๆ ในห้อง
+Nok: My dorm only allows a rice cooker and a kettle. | หอให้ใช้แค่หม้อหุงข้าวกับกาต้มน้ำ
+Ben: You can steam eggs and vegetables in a rice cooker. It's surprisingly versatile. | นึ่งไข่กับผักในหม้อหุงข้าวได้ ใช้ได้หลายอย่างเกินคาด
+= tight budget | งบจำกัด ; kettle | กาต้มน้ำ ; versatile | ใช้ได้หลากหลาย
+? What cheap meal can you make? | เธอทำอาหารราคาถูกอะไรได้บ้าง | Fried rice with egg.
+? Suggest a creative solution. | เสนอทางแก้ที่สร้างสรรค์ | Why not try using a rice cooker?
+
+# life | Getting a student card replaced | ทำบัตรนักศึกษาใหม่
+Ploy: I lost my student card and I can't enter the library. | ทำบัตรนักศึกษาหายเข้าห้องสมุดไม่ได้
+Arm: You need to go to the registration office with your ID card. | ต้องไปสำนักทะเบียนพร้อมบัตรประชาชน
+Ploy: Is there a fee? | เสียค่าธรรมเนียมไหม
+Arm: Yes, one hundred baht, and it takes about three days. | เสีย หนึ่งร้อยบาท ใช้เวลาประมาณสามวัน
+= replace | ทำใหม่ ทดแทน ; registration office | สำนักทะเบียน ; fee | ค่าธรรมเนียม
+? What important item have you lost? | เธอเคยทำของสำคัญอะไรหาย | My wallet, once.
+? Ask about a procedure. | ถามเรื่องขั้นตอน | What documents do I need to bring?
+
+# life | Choosing between living alone and with friends | เลือกอยู่คนเดียวหรืออยู่กับเพื่อน
+Ben: Next year, do you want to live alone or share? | ปีหน้าอยากอยู่คนเดียวหรือแชร์
+Nok: Living alone is quieter, but it gets lonely. | อยู่คนเดียวเงียบกว่า แต่เหงา
+Ben: Sharing is cheaper and you always have someone to talk to. | แชร์ถูกกว่าและมีคนคุยตลอด
+Nok: True, but you have less privacy. It's a trade-off. | จริง แต่ความเป็นส่วนตัวน้อยลง ได้อย่างเสียอย่าง
+= lonely | เหงา ; privacy | ความเป็นส่วนตัว ; trade-off | การได้อย่างเสียอย่าง
+? Would you rather live alone or with friends? | อยากอยู่คนเดียวหรือกับเพื่อน | With friends, it's more fun.
+? List advantages and disadvantages. | บอกข้อดีข้อเสีย | The advantage is cost, but the disadvantage is noise.
+
+# people | Helping a friend who is struggling in class | ช่วยเพื่อนที่เรียนไม่ทัน
+Arm: Jay failed the quiz again. He looks really stressed. | เจย์สอบย่อยตกอีกแล้ว ดูเครียดมาก
+Ploy: Maybe we could invite him to our study group. | เราอาจชวนเขาเข้ากลุ่มติวของเรา
+Arm: Good idea, but let's ask kindly so he doesn't feel embarrassed. | ดี แต่ถามดี ๆ จะได้ไม่อาย
+Ploy: I'll just say we need one more person for practice questions. | ฉันจะบอกว่าเราต้องการอีกคนมาทำโจทย์ฝึก
+= struggle | ลำบาก ไม่ทัน ; study group | กลุ่มติว ; embarrassed | อาย
+? How do you help a friend without embarrassing them? | ช่วยเพื่อนโดยไม่ให้อายยังไง | Offer help privately.
+? Invite someone kindly. | ชวนอย่างใจดี | We'd love it if you joined us.
+
+# people | My roommate's partner is always over | แฟนรูมเมทมาค้างตลอด
+Nok: My roommate's boyfriend has stayed here five nights this week. | แฟนรูมเมทมาค้างห้าคืนในสัปดาห์นี้
+Ben: Does he help pay for electricity? | เขาช่วยจ่ายค่าไฟไหม
+Nok: No, and I can't study with someone else in the room. | ไม่ และฉันอ่านหนังสือไม่ได้ถ้ามีคนอื่นในห้อง
+Ben: You should set some ground rules with her. | เธอควรตั้งกติกากับเขา
+= stay over | ค้าง ; ground rules | กติกาพื้นฐาน ; electricity | ไฟฟ้า
+? What rules should roommates agree on? | รูมเมทควรตกลงกฎอะไร | Guests can only stay on weekends.
+? Raise a sensitive topic. | พูดเรื่องละเอียดอ่อน | Can we talk about something that's been bothering me?
+
+# people | Making friends with an older student | เป็นเพื่อนกับรุ่นพี่
+Ploy: P'Mai helped me so much with my first-year project. | พี่ใหม่ช่วยโปรเจกต์ปีหนึ่งฉันมาก
+Arm: Seniors in our faculty are really supportive. | รุ่นพี่คณะเราช่วยเหลือดีจริง ๆ
+Ploy: I want to thank her. Should I buy her coffee? | อยากขอบคุณ ควรเลี้ยงกาแฟไหม
+Arm: Sure, and maybe one day you'll help a junior the same way. | ได้สิ และวันหนึ่งเธออาจช่วยรุ่นน้องแบบเดียวกัน
+= senior | รุ่นพี่ ; supportive | ช่วยเหลือ สนับสนุน ; junior | รุ่นน้อง
+? Who has helped you in your studies? | ใครเคยช่วยเธอเรื่องเรียน | My older cousin.
+? Thank someone sincerely. | ขอบคุณอย่างจริงใจ | I really appreciate all your help.
+
+# school | Understanding a difficult reading | ทำความเข้าใจบทความยาก
+Ben: This journal article is full of words I don't know. | บทความวารสารนี้เต็มไปด้วยคำที่ไม่รู้
+Nok: Read the abstract and conclusion first to get the main idea. | อ่านบทคัดย่อกับบทสรุปก่อนเพื่อจับใจความ
+Ben: Then I read the whole thing? | แล้วค่อยอ่านทั้งหมดเหรอ
+Nok: Yes, and only look up the words that appear many times. | ใช่ และค้นเฉพาะคำที่เจอบ่อย
+= journal article | บทความวารสาร ; abstract | บทคัดย่อ ; look up | ค้นหา
+? How do you deal with hard texts? | เธอรับมือกับเนื้อหายากยังไง | I read it twice and take notes.
+? Share a study strategy. | แบ่งปันวิธีเรียน | Start with the summary, then read the details.
+
+# school | Missing an exam because of illness | ขาดสอบเพราะป่วย
+Arm: I had a fever on the day of the midterm. | วันสอบกลางภาคฉันเป็นไข้
+Ploy: Did you get a medical certificate? | ได้ใบรับรองแพทย์ไหม
+Arm: Yes. Will the lecturer let me take a make-up exam? | ได้ อาจารย์จะให้สอบชดเชยไหม
+Ploy: Usually, if you email within three days with the certificate. | ปกติให้ ถ้าอีเมลภายในสามวันพร้อมใบรับรอง
+= medical certificate | ใบรับรองแพทย์ ; make-up exam | สอบชดเชย ; fever | ไข้
+? What would you do if you missed an exam? | ถ้าขาดสอบเธอจะทำยังไง | Contact the teacher immediately.
+? Explain an absence. | อธิบายการขาด | I was sick and have a doctor's note.
+
+# school | Debating in an English class | โต้วาทีในคลาสภาษาอังกฤษ
+Nok: The motion is that social media does more harm than good. | ญัตติคือโซเชียลมีเดียมีโทษมากกว่าประโยชน์
+Ben: I'm on the opposing team. It connects people worldwide. | ฉันอยู่ฝ่ายค้าน มันเชื่อมคนทั่วโลก
+Nok: But it also spreads fake news and causes anxiety. | แต่ก็กระจายข่าวปลอมและทำให้วิตกกังวล
+Ben: That's a fair point, but the problem is how we use it. | ประเด็นดี แต่ปัญหาคือวิธีที่เราใช้
+= motion | ญัตติ ; opposing | ฝ่ายตรงข้าม ; spread | กระจาย
+? Do you think social media is good or bad? | เธอคิดว่าโซเชียลมีเดียดีหรือไม่ดี | Both, it depends on the user.
+? Disagree but accept a point. | ไม่เห็นด้วยแต่ยอมรับประเด็น | That's true, but I still think it does more harm.
+
+# food | Trying spicy food with a foreign friend | กินเผ็ดกับเพื่อนต่างชาติ
+Sam: Is this som tam very spicy? | ส้มตำนี่เผ็ดมากไหม
+Ploy: I asked for one chilli, so it should be mild. | ฉันสั่งพริกเม็ดเดียว น่าจะไม่เผ็ดมาก
+Sam: My mouth is on fire! This is mild? | ปากไหม้เลย นี่ไม่เผ็ดเหรอ
+Ploy: Sorry! Eat some sticky rice. It helps more than water. | ขอโทษ กินข้าวเหนียว ช่วยได้มากกว่าน้ำ
+= mild | ไม่เผ็ดมาก อ่อน ; chilli | พริก ; sticky rice | ข้าวเหนียว
+? How spicy do you like your food? | เธอชอบอาหารเผ็ดแค่ไหน | Medium spicy.
+? Recommend a Thai dish to a foreigner. | แนะนำอาหารไทยให้ชาวต่างชาติ | Try khao man gai. It isn't spicy.
+
+# food | Ordering coffee the way I like it | สั่งกาแฟแบบที่ชอบ
+Barista: What can I get you? | รับอะไรดีคะ
+Arm: An iced latte with oat milk, less sweet, please. | ลาเต้เย็นนมโอ๊ต หวานน้อยครับ
+Barista: Twenty-five percent sugar? | น้ำตาลยี่สิบห้าเปอร์เซ็นต์ไหมคะ
+Arm: Perfect. And could I have it in my own cup? | พอดีเลย ใส่แก้วผมเองได้ไหมครับ
+= oat milk | นมโอ๊ต ; less sweet | หวานน้อย ; own cup | แก้วของตัวเอง
+? How do you order your favourite drink? | เธอสั่งเครื่องดื่มโปรดยังไง | Thai tea, less ice, please.
+? Make a special request. | ขอแบบพิเศษ | Could you make it without sugar?
+
+# food | Food allergies at a group dinner | แพ้อาหารในมื้อเย็นกลุ่ม
+Nok: Does this dish have peanuts? My friend is allergic. | จานนี้มีถั่วลิสงไหม เพื่อนแพ้
+Waiter: Yes, the sauce does. I can make one without it. | มีครับในซอส ทำแบบไม่ใส่ได้
+Nok: Please also use a clean pan. Even a little can be dangerous. | ช่วยใช้กระทะสะอาดด้วย แค่นิดเดียวก็อันตราย
+Waiter: Of course. I'll tell the chef right away. | ได้ครับ จะบอกเชฟทันที
+= allergic | แพ้ ; peanut | ถั่วลิสง ; chef | เชฟ
+? Are you allergic to anything? | เธอแพ้อะไรไหม | I'm allergic to shrimp.
+? Explain a dietary need. | อธิบายความต้องการด้านอาหาร | I can't eat pork, could you change it?
+
+# fun | Going to a music festival | ไปเทศกาลดนตรี
+Ben: I got tickets for the music festival in Khao Yai! | ได้ตั๋วเทศกาลดนตรีเขาใหญ่แล้ว
+Ploy: Lucky! Who's headlining? | โชคดี ใครเป็นศิลปินหลัก
+Ben: A famous indie band from Japan. We're camping for two nights. | วงอินดี้ดังจากญี่ปุ่น เราจะตั้งแคมป์สองคืน
+Ploy: Bring sunscreen and a raincoat. The weather changes fast there. | เอาครีมกันแดดกับเสื้อกันฝนไป อากาศที่นั่นเปลี่ยนเร็ว
+= headline | เป็นศิลปินหลัก ; camping | ตั้งแคมป์ ; sunscreen | ครีมกันแดด
+? Have you been to a concert or festival? | เคยไปคอนเสิร์ตหรือเทศกาลไหม | Yes, a K-pop concert.
+? Give practical advice for an event. | ให้คำแนะนำสำหรับงาน | Arrive early to get a good spot.
+
+# fun | Learning a new hobby online | เรียนงานอดิเรกใหม่ออนไลน์
+Arm: I've been learning guitar from online videos. | ฉันหัดกีตาร์จากวิดีโอออนไลน์
+Nok: How's it going? | เป็นยังไงบ้าง
+Arm: My fingers hurt, but I can play four chords now. | นิ้วเจ็บ แต่ตอนนี้เล่นได้สี่คอร์ด
+Nok: That's enough for hundreds of songs! Play one for me. | พอสำหรับเพลงเป็นร้อยแล้ว เล่นให้ฟังหน่อย
+= chord | คอร์ด ; hobby | งานอดิเรก ; hurt | เจ็บ
+? What hobby would you like to learn? | อยากเรียนงานอดิเรกอะไร | Drawing, or maybe photography.
+? Ask someone to show their skill. | ขอให้แสดงฝีมือ | Can you show me how you do it?
+
+# fun | Photography walk in the old town | เดินถ่ายรูปในย่านเมืองเก่า
+Ploy: The photography club is doing a walk in Talat Noi on Sunday. | ชมรมถ่ายภาพเดินถ่ายรูปตลาดน้อยวันอาทิตย์
+Ben: I only have a phone camera. Is that OK? | มีแค่กล้องมือถือ ได้ไหม
+Ploy: Of course. It's about seeing interesting angles, not expensive gear. | ได้สิ มันคือการมองมุมน่าสนใจ ไม่ใช่อุปกรณ์แพง
+Ben: Great. I love the street art there. | ดีมาก ชอบสตรีทอาร์ตที่นั่น
+= angle | มุม ; gear | อุปกรณ์ ; street art | ศิลปะริมถนน
+? What do you like to photograph? | เธอชอบถ่ายรูปอะไร | Food and sunsets.
+? Reassure someone they can join. | ยืนยันว่าเขาร่วมได้ | Don't worry, anyone can join.
+
+# shop | Buying furniture for a new room | ซื้อเฟอร์นิเจอร์ห้องใหม่
+Nok: I need a desk and a bookshelf, but I have no car. | ต้องการโต๊ะกับชั้นหนังสือแต่ไม่มีรถ
+Arm: The furniture store delivers for free if you spend over three thousand. | ร้านเฟอร์นิเจอร์ส่งฟรีถ้าซื้อเกินสามพัน
+Nok: Do I have to assemble them myself? | ต้องประกอบเองไหม
+Arm: Yes, but it's easy. I'll help if you buy me dinner. | ใช่ แต่ง่าย ฉันช่วยถ้าเลี้ยงข้าว
+= furniture | เฟอร์นิเจอร์ ; deliver | จัดส่ง ; assemble | ประกอบ
+? What furniture do you need for studying? | ต้องการเฟอร์นิเจอร์อะไรสำหรับเรียน | A good chair and a lamp.
+? Offer help in exchange. | เสนอช่วยแลกกัน | I'll help you if you help me with my essay.
+
+# shop | Buying a used motorbike | ซื้อมอเตอร์ไซค์มือสอง
+Ben: This bike is only fifteen thousand baht. | คันนี้แค่หนึ่งหมื่นห้าพันบาท
+Ploy: Check the mileage and ask for the service history. | ดูเลขไมล์และขอประวัติการซ่อมบำรุง
+Ben: The seller says the tax and registration are up to date. | คนขายบอกภาษีและทะเบียนเป็นปัจจุบัน
+Ploy: Still, take a mechanic with you before you pay. | ถึงอย่างนั้นก็พาช่างไปดูก่อนจ่าย
+= mileage | ระยะทางที่วิ่ง ; registration | ทะเบียน ; mechanic | ช่างยนต์
+? What would you check before buying something used? | ก่อนซื้อของมือสองจะตรวจอะไร | Whether it works properly.
+? Advise caution. | แนะนำให้ระวัง | Don't pay until you've checked it carefully.
+
+# shop | Using a student discount | ใช้ส่วนลดนักศึกษา
+Arm: Do you have a student discount? | มีส่วนลดนักศึกษาไหม
+Cashier: Yes, ten percent with a valid student card. | มีค่ะ สิบเปอร์เซ็นต์ถ้ามีบัตรนักศึกษาที่ยังไม่หมดอายุ
+Arm: Here it is. Does it apply to sale items too? | นี่ครับ ใช้กับสินค้าลดราคาด้วยไหม
+Cashier: Sorry, only full-price items. | ขอโทษค่ะ เฉพาะสินค้าราคาเต็ม
+= valid | ใช้ได้ ไม่หมดอายุ ; apply to | ใช้กับ ; full-price | ราคาเต็ม
+? Where do you use student discounts? | เธอใช้ส่วนลดนักศึกษาที่ไหน | At the cinema and bookshops.
+? Ask about conditions. | ถามเงื่อนไข | Are there any conditions?
+
+# travel | Taking a ferry to Koh Samet | นั่งเรือไปเกาะเสม็ด
+Nok: The last ferry to the island leaves at five. | เรือเที่ยวสุดท้ายไปเกาะออกห้าโมง
+Ben: We'll make it if the bus isn't late. | ทันถ้ารถบัสไม่สาย
+Nok: If we miss it, we can take a speedboat, but it's expensive. | ถ้าพลาดนั่งสปีดโบ๊ตได้ แต่แพง
+Ben: Let's leave Bangkok an hour earlier, just in case. | ออกจากกรุงเทพฯ เร็วขึ้นชั่วโมงหนึ่งเผื่อไว้
+= ferry | เรือข้ามฟาก ; speedboat | เรือเร็ว ; just in case | เผื่อไว้
+? What's your favourite island in Thailand? | เกาะที่ชอบที่สุดในไทยคือที่ไหน | Koh Chang.
+? Plan for a problem. | วางแผนรับมือปัญหา | If that happens, we'll take another bus.
+
+# travel | Couchsurfing for the first time | ลองพักแบบโซฟาเซิร์ฟฟิงครั้งแรก
+Ploy: I'm staying with a local host in Kuala Lumpur. | ฉันจะพักกับเจ้าบ้านท้องถิ่นที่กัวลาลัมเปอร์
+Arm: Is it safe? You don't know them. | ปลอดภัยไหม เธอไม่รู้จักเขา
+Ploy: She has over fifty good reviews, and I'll share my location with you. | เขามีรีวิวดีกว่าห้าสิบ และฉันจะแชร์ตำแหน่งให้เธอ
+Arm: OK. Bring a small gift from Thailand for her. | โอเค เอาของฝากจากไทยไปให้เขาด้วย
+= host | เจ้าบ้าน ; location | ตำแหน่ง ; local | ท้องถิ่น
+? Would you stay with a stranger while travelling? | เธอจะพักกับคนแปลกหน้าตอนเที่ยวไหม | Only with good reviews.
+? Express concern for a friend. | แสดงความเป็นห่วงเพื่อน | Please be careful and message me.
+
+# travel | Missing a connecting flight | ตกเครื่องต่อ
+Ben: Our first flight was delayed and we missed the connection. | เที่ยวแรกดีเลย์ ตกเที่ยวต่อ
+Agent: I can rebook you on the next flight at nine p.m. | ให้เปลี่ยนเป็นเที่ยวถัดไปสามทุ่มได้
+Ben: Will the airline provide a meal voucher? | สายการบินให้คูปองอาหารไหม
+Agent: Yes, here are two vouchers for the food court. | ได้ นี่คูปองสองใบสำหรับฟู้ดคอร์ท
+= connection | เที่ยวบินต่อ ; rebook | จองใหม่ ; voucher | คูปอง
+? What would you do during a long delay? | ระหว่างรอนานเธอจะทำอะไร | Read a book or call my family.
+? Ask for compensation politely. | ขอค่าชดเชยอย่างสุภาพ | Is there any compensation for the delay?
+
+# health | Sleeping badly before exams | นอนไม่หลับก่อนสอบ
+Arm: I only slept three hours before my exam. | ก่อนสอบนอนแค่สามชั่วโมง
+Nok: Were you studying or just worrying? | อ่านหนังสือหรือแค่กังวล
+Arm: Worrying. My mind wouldn't stop. | กังวล สมองไม่หยุดคิด
+Nok: Try writing your worries down before bed. It calms the mind. | ลองเขียนความกังวลก่อนนอน ช่วยให้ใจสงบ
+= worry | กังวล ; calm | สงบ ; mind | จิตใจ
+? How many hours do you sleep before an exam? | ก่อนสอบเธอนอนกี่ชั่วโมง | About six hours.
+? Share a relaxation technique. | แบ่งปันวิธีผ่อนคลาย | Breathe slowly for two minutes.
+
+# health | Getting my eyes tested | ตรวจสายตา
+Ploy: I can't read the whiteboard from the back anymore. | ฉันอ่านไวท์บอร์ดจากหลังห้องไม่ได้แล้ว
+Ben: You might need glasses. Have you had an eye test? | อาจต้องใส่แว่น เคยตรวจสายตาไหม
+Ploy: Not since high school. | ไม่ได้ตรวจตั้งแต่มัธยม
+Ben: The optician near the station does free tests. | ร้านแว่นใกล้สถานีตรวจฟรี
+= whiteboard | ไวท์บอร์ด ; glasses | แว่นตา ; optician | ช่างแว่น
+? Do you wear glasses or contact lenses? | เธอใส่แว่นหรือคอนแทคเลนส์ไหม | Glasses, for reading.
+? Describe a symptom. | บรรยายอาการ | Things look blurry when they're far away.
+
+# health | Quitting energy drinks | เลิกเครื่องดื่มชูกำลัง
+Nok: I drink three energy drinks a day during exam week. | สัปดาห์สอบฉันดื่มเครื่องดื่มชูกำลังวันละสามขวด
+Arm: That's a lot of caffeine and sugar. | คาเฟอีนกับน้ำตาลเยอะมาก
+Nok: I know. My heart races sometimes. | รู้ บางทีใจเต้นแรง
+Arm: That's a warning sign. Try cutting down to one, then switch to tea. | นั่นคือสัญญาณเตือน ลองลดเหลือขวดเดียวแล้วเปลี่ยนเป็นชา
+= caffeine | คาเฟอีน ; race | เต้นเร็ว ; cut down | ลด
+? How much caffeine do you have a day? | วันหนึ่งได้รับคาเฟอีนเท่าไหร่ | One coffee in the morning.
+? Suggest a gradual change. | เสนอการเปลี่ยนทีละน้อย | Start by having one less each day.
+
+# nature | Adopting a stray dog | รับเลี้ยงหมาจรจัด
+Ben: A stray puppy keeps following me to the dorm. | ลูกหมาจรตามฉันมาที่หอตลอด
+Ploy: Pets aren't allowed in the dorm, are they? | หอไม่ให้เลี้ยงสัตว์ใช่ไหม
+Ben: No. Maybe the animal shelter can find it a home. | ไม่ให้ บางทีศูนย์พักพิงสัตว์อาจหาบ้านให้ได้
+Ploy: Or ask on the campus pet group. Someone might adopt it. | หรือถามในกลุ่มสัตว์เลี้ยงมหาลัย อาจมีคนรับเลี้ยง
+= stray | จรจัด ; shelter | ศูนย์พักพิง ; adopt | รับเลี้ยง
+? Do you have a pet? | เธอมีสัตว์เลี้ยงไหม | Yes, a cat called Moji.
+? Suggest two options. | เสนอสองทางเลือก | You could either do this or try that.
+
+# nature | Water shortage in the dry season | ขาดน้ำในหน้าแล้ง
+Arm: My village has had no tap water for a week. | หมู่บ้านฉันไม่มีน้ำประปามาสัปดาห์หนึ่ง
+Nok: That's terrible. How are people managing? | แย่มาก คนอยู่กันยังไง
+Arm: Trucks bring water, but farmers are losing their crops. | มีรถขนน้ำมาให้ แต่ชาวนาเสียพืชผล
+Nok: We need better water storage and less waste in the cities. | เราต้องเก็บกักน้ำดีขึ้นและลดการใช้น้ำทิ้งในเมือง
+= shortage | การขาดแคลน ; crop | พืชผล ; storage | การเก็บกัก
+? How can people save water? | คนประหยัดน้ำได้ยังไง | Take shorter showers.
+? Describe a problem in your hometown. | บรรยายปัญหาในบ้านเกิด | Traffic is getting worse every year.
+
+# nature | Watching fireflies at night | ดูหิ่งห้อยตอนกลางคืน
+Ploy: We took a boat to see fireflies in Amphawa. | เรานั่งเรือไปดูหิ่งห้อยที่อัมพวา
+Ben: Were there many? | เยอะไหม
+Ploy: The trees were glowing like Christmas lights. | ต้นไม้ส่องแสงเหมือนไฟคริสต์มาส
+Ben: I read they're disappearing because of light pollution. | อ่านมาว่ามันหายไปเพราะมลภาวะทางแสง
+= firefly | หิ่งห้อย ; glow | เรืองแสง ; light pollution | มลภาวะทางแสง
+? What natural wonder would you like to see? | อยากเห็นความมหัศจรรย์ธรรมชาติอะไร | The northern lights.
+? Use a comparison to describe something. | ใช้การเปรียบเทียบบรรยาย | It looked like a sky full of stars.
+
+# tech | Phone storage is full | ความจำมือถือเต็ม
+Nok: I can't take any more photos. My storage is full. | ถ่ายรูปไม่ได้แล้ว ความจำเต็ม
+Arm: Delete apps you don't use and clear old chat media. | ลบแอปที่ไม่ใช้และล้างไฟล์แชทเก่า
+Nok: Chat media? | ไฟล์แชทเหรอ
+Arm: Yes, group chats save every video and sticker. They take gigabytes. | ใช่ แชทกลุ่มเก็บทุกวิดีโอและสติกเกอร์ กินเป็นกิกะไบต์
+= storage | ความจำ พื้นที่เก็บ ; delete | ลบ ; gigabyte | กิกะไบต์
+? How much storage does your phone have? | มือถือเธอมีความจำเท่าไหร่ | One hundred twenty-eight gigabytes.
+? Give a tech tip. | ให้เคล็ดลับเทคโนโลยี | Turn off auto-download in your chat app.
+
+# tech | Recognising a phishing email | รู้ทันอีเมลฟิชชิ่ง
+Ben: I got an email saying my university account will be closed. | ได้อีเมลบอกบัญชีมหาลัยจะถูกปิด
+Ploy: Check the sender's address. Is it from the university domain? | ดูที่อยู่ผู้ส่ง มาจากโดเมนมหาลัยไหม
+Ben: No, it's a strange Gmail address. | ไม่ เป็นจีเมลแปลก ๆ
+Ploy: Then it's phishing. Don't click the link, and report it to IT. | งั้นเป็นฟิชชิ่ง อย่ากดลิงก์ และแจ้งฝ่ายไอที
+= phishing | ฟิชชิ่ง หลอกลวงข้อมูล ; sender | ผู้ส่ง ; report | แจ้ง
+? How can you spot a fake email? | ดูอีเมลปลอมยังไง | Strange address and spelling mistakes.
+? Warn a friend. | เตือนเพื่อน | Don't click that, it looks suspicious.
+
+# tech | Using a citation tool | ใช้โปรแกรมทำบรรณานุกรม
+Arm: Formatting my references takes forever. | จัดรูปแบบอ้างอิงใช้เวลานานมาก
+Nok: Use a citation manager like Zotero. It does it automatically. | ใช้โปรแกรมจัดการอ้างอิงอย่าง Zotero ทำให้อัตโนมัติ
+Arm: Does it support APA style? | รองรับรูปแบบ APA ไหม
+Nok: Yes, and you can switch styles with one click. | รองรับ และเปลี่ยนรูปแบบได้คลิกเดียว
+= reference | การอ้างอิง ; citation | การอ้างอิงแหล่งที่มา ; format | จัดรูปแบบ
+? What apps help you study? | แอปอะไรช่วยเธอเรียน | A flashcard app.
+? Recommend a tool. | แนะนำเครื่องมือ | You should try this app. It saves a lot of time.
+
+# future | Choosing a career path | เลือกเส้นทางอาชีพ
+Ploy: My parents want me to be a doctor, but I love design. | พ่อแม่อยากให้เป็นหมอ แต่ฉันรักงานออกแบบ
+Ben: Have you told them how you feel? | บอกพวกท่านหรือยังว่ารู้สึกยังไง
+Ploy: Not really. I'm afraid they'll be disappointed. | ยังเลย กลัวท่านผิดหวัง
+Ben: Show them examples of successful designers. It might change their minds. | ให้ดูตัวอย่างนักออกแบบที่ประสบความสำเร็จ อาจเปลี่ยนใจได้
+= career path | เส้นทางอาชีพ ; disappointed | ผิดหวัง ; change your mind | เปลี่ยนใจ
+? What career interests you? | อาชีพอะไรที่เธอสนใจ | I'd like to be a teacher.
+? Explain your choice to your parents. | อธิบายการตัดสินใจกับพ่อแม่ | I know you worry, but this is what I love.
+
+# future | Preparing for a job interview | เตรียมสัมภาษณ์งาน
+Nok: What questions do they usually ask in interviews? | ปกติสัมภาษณ์ถามอะไร
+Arm: Tell me about yourself, and why do you want this job. | เล่าเรื่องตัวเอง และทำไมอยากได้งานนี้
+Nok: How do I answer the weakness question? | ตอบคำถามจุดอ่อนยังไง
+Arm: Mention a real weakness and how you're improving it. | พูดจุดอ่อนจริงและวิธีที่กำลังปรับปรุง
+= interview | การสัมภาษณ์ ; weakness | จุดอ่อน ; improve | พัฒนา
+? Why would someone hire you? | ทำไมใครจะจ้างเธอ | Because I'm hardworking and learn fast.
+? Answer an interview question. | ตอบคำถามสัมภาษณ์ | My weakness is public speaking, but I'm practising.
+
+# future | Saving money for the future | เก็บเงินเพื่ออนาคต
+Ben: I want to start saving, but I never have money left. | อยากเริ่มเก็บเงินแต่ไม่เคยเหลือ
+Ploy: Save first, then spend. Move ten percent on payday. | ออมก่อนแล้วค่อยใช้ โอนสิบเปอร์เซ็นต์วันเงินเข้า
+Ben: Only ten percent? | แค่สิบเปอร์เซ็นต์เหรอ
+Ploy: It adds up. Small habits build big results. | มันสะสมได้ นิสัยเล็ก ๆ สร้างผลลัพธ์ใหญ่
+= payday | วันเงินเดือนออก ; add up | สะสม ; habit | นิสัย
+? What are you saving for? | เธอเก็บเงินเพื่ออะไร | A trip to Japan.
+? Give simple financial advice. | ให้คำแนะนำการเงินง่าย ๆ | Save a little every month.
+
+# culture | Thai New Year traditions explained | อธิบายประเพณีสงกรานต์
+Sam: Why do people pour water on elders' hands at Songkran? | ทำไมสงกรานต์คนรดน้ำมือผู้ใหญ่
+Nok: It's called rod nam dam hua. We ask for blessings and show respect. | เรียกว่ารดน้ำดำหัว เราขอพรและแสดงความเคารพ
+Sam: So the water fights came later? | แล้วสาดน้ำมาทีหลังเหรอ
+Nok: Yes, the water fights are the fun modern part. | ใช่ การสาดน้ำเป็นส่วนสนุกสมัยใหม่
+= elder | ผู้ใหญ่ ผู้อาวุโส ; blessing | พร ; pour | ราด รด
+? What does your family do at Songkran? | ครอบครัวเธอทำอะไรช่วงสงกรานต์ | We visit my grandparents.
+? Explain the meaning behind a custom. | อธิบายความหมายของประเพณี | It's a way to start the year with good luck.
+
+# culture | Taking off shoes indoors | ถอดรองเท้าก่อนเข้าบ้าน
+Sam: Should I take my shoes off here? | ควรถอดรองเท้าตรงนี้ไหม
+Arm: Yes, in Thai homes and temples we always do. | ใช่ ในบ้านและวัดไทยเราถอดเสมอ
+Sam: What about shops? | แล้วร้านค้าล่ะ
+Arm: Some small shops too. If you see shoes outside, take yours off. | ร้านเล็กบางร้านด้วย ถ้าเห็นรองเท้าข้างนอกก็ถอด
+= take off | ถอด ; temple | วัด ; indoors | ในอาคาร
+? What should visitors know about Thai homes? | ผู้มาเยือนควรรู้อะไรเกี่ยวกับบ้านไทย | Take your shoes off at the door.
+? Give a cultural tip. | ให้เคล็ดลับวัฒนธรรม | A good rule is to follow what others do.
+
+# culture | Talking about family expectations | คุยเรื่องความคาดหวังของครอบครัว
+Lena: In my country, students often move out at eighteen. | ในประเทศฉัน นักศึกษามักย้ายออกตอนสิบแปด
+Ben: In Thailand, many people live with family until they marry. | ในไทยหลายคนอยู่กับครอบครัวจนแต่งงาน
+Lena: Is that because of money or culture? | เพราะเงินหรือวัฒนธรรม
+Ben: Both. Family ties are very strong here. | ทั้งสองอย่าง ความผูกพันในครอบครัวที่นี่แน่นแฟ้นมาก
+= expectation | ความคาดหวัง ; move out | ย้ายออก ; family ties | ความผูกพันในครอบครัว
+? When do you think young people should move out? | คิดว่าคนหนุ่มสาวควรย้ายออกเมื่อไหร่ | When they have a stable job.
+? Explain a difference without judging. | อธิบายความต่างโดยไม่ตัดสิน | Neither is better, they're just different.
+
+# talk | Asking someone to repeat | ขอให้พูดซ้ำ
+Sam: The meeting room is on the fourteenth floor. | ห้องประชุมอยู่ชั้นสิบสี่
+Ploy: Sorry, did you say fourteen or forty? | ขอโทษ พูดว่าสิบสี่หรือสี่สิบ
+Sam: Fourteen. One, four. | สิบสี่ หนึ่ง สี่
+Ploy: Thanks. My listening isn't perfect yet. | ขอบคุณ การฟังฉันยังไม่สมบูรณ์
+= floor | ชั้น ; repeat | พูดซ้ำ ; listening | การฟัง
+? What do you say when you don't understand? | เมื่อไม่เข้าใจเธอพูดว่าอะไร | Could you say that again, please?
+? Check a detail. | ตรวจสอบรายละเอียด | Just to confirm, was that Tuesday?
+
+# talk | Giving a compliment | ชมคนอื่น
+Arm: Your presentation was really clear today. | วันนี้พรีเซนต์ชัดเจนมาก
+Nok: Thanks! I was so nervous. | ขอบคุณ ตื่นเต้นมาก
+Arm: It didn't show at all. The examples were great. | ไม่เห็นเลย ตัวอย่างดีมาก
+Nok: That means a lot. Thank you for saying that. | มีความหมายมาก ขอบคุณที่พูดแบบนั้น
+= compliment | คำชม ; clear | ชัดเจน ; show | แสดงออก ปรากฏ
+? How do you accept a compliment? | เธอรับคำชมยังไง | I just say thank you.
+? Compliment someone's work. | ชมผลงานของคนอื่น | Great job! I really liked your ideas.
+
+# talk | Talking about the weather | คุยเรื่องอากาศ
+Lena: Is it always this hot in April? | เมษายนร้อนแบบนี้ตลอดไหม
+Ben: April is the hottest month. It cools down a bit in May with the rain. | เมษาร้อนที่สุด พฤษภาเย็นลงหน่อยเพราะฝน
+Lena: What's the best time to visit the north? | ช่วงไหนดีที่สุดไปภาคเหนือ
+Ben: December. The mornings are cool and misty. | ธันวาคม ตอนเช้าเย็นสบายและมีหมอก
+= hottest | ร้อนที่สุด ; cool down | เย็นลง ; misty | มีหมอก
+? What's your favourite season? | ฤดูที่เธอชอบที่สุดคืออะไร | The cool season.
+? Start small talk. | เริ่มคุยเล่น | Hot today, isn't it?
+
+# phone | Calling a delivery driver | โทรหาคนส่งของ
+Driver: Hello, I'm at your building but the gate is locked. | สวัสดีครับ ผมอยู่ที่ตึกแต่ประตูล็อก
+Ploy: Sorry, I'll come down. Please wait two minutes. | ขอโทษค่ะ จะลงไป รอสองนาทีนะคะ
+Driver: OK, I'm next to the blue motorbike. | ได้ครับ ผมอยู่ข้างมอเตอร์ไซค์สีฟ้า
+Ploy: Got it. I'm coming now. | รับทราบ กำลังไปค่ะ
+= gate | ประตูรั้ว ; locked | ล็อก ; come down | ลงมา
+? What do you say to a delivery driver? | เธอพูดอะไรกับคนส่งของ | Please leave it at the front desk.
+? Give directions on the phone. | บอกทางทางโทรศัพท์ | Turn left at the 7-Eleven, it's the white building.
+
+# phone | Calling a friend to cancel plans | โทรยกเลิกนัดเพื่อน
+Ben: Hey, I'm really sorry, but I can't make it tonight. | เฮ้ ขอโทษจริง ๆ คืนนี้ไปไม่ได้
+Nok: Oh, is everything OK? | อ้าว ทุกอย่างโอเคไหม
+Ben: My group project meeting moved to this evening. | ประชุมโปรเจกต์กลุ่มย้ายมาเย็นนี้
+Nok: No worries. Let's reschedule for Saturday. | ไม่เป็นไร เลื่อนเป็นวันเสาร์
+= cancel | ยกเลิก ; make it | ไปได้ ทัน ; reschedule | เลื่อนนัด
+? How do you cancel plans politely? | เธอยกเลิกนัดอย่างสุภาพยังไง | Apologise and suggest another day.
+? Suggest a new time. | เสนอเวลาใหม่ | How about next Friday instead?
+
+# phone | Calling the bank about a blocked card | โทรหาธนาคารเรื่องบัตรถูกระงับ
+Agent: Thank you for calling. How may I help? | ขอบคุณที่โทรมา ให้ช่วยอะไรคะ
+Arm: My debit card was blocked after I entered the wrong PIN. | บัตรเดบิตถูกระงับหลังใส่รหัสผิด
+Agent: For security, can you confirm your date of birth? | เพื่อความปลอดภัย ยืนยันวันเกิดได้ไหมคะ
+Arm: Yes, the fifth of March, two thousand and five. | ได้ครับ ห้ามีนาคม สองพันห้า
+= debit card | บัตรเดบิต ; PIN | รหัส PIN ; confirm | ยืนยัน
+? What information does a bank ask for? | ธนาคารถามข้อมูลอะไรบ้าง | My name, ID number and birthday.
+? Explain what happened. | อธิบายว่าเกิดอะไรขึ้น | I entered the wrong number three times.
+
+# sos | Earthquake in a tall building | แผ่นดินไหวในตึกสูง
+Nok: The building is shaking! | ตึกสั่น
+Ben: Get under the desk and hold on! | หลบใต้โต๊ะแล้วจับไว้
+Nok: It's stopped. Should we take the lift down? | หยุดแล้ว ลงลิฟต์ไหม
+Ben: No, use the stairs. Lifts can be dangerous after an earthquake. | ไม่ ใช้บันได ลิฟต์อาจอันตรายหลังแผ่นดินไหว
+= earthquake | แผ่นดินไหว ; shake | สั่น ; stairs | บันได
+? What should you do in an earthquake? | ควรทำอะไรตอนแผ่นดินไหว | Drop, cover and hold on.
+? Give a quick instruction. | ให้คำสั่งสั้น ๆ | Stay down and cover your head!
+
+# sos | Friend has an asthma attack | เพื่อนหอบหืดกำเริบ
+Ploy: Jay can't breathe properly! | เจย์หายใจไม่ค่อยออก
+Arm: He has asthma. Where's his inhaler? | เขาเป็นหอบหืด ยาพ่นอยู่ไหน
+Ploy: In his bag. Here! | ในกระเป๋า นี่
+Arm: Sit him up straight. If it doesn't help in five minutes, call 1669. | ให้นั่งตัวตรง ถ้าห้านาทียังไม่ดีขึ้นโทร 1669
+= asthma | หอบหืด ; inhaler | ยาพ่น ; breathe | หายใจ
+? Do you know any first aid? | เธอรู้การปฐมพยาบาลไหม | A little, I learned CPR in school.
+? Stay calm and take charge. | ใจเย็นและควบคุมสถานการณ์ | Everyone step back and give him space.
+
+# sos | Locked out late at night | เข้าห้องไม่ได้ตอนดึก
+Ben: I left my key card inside and the office is closed. | ลืมคีย์การ์ดไว้ในห้อง ออฟฟิศปิดแล้ว
+Nok: Is there an emergency number for the dorm? | หอมีเบอร์ฉุกเฉินไหม
+Ben: Yes, it's on the notice board. I'll call the night guard. | มี อยู่ที่บอร์ดประกาศ จะโทรหายามกะดึก
+Nok: Good. You can wait in my room until he comes. | ดี รอในห้องฉันจนเขามาได้
+= key card | คีย์การ์ด ; notice board | บอร์ดประกาศ ; guard | ยาม
+? What would you do if you were locked out? | ถ้าเข้าห้องไม่ได้จะทำยังไง | Call the landlord or a locksmith.
+? Offer help to a friend in trouble. | เสนอช่วยเพื่อนที่มีปัญหา | You can stay with me tonight.
+
+# fix | Correcting a mistake in my essay after submitting | แก้ข้อผิดพลาดในเรียงความหลังส่ง
+Arm: I submitted the wrong file for my essay! | ส่งไฟล์เรียงความผิด
+Ploy: Is the submission portal still open? | ระบบส่งงานยังเปิดอยู่ไหม
+Arm: Yes, until midnight, but it only allows one upload. | เปิดถึงเที่ยงคืน แต่อัปโหลดได้ครั้งเดียว
+Ploy: Email the lecturer now and attach the correct file. Be honest. | อีเมลอาจารย์ตอนนี้แนบไฟล์ที่ถูก บอกตามตรง
+= submit | ส่ง ; portal | ระบบ ช่องทาง ; attach | แนบ
+? Have you ever sent the wrong file? | เคยส่งไฟล์ผิดไหม | Yes, I sent a draft once.
+? Admit a mistake to a teacher. | ยอมรับผิดกับอาจารย์ | I'm sorry, I accidentally uploaded the wrong version.
+
+# fix | Overcharged at a taxi | โดนเรียกค่าแท็กซี่เกิน
+Nok: The meter says ninety baht, but you asked for two hundred. | มิเตอร์บอกเก้าสิบบาทแต่คุณขอสองร้อย
+Driver: There was a lot of traffic. | รถติดมาก
+Nok: The meter already includes the traffic time. | มิเตอร์รวมเวลารถติดแล้ว
+Driver: OK, OK. Ninety baht is fine. | โอเค ๆ เก้าสิบบาทก็ได้
+= meter | มิเตอร์ ; overcharge | คิดเงินเกิน ; include | รวม
+? Have you ever been overcharged? | เคยโดนคิดเงินเกินไหม | Yes, at a tourist market.
+? Stand up for yourself politely. | ปกป้องสิทธิ์ตัวเองอย่างสุภาพ | I'm sorry, but that's not the correct price.
+
+# fix | Fixing a broken friendship | ซ่อมแซมมิตรภาพ
+Ben: Ploy and I haven't spoken since our argument. | ฉันกับพลอยไม่คุยกันตั้งแต่ทะเลาะ
+Arm: What was it about? | เรื่องอะไร
+Ben: Something small. I said her idea was boring. | เรื่องเล็ก ฉันบอกว่าไอเดียเธอน่าเบื่อ
+Arm: Send her a message and apologise. Small things become big when you wait. | ส่งข้อความขอโทษ เรื่องเล็กจะใหญ่ถ้ารอนาน
+= argument | การทะเลาะ ; apologise | ขอโทษ ; boring | น่าเบื่อ
+? How do you make up with a friend? | เธอคืนดีกับเพื่อนยังไง | I say sorry and buy them a snack.
+? Apologise for hurtful words. | ขอโทษที่พูดทำร้าย | I'm sorry for what I said. It wasn't fair.
+
+# feel | Nervous before speaking English | ตื่นเต้นก่อนพูดภาษาอังกฤษ
+Ploy: I freeze every time I have to speak English in class. | ฉันนิ่งไปทุกครั้งที่ต้องพูดอังกฤษในคลาส
+Sam: Your English is good, though. | แต่ภาษาอังกฤษเธอดีนะ
+Ploy: I worry about making mistakes in front of everyone. | กังวลว่าจะผิดต่อหน้าทุกคน
+Sam: Everyone makes mistakes. People care about your ideas, not perfect grammar. | ทุกคนผิดได้ คนสนใจความคิดเธอ ไม่ใช่ไวยากรณ์ที่สมบูรณ์
+= freeze | นิ่ง ชะงัก ; mistake | ความผิดพลาด ; grammar | ไวยากรณ์
+? When do you feel nervous? | เธอรู้สึกตื่นเต้นเมื่อไหร่ | When I speak in front of a group.
+? Comfort someone who is nervous. | ปลอบคนที่ตื่นเต้น | You'll be fine. Just speak slowly.
+
+# feel | Missing my hometown | คิดถึงบ้านเกิด
+Arm: I miss the quiet of my village in Isaan. | คิดถึงความเงียบของหมู่บ้านในอีสาน
+Nok: Bangkok must feel crowded. | กรุงเทพฯ คงรู้สึกแออัด
+Arm: Very. And I miss my mum's sticky rice and grilled chicken. | มาก และคิดถึงข้าวเหนียวไก่ย่างของแม่
+Nok: There's an Isaan restaurant near campus. Let's go this weekend. | มีร้านอีสานใกล้มหาลัย ไปสุดสัปดาห์นี้กัน
+= hometown | บ้านเกิด ; crowded | แออัด ; grilled | ย่าง
+? What do you miss most about home? | เธอคิดถึงอะไรที่บ้านมากที่สุด | My dog and my mum's cooking.
+? Cheer someone up. | ทำให้คนอารมณ์ดีขึ้น | Let's do something fun to take your mind off it.
+
+# feel | Jealous of a friend's success | อิจฉาความสำเร็จของเพื่อน
+Nok: Mai got the scholarship I applied for. | ใหม่ได้ทุนที่ฉันสมัคร
+Ben: How do you feel about it? | รู้สึกยังไง
+Nok: Happy for her, but also a little jealous, honestly. | ดีใจกับเขา แต่ก็อิจฉานิดหน่อย พูดตรง ๆ
+Ben: That's normal. Use it as motivation for the next one. | เป็นเรื่องปกติ ใช้เป็นแรงผลักดันสำหรับครั้งหน้า
+= jealous | อิจฉา ; scholarship | ทุนการศึกษา ; motivation | แรงจูงใจ
+? Is it OK to feel jealous sometimes? | อิจฉาบางครั้งโอเคไหม | Yes, it's a normal feeling.
+? Turn a negative feeling into a positive one. | เปลี่ยนความรู้สึกลบเป็นบวก | Next time, I'll prepare even better.
+
+# news | University announces free mental health service | มหาลัยประกาศบริการสุขภาพจิตฟรี
+Ploy: The university now offers free counselling for all students. | ตอนนี้มหาลัยมีบริการให้คำปรึกษาฟรีสำหรับนักศึกษาทุกคน
+Arm: That's great news. Is it confidential? | ข่าวดีมาก เป็นความลับไหม
+Ploy: Yes, completely. You can book online. | ใช่ เป็นความลับทั้งหมด จองออนไลน์ได้
+Arm: I think many students will use it, especially during exams. | คิดว่าหลายคนจะใช้ โดยเฉพาะช่วงสอบ
+= counselling | การให้คำปรึกษา ; confidential | เป็นความลับ ; announce | ประกาศ
+? Why is mental health important for students? | ทำไมสุขภาพจิตสำคัญกับนักศึกษา | Because stress affects learning.
+? Give your opinion on news. | แสดงความเห็นต่อข่าว | I think this is a really positive step.
+
+# news | Electric buses on the streets | รถเมล์ไฟฟ้าบนถนน
+Ben: Have you noticed the new electric buses? | สังเกตรถเมล์ไฟฟ้าใหม่ไหม
+Nok: Yes! They're quiet and have air-conditioning. | ใช่ เงียบและมีแอร์
+Ben: The government says they'll replace all old buses by twenty thirty. | รัฐบาลบอกจะแทนรถเก่าทั้งหมดภายในปี 2030
+Nok: That should really help with air pollution. | น่าจะช่วยเรื่องมลพิษทางอากาศได้มาก
+= electric | ไฟฟ้า ; replace | แทนที่ ; pollution | มลพิษ
+? What change would improve your city? | อะไรจะทำให้เมืองเธอดีขึ้น | More bike lanes.
+? Predict the effect of a change. | คาดการณ์ผลของการเปลี่ยนแปลง | This will probably make the air cleaner.
+
+# news | A viral video of a kind act | คลิปไวรัลความมีน้ำใจ
+Nok: Did you see the video of the motorbike taxi driver? | เห็นคลิปพี่วินมอเตอร์ไซค์ไหม
+Arm: The one who returned a wallet with fifty thousand baht? | คนที่คืนกระเป๋าเงินห้าหมื่นบาทใช่ไหม
+Nok: Yes. The owner gave him a reward, but he refused. | ใช่ เจ้าของให้รางวัลแต่เขาปฏิเสธ
+Arm: Stories like that restore my faith in people. | เรื่องแบบนี้ทำให้กลับมาเชื่อในคนอีกครั้ง
+= viral | ไวรัล แพร่กระจายเร็ว ; reward | รางวัล ; refuse | ปฏิเสธ
+? Tell me about a kind act you've seen. | เล่าความมีน้ำใจที่เคยเห็น | Someone gave their seat to an old man.
+? React to a heart-warming story. | แสดงปฏิกิริยาต่อเรื่องอบอุ่นใจ | That's so touching!
+
+# service | Asking at the international office | สอบถามที่สำนักงานวิเทศสัมพันธ์
+Ploy: Hi, I'm interested in the exchange programme to Korea. | สวัสดีค่ะ สนใจโครงการแลกเปลี่ยนเกาหลี
+Officer: Great. You need a GPA of at least three point zero. | ดีมาก ต้องมีเกรดเฉลี่ยอย่างน้อยสามจุดศูนย์
+Ploy: What about language requirements? | แล้วเงื่อนไขภาษาล่ะคะ
+Officer: An English test score, and Korean is a bonus, not required. | คะแนนสอบอังกฤษ ภาษาเกาหลีเป็นข้อได้เปรียบ ไม่บังคับ
+= exchange programme | โครงการแลกเปลี่ยน ; GPA | เกรดเฉลี่ย ; requirement | เงื่อนไข
+? Where would you go on exchange? | เธอจะไปแลกเปลี่ยนที่ไหน | Korea or Taiwan.
+? Ask about requirements. | ถามเงื่อนไข | What do I need to apply?
+
+# service | Returning a library book late | คืนหนังสือห้องสมุดช้า
+Arm: Sorry, this book is a week overdue. | ขอโทษครับ เล่มนี้เกินกำหนดหนึ่งสัปดาห์
+Librarian: The fine is five baht a day, so thirty-five baht. | ค่าปรับวันละห้าบาท รวมสามสิบห้าบาท
+Arm: That's fair. Can I pay by QR code? | สมเหตุสมผล จ่ายด้วยคิวอาร์ได้ไหม
+Librarian: Yes, scan here. Next time you can renew online. | ได้ สแกนตรงนี้ ครั้งหน้าต่ออายุออนไลน์ได้
+= overdue | เกินกำหนด ; fine | ค่าปรับ ; scan | สแกน
+? Have you ever paid a fine? | เคยจ่ายค่าปรับไหม | Yes, for parking.
+? Accept responsibility. | ยอมรับความรับผิดชอบ | That's my fault. I'll pay it.
+
+# service | Asking for help at the pharmacy | ขอความช่วยเหลือที่ร้านยา
+Nok: I have a sore throat and a runny nose. | เจ็บคอและน้ำมูกไหล
+Pharmacist: Any fever? | มีไข้ไหม
+Nok: No, just tired. | ไม่มี แค่เหนื่อย
+Pharmacist: Take these lozenges and drink warm water. See a doctor if it lasts a week. | อมยาอมนี้และดื่มน้ำอุ่น ถ้าเป็นถึงสัปดาห์ไปหาหมอ
+= sore throat | เจ็บคอ ; runny nose | น้ำมูกไหล ; lozenge | ยาอม
+? What do you say at a pharmacy? | เธอพูดอะไรที่ร้านยา | I have a headache. What do you recommend?
+? Describe how you feel when sick. | บรรยายอาการเวลาป่วย | I feel tired and my head hurts.
+
+# sport | Joining the university volleyball team | เข้าทีมวอลเลย์บอลมหาลัย
+Ben: Volleyball tryouts are on Friday. Are you going? | คัดตัววอลเลย์วันศุกร์ ไปไหม
+Ploy: I'm thinking about it, but I'm short for a volleyball player. | กำลังคิด แต่ตัวเตี้ยสำหรับนักวอลเลย์
+Ben: You could be a libero. They need quick defenders. | เป็นลิเบโร่ได้ เขาต้องการผู้รับที่ว่องไว
+Ploy: Good point. I'm fast. I'll give it a try. | จริง ฉันเร็ว จะลองดู
+= tryout | การคัดตัว ; defender | ผู้เล่นฝ่ายรับ ; give it a try | ลองดู
+? What position would you play? | เธอจะเล่นตำแหน่งอะไร | Goalkeeper.
+? Encourage someone to try. | ให้กำลังใจให้ลอง | Why not? You've got nothing to lose.
+
+# sport | Muay Thai class for beginners | คลาสมวยไทยสำหรับมือใหม่
+Lena: I want to try Muay Thai while I'm in Thailand. | อยากลองมวยไทยตอนอยู่ไทย
+Arm: There's a beginner class at the sports centre. | มีคลาสมือใหม่ที่ศูนย์กีฬา
+Lena: Is it very tough? | หนักมากไหม
+Arm: The warm-up is hard, but the trainer goes step by step. | วอร์มอัพหนัก แต่เทรนเนอร์สอนทีละขั้น
+= beginner | มือใหม่ ; tough | หนัก ยาก ; warm-up | การอบอุ่นร่างกาย
+? Have you tried Muay Thai? | เคยลองมวยไทยไหม | Once, at a summer camp.
+? Recommend a local activity to a visitor. | แนะนำกิจกรรมท้องถิ่นให้ผู้มาเยือน | You should try a Muay Thai class.
+
+# sport | Losing an important match | แพ้นัดสำคัญ
+Nok: We lost the semi-final by one point. | เราแพ้รอบรองชนะเลิศหนึ่งแต้ม
+Ben: That's painful. You played really well, though. | เจ็บปวด แต่เล่นดีมากนะ
+Nok: I missed the last shot. I feel terrible. | ฉันยิงลูกสุดท้ายพลาด รู้สึกแย่มาก
+Ben: One shot doesn't decide a game. The whole team made mistakes. | ลูกเดียวไม่ได้ตัดสินเกม ทั้งทีมก็พลาดเหมือนกัน
+= semi-final | รอบรองชนะเลิศ ; shot | การยิง ; decide | ตัดสิน
+? How do you handle losing? | เธอรับมือกับการแพ้ยังไง | I learn from it and practise more.
+? Support a teammate. | ให้กำลังใจเพื่อนร่วมทีม | Don't blame yourself. We'll win next time.

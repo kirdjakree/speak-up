@@ -1,0 +1,539 @@
+# life | Ironing a shirt for a formal event | รีดเสื้อสำหรับงานทางการ
+Jin: I have a formal dinner tonight and my shirt is wrinkled. | คืนนี้มีดินเนอร์ทางการแต่เสื้อยับ
+Pim: There's an iron in the common room. | ห้องส่วนกลางมีเตารีด
+Jin: I've never ironed anything in my life. | ไม่เคยรีดอะไรเลยในชีวิต
+Pim: Start with the collar, then the sleeves. Keep it moving or it will burn. | เริ่มที่ปก แล้วแขนเสื้อ เลื่อนไปเรื่อย ๆ ไม่งั้นไหม้
+= wrinkled | ยับ ; collar | ปกเสื้อ ; sleeve | แขนเสื้อ
+? What do you wear to formal events? | เธอใส่อะไรไปงานทางการ | A white shirt and black trousers.
+? Teach a simple skill. | สอนทักษะง่าย ๆ | First do this, then move on to that.
+
+# life | Commuting by motorbike taxi | เดินทางด้วยวินมอเตอร์ไซค์
+Pim: The traffic is terrible. Let's take a motorbike taxi. | รถติดมาก นั่งวินกัน
+Jin: Is it safe? I've never taken one. | ปลอดภัยไหม ไม่เคยนั่ง
+Pim: Wear the helmet they give you and hold on tight. | ใส่หมวกกันน็อกที่เขาให้และจับแน่น ๆ
+Jin: OK. How much is it to the faculty? | โอเค ไปคณะเท่าไหร่
+= motorbike taxi | วินมอเตอร์ไซค์ ; helmet | หมวกกันน็อก ; hold on | จับไว้
+? How do you avoid traffic jams? | เธอหลีกเลี่ยงรถติดยังไง | I leave home very early.
+? Ask about a price. | ถามราคา | How much does it cost to go to the station?
+
+# life | Managing my time with a planner | จัดเวลาด้วยแพลนเนอร์
+Tee: How do you remember all your deadlines? | จำเดดไลน์ทั้งหมดได้ยังไง
+Aom: I write everything in a weekly planner every Sunday. | ฉันเขียนทุกอย่างลงแพลนเนอร์ทุกวันอาทิตย์
+Tee: Paper or digital? | กระดาษหรือดิจิทัล
+Aom: Digital, so I get reminders on my phone. | ดิจิทัล จะได้มีการแจ้งเตือนในมือถือ
+= deadline | กำหนดส่ง ; planner | สมุดวางแผน ; reminder | การแจ้งเตือน
+? How do you organise your week? | เธอจัดสัปดาห์ยังไง | I make a to-do list every morning.
+? Explain your routine. | อธิบายกิจวัตร | Every Sunday, I plan the next week.
+
+# people | Being honest with a friend about their work | พูดตรงกับเพื่อนเรื่องงาน
+Aom: What do you think of my short film? Be honest. | คิดยังไงกับหนังสั้นฉัน พูดตรง ๆ นะ
+Tee: The story is great, but the sound is hard to hear. | เนื้อเรื่องดีมาก แต่เสียงฟังยาก
+Aom: Really? I thought it was fine. | จริงเหรอ นึกว่าโอเค
+Tee: Try it with headphones off. Adding subtitles would help too. | ลองฟังแบบไม่ใส่หูฟัง ใส่ซับไตเติลก็ช่วยได้
+= honest | ซื่อตรง ตรงไปตรงมา ; subtitles | คำบรรยาย ; hard to hear | ฟังยาก
+? How do you give honest feedback kindly? | เธอให้ความเห็นตรง ๆ อย่างใจดียังไง | Say something good first.
+? Give constructive criticism. | วิจารณ์อย่างสร้างสรรค์ | It's good, but it could be even better with clearer sound.
+
+# people | Dealing with a bossy group leader | รับมือหัวหน้ากลุ่มที่ชอบสั่ง
+Pim: Nat makes every decision without asking us. | แนทตัดสินใจทุกอย่างโดยไม่ถามพวกเรา
+Jin: It's frustrating. Our ideas never get used. | น่าหงุดหงิด ไอเดียเราไม่เคยถูกใช้
+Pim: Let's suggest voting on the big decisions. | เสนอให้โหวตเรื่องใหญ่ ๆ กัน
+Jin: Good idea. That way it feels fair to everyone. | ดี แบบนั้นทุกคนจะรู้สึกยุติธรรม
+= bossy | ชอบสั่ง ; decision | การตัดสินใจ ; vote | โหวต ลงคะแนน
+? What makes a good group leader? | หัวหน้ากลุ่มที่ดีเป็นยังไง | Someone who listens to everyone.
+? Suggest a fair process. | เสนอวิธีที่ยุติธรรม | Why don't we vote on it?
+
+# people | Meeting someone from a dating app | เจอคนจากแอปหาคู่
+Tee: I'm meeting someone from a dating app tomorrow. | พรุ่งนี้จะเจอคนจากแอปหาคู่
+Aom: Exciting! Where are you meeting? | ตื่นเต้น นัดที่ไหน
+Tee: At a busy café in Siam. | ร้านกาแฟคนเยอะที่สยาม
+Aom: Smart choice. Tell me when you get home safely. | เลือกดี ถึงบ้านปลอดภัยแล้วบอกด้วย
+= dating app | แอปหาคู่ ; busy | คนเยอะ ; safely | อย่างปลอดภัย
+? Where is a good place for a first meeting? | ที่ไหนเหมาะสำหรับเจอกันครั้งแรก | A café in a shopping mall.
+? Give safety advice. | ให้คำแนะนำด้านความปลอดภัย | Always meet in a public place.
+
+# school | Asking a question in a big lecture | ถามคำถามในห้องบรรยายใหญ่
+Jin: There are three hundred students. I'm too shy to ask. | มีนักศึกษาสามร้อยคน อายเกินกว่าจะถาม
+Pim: Use the online Q and A. You can ask anonymously. | ใช้ระบบถามตอบออนไลน์ ถามแบบไม่ระบุชื่อได้
+Jin: Does the lecturer actually read them? | อาจารย์อ่านจริงไหม
+Pim: Yes, she answers the top questions at the end. | อ่าน อาจารย์ตอบคำถามยอดนิยมตอนท้าย
+= anonymously | โดยไม่ระบุชื่อ ; shy | ขี้อาย ; lecture | การบรรยาย
+? Are you comfortable asking questions in class? | เธอสบายใจที่จะถามในคลาสไหม | Only in small classes.
+? Ask a clear academic question. | ถามคำถามวิชาการที่ชัดเจน | Could you explain the second step again?
+
+# school | Writing a lab report | เขียนรายงานแล็บ
+Tee: I don't know what goes in the discussion section. | ไม่รู้ว่าส่วนอภิปรายผลต้องเขียนอะไร
+Aom: Explain what your results mean and compare them with theory. | อธิบายว่าผลหมายถึงอะไรและเทียบกับทฤษฎี
+Tee: What if my results were wrong? | ถ้าผลผิดล่ะ
+Aom: Then explain possible errors. That's actually good science. | ก็อธิบายความคลาดเคลื่อนที่เป็นไปได้ นั่นแหละวิทยาศาสตร์ที่ดี
+= results | ผลลัพธ์ ; theory | ทฤษฎี ; error | ความคลาดเคลื่อน
+? What is the hardest part of writing a report? | ส่วนไหนของการเขียนรายงานยากที่สุด | The conclusion.
+? Explain why a mistake can be useful. | อธิบายว่าทำไมความผิดพลาดมีประโยชน์ | Mistakes help us learn what to change.
+
+# school | Getting a bad grade on a paper | ได้เกรดไม่ดีในรายงาน
+Pim: I got a C on my history paper. I worked so hard. | ได้ซีในรายงานประวัติศาสตร์ ทั้งที่ทำหนักมาก
+Jin: Did the lecturer leave comments? | อาจารย์เขียนความเห็นไว้ไหม
+Pim: Yes. She says my argument wasn't clear enough. | เขียน บอกว่าข้อโต้แย้งไม่ชัดพอ
+Jin: Go to her office hours and ask how to improve. It shows effort. | ไปพบในเวลาว่างอาจารย์แล้วถามวิธีปรับปรุง แสดงความพยายาม
+= grade | เกรด ; argument | ข้อโต้แย้ง ; effort | ความพยายาม
+? How do you react to a bad grade? | เธอตอบสนองต่อเกรดไม่ดียังไง | I feel sad, then I study harder.
+? Ask how to improve. | ถามวิธีพัฒนา | What could I do better next time?
+
+# food | Cooking a Thai dish for international friends | ทำอาหารไทยให้เพื่อนต่างชาติ
+Aom: I'm cooking pad krapow for my international friends. | ฉันจะทำผัดกะเพราให้เพื่อนต่างชาติ
+Tee: Will you make it less spicy? | จะทำเผ็ดน้อยลงไหม
+Aom: Yes, and I'll put chilli sauce on the side. | ใช่ และจะเอาน้ำพริกแยกไว้ข้าง ๆ
+Tee: Don't forget the fried egg on top. It's the best part. | อย่าลืมไข่ดาวข้างบน ส่วนที่ดีที่สุด
+= on the side | แยกไว้ข้าง ๆ ; fried egg | ไข่ดาว ; on top | ข้างบน
+? What Thai dish would you cook for a foreigner? | เธอจะทำอาหารไทยอะไรให้ชาวต่างชาติ | Pad thai.
+? Explain a dish. | อธิบายอาหาร | It's stir-fried pork with holy basil.
+
+# food | Choosing a restaurant for a group | เลือกร้านอาหารสำหรับกลุ่ม
+Jin: Where should we eat after the exam? | หลังสอบไปกินที่ไหนดี
+Pim: Somewhere with options. Two of us are vegetarian. | ที่ที่มีหลายตัวเลือก มีสองคนกินมังสวิรัติ
+Jin: How about the hot pot place? Everyone can choose. | ร้านหม้อไฟไหม ทุกคนเลือกเองได้
+Pim: Perfect. They have a separate vegetable broth too. | เยี่ยม มีน้ำซุปผักแยกด้วย
+= vegetarian | มังสวิรัติ ; hot pot | หม้อไฟ ; broth | น้ำซุป
+? What restaurant is good for groups? | ร้านไหนเหมาะกับกลุ่ม | A buffet restaurant.
+? Make a suggestion that works for everyone. | เสนอสิ่งที่เหมาะกับทุกคน | How about a place with lots of choices?
+
+# food | Street food hygiene | ความสะอาดของสตรีทฟู้ด
+Tee: Is it safe to eat at this stall? | กินร้านนี้ปลอดภัยไหม
+Aom: Look for places with many customers. The food is fresher. | ดูร้านที่คนเยอะ อาหารสดกว่า
+Tee: The cook is wearing gloves, which is good. | คนทำใส่ถุงมือ ดีนะ
+Aom: And it's cooked right in front of us. I think we're fine. | และทำตรงหน้าเรา คิดว่าโอเค
+= hygiene | สุขอนามัย ; customer | ลูกค้า ; gloves | ถุงมือ
+? How do you choose where to eat? | เธอเลือกที่กินยังไง | By looking at online reviews.
+? Give a reason for a choice. | ให้เหตุผลการเลือก | I chose it because it looks clean.
+
+# fun | Karaoke with classmates | ร้องคาราโอเกะกับเพื่อนร่วมชั้น
+Pim: Your turn! What song are you singing? | ตาเธอแล้ว จะร้องเพลงอะไร
+Jin: I can't sing at all. | ร้องเพลงไม่เป็นเลย
+Pim: Nobody cares! Pick something everyone knows. | ไม่มีใครสนหรอก เลือกเพลงที่ทุกคนรู้
+Jin: OK, a classic Thai pop song. Everyone sing along! | โอเค เพลงป๊อปไทยคลาสสิก ทุกคนร้องด้วยนะ
+= turn | ตา ลำดับ ; sing along | ร้องตาม ; classic | คลาสสิก
+? What's your go-to karaoke song? | เพลงคาราโอเกะประจำของเธอคือเพลงอะไร | A Bodyslam song.
+? Encourage someone shy. | ให้กำลังใจคนขี้อาย | Just have fun, no one is judging.
+
+# fun | Visiting a museum on the weekend | ไปพิพิธภัณฑ์วันหยุด
+Aom: Want to see the new exhibition at the art museum? | อยากไปดูนิทรรศการใหม่ที่หอศิลป์ไหม
+Tee: What kind of art is it? | ศิลปะแบบไหน
+Aom: Contemporary Thai artists. Entry is free on Sundays. | ศิลปินไทยร่วมสมัย วันอาทิตย์เข้าฟรี
+Tee: Count me in. Let's have lunch nearby afterwards. | ไปด้วย หลังจากนั้นกินข้าวแถวนั้นกัน
+= exhibition | นิทรรศการ ; contemporary | ร่วมสมัย ; entry | การเข้าชม
+? What kind of museum do you like? | เธอชอบพิพิธภัณฑ์แบบไหน | Science museums.
+? Accept an invitation and add a plan. | ตอบรับคำชวนและเพิ่มแผน | Sure, and let's get coffee after.
+
+# fun | A night market adventure | ผจญภัยตลาดกลางคืน
+Jin: This night market has everything, from clothes to fried insects. | ตลาดกลางคืนนี้มีทุกอย่าง ตั้งแต่เสื้อผ้าถึงแมลงทอด
+Pim: Have you ever tried crickets? | เคยลองจิ้งหรีดไหม
+Jin: No way! Have you? | ไม่เด็ดขาด เธอเคยเหรอ
+Pim: Yes. They taste like crispy chips. Go on, try one! | เคย รสเหมือนมันฝรั่งทอดกรอบ ลองสักตัวสิ
+= insect | แมลง ; cricket | จิ้งหรีด ; crispy | กรอบ
+? What's the strangest food you've tried? | อาหารแปลกที่สุดที่เคยลองคืออะไร | Fried silkworms.
+? Dare someone to try something. | ท้าให้ลอง | Come on, just try one!
+
+# shop | Bargaining for souvenirs | ต่อราคาของที่ระลึก
+Tee: How much are these elephant pants? | กางเกงช้างตัวละเท่าไหร่
+Seller: Two hundred fifty baht each. | ตัวละสองร้อยห้าสิบบาท
+Tee: If I buy four, can you do eight hundred? | ถ้าซื้อสี่ตัว แปดร้อยได้ไหม
+Seller: Nine hundred, and I'll add a free bag. | เก้าร้อย แถมถุงให้ฟรี
+= souvenir | ของที่ระลึก ; bargain | ต่อราคา ; free | ฟรี
+? Do you enjoy bargaining? | เธอชอบต่อราคาไหม | Yes, it's like a game.
+? Make a counter-offer. | เสนอราคากลับ | How about seven hundred for all of them?
+
+# shop | Choosing a gift for my mum's birthday | เลือกของขวัญวันเกิดแม่
+Aom: What should I get my mum? She says she wants nothing. | ซื้ออะไรให้แม่ดี ท่านบอกไม่อยากได้อะไร
+Jin: Mums always say that. What does she enjoy? | แม่ชอบพูดแบบนั้น ท่านชอบอะไร
+Aom: Gardening and cooking. | ปลูกต้นไม้กับทำอาหาร
+Jin: How about a nice set of gardening tools, or a cooking class together? | ชุดอุปกรณ์ทำสวนดี ๆ หรือคลาสทำอาหารด้วยกันไหม
+= gardening | การทำสวน ; tools | เครื่องมือ ; enjoy | ชอบ สนุก
+? What's a good gift for parents? | ของขวัญที่ดีสำหรับพ่อแม่คืออะไร | Spending time together.
+? Brainstorm ideas with a friend. | ระดมความคิดกับเพื่อน | What about something she can use every day?
+
+# shop | Cancelling a gym membership | ยกเลิกสมาชิกยิม
+Pim: I'd like to cancel my membership, please. | ขอยกเลิกสมาชิกค่ะ
+Staff: May I ask why? | ขอทราบเหตุผลได้ไหมคะ
+Pim: I'm going on exchange for six months. | จะไปแลกเปลี่ยนหกเดือนค่ะ
+Staff: We can freeze it instead, so you don't pay while you're away. | เราระงับชั่วคราวแทนได้ จะได้ไม่ต้องจ่ายตอนไม่อยู่
+= membership | การเป็นสมาชิก ; cancel | ยกเลิก ; freeze | ระงับชั่วคราว
+? What subscriptions do you pay for? | เธอจ่ายค่าสมาชิกอะไรบ้าง | Spotify and Netflix.
+? Explain why you want to stop something. | อธิบายว่าทำไมอยากหยุด | I don't use it enough anymore.
+
+# travel | Asking for directions in Tokyo | ถามทางในโตเกียว
+Jin: Excuse me, which exit is for Shibuya Crossing? | ขอโทษครับ ทางออกไหนไปทางม้าลายชิบูย่า
+Local: Hachiko exit. Follow the yellow signs. | ทางออกฮาจิโกะ เดินตามป้ายสีเหลือง
+Jin: Is it far from here? | ไกลจากที่นี่ไหม
+Local: About three minutes on foot. | เดินประมาณสามนาที
+= exit | ทางออก ; sign | ป้าย ; on foot | เดินเท้า
+? How do you ask for directions? | เธอถามทางยังไง | Excuse me, how do I get to the station?
+? Thank someone for directions. | ขอบคุณที่บอกทาง | Thank you so much for your help.
+
+# travel | Renting a scooter on an island | เช่าสกู๊ตเตอร์บนเกาะ
+Aom: How much is it to rent a scooter for a day? | เช่าสกู๊ตเตอร์วันหนึ่งเท่าไหร่
+Owner: Two hundred fifty baht. I need your passport as a deposit. | สองร้อยห้าสิบบาท ขอพาสปอร์ตเป็นมัดจำ
+Aom: Can I leave a cash deposit instead? | วางเงินสดมัดจำแทนได้ไหม
+Owner: OK, two thousand baht. Take photos of the scooter first. | ได้ สองพันบาท ถ่ายรูปสกู๊ตเตอร์ไว้ก่อน
+= rent | เช่า ; deposit | มัดจำ ; scooter | สกู๊ตเตอร์
+? Why should you take photos before renting? | ทำไมควรถ่ายรูปก่อนเช่า | To prove the damage was already there.
+? Negotiate a condition. | ต่อรองเงื่อนไข | Could I pay a deposit instead of leaving my ID?
+
+# travel | Volunteering abroad in summer | ไปอาสาต่างประเทศช่วงซัมเมอร์
+Tee: I'm volunteering at a school in Cambodia this summer. | ซัมเมอร์นี้จะไปอาสาที่โรงเรียนในกัมพูชา
+Pim: That's wonderful. What will you do? | ดีมาก จะไปทำอะไร
+Tee: Teach basic English and help paint the classrooms. | สอนภาษาอังกฤษพื้นฐานและช่วยทาสีห้องเรียน
+Pim: It'll be a great experience, and good for your CV too. | จะเป็นประสบการณ์ที่ดี และดีต่อเรซูเม่ด้วย
+= volunteer | อาสาสมัคร ; basic | พื้นฐาน ; experience | ประสบการณ์
+? Would you volunteer abroad? | เธอจะไปอาสาต่างประเทศไหม | Yes, especially to teach children.
+? Talk about what you'll gain. | พูดถึงสิ่งที่จะได้รับ | I'll learn a lot and meet new people.
+
+# health | Back pain from sitting too long | ปวดหลังจากนั่งนาน
+Pim: My back hurts after sitting in the library all day. | ปวดหลังหลังนั่งห้องสมุดทั้งวัน
+Jin: Stand up and stretch every hour. | ลุกยืดเส้นทุกชั่วโมง
+Pim: I always forget. | ลืมตลอด
+Jin: Set a timer. Also check your chair height and screen position. | ตั้งนาฬิกาจับเวลา และเช็กความสูงเก้าอี้กับตำแหน่งหน้าจอ
+= back pain | ปวดหลัง ; stretch | ยืดเส้น ; height | ความสูง
+? How do you take care of your body when studying? | เธอดูแลร่างกายขณะเรียนยังไง | I take short walks.
+? Suggest a reminder. | เสนอการเตือน | Why don't you set an alarm?
+
+# health | Visiting the dentist | ไปหาหมอฟัน
+Aom: My tooth hurts when I drink cold water. | ปวดฟันเวลาดื่มน้ำเย็น
+Dentist: Let me look. You have a small cavity. | ขอดูหน่อย มีฟันผุเล็ก ๆ
+Aom: Will it need a filling? | ต้องอุดไหม
+Dentist: Yes, but it's quick. And please floss every day. | ต้อง แต่ไม่นาน และใช้ไหมขัดฟันทุกวันด้วยนะ
+= cavity | ฟันผุ ; filling | การอุดฟัน ; floss | ไหมขัดฟัน
+? How often do you visit the dentist? | เธอไปหาหมอฟันบ่อยแค่ไหน | Every six months.
+? Describe a pain precisely. | บรรยายอาการปวดให้ชัด | It hurts when I bite on this side.
+
+# health | Learning to meditate | หัดทำสมาธิ
+Tee: My counsellor suggested meditation for stress. | ผู้ให้คำปรึกษาแนะนำให้นั่งสมาธิเพื่อคลายเครียด
+Aom: I tried it. My mind kept wandering. | ฉันเคยลอง ใจลอยตลอด
+Tee: She said that's normal. Just bring your attention back to your breath. | เขาบอกเป็นเรื่องปกติ แค่ดึงความสนใจกลับมาที่ลมหายใจ
+Aom: Maybe I'll start with five minutes a day. | อาจเริ่มวันละห้านาที
+= meditation | การทำสมาธิ ; wander | ล่องลอย ; attention | ความสนใจ
+? What do you do to relax? | เธอทำอะไรเพื่อผ่อนคลาย | I listen to music.
+? Set a small goal. | ตั้งเป้าเล็ก ๆ | I'll try just ten minutes tomorrow.
+
+# nature | Planting trees on campus | ปลูกต้นไม้ในมหาลัย
+Jin: Our faculty is planting one hundred trees on Saturday. | คณะเราจะปลูกต้นไม้ร้อยต้นวันเสาร์
+Pim: Which trees? | ต้นอะไร
+Jin: Local species that give shade and attract birds. | พันธุ์ท้องถิ่นที่ให้ร่มเงาและดึงดูดนก
+Pim: Lovely. In ten years, the campus will be much cooler. | น่ารัก สิบปีข้างหน้ามหาลัยจะเย็นขึ้นมาก
+= species | สายพันธุ์ ; shade | ร่มเงา ; attract | ดึงดูด
+? Why are trees important in cities? | ทำไมต้นไม้สำคัญในเมือง | They clean the air and give shade.
+? Imagine the future result. | จินตนาการผลในอนาคต | In a few years, this will look amazing.
+
+# nature | Seeing elephants responsibly | ดูช้างอย่างมีความรับผิดชอบ
+Lena: I want to ride an elephant in Chiang Mai. | อยากขี่ช้างที่เชียงใหม่
+Tee: Many people now avoid riding. It can hurt the elephants. | ตอนนี้หลายคนเลี่ยงการขี่ มันทำร้ายช้างได้
+Lena: Oh, I didn't know. What can I do instead? | อ้าว ไม่รู้เลย ทำอะไรแทนได้
+Tee: Visit a sanctuary where you can feed and watch them. | ไปปางพักพิงที่ให้อาหารและดูช้างได้
+= responsibly | อย่างมีความรับผิดชอบ ; sanctuary | ปางพักพิง ; feed | ให้อาหาร
+? How can tourists help animals? | นักท่องเที่ยวช่วยสัตว์ได้ยังไง | Choose ethical tours.
+? Suggest a better alternative. | เสนอทางเลือกที่ดีกว่า | Instead of that, you could try this.
+
+# nature | A big storm is coming | พายุใหญ่กำลังมา
+Aom: The weather app says a tropical storm will hit tonight. | แอปพยากรณ์บอกพายุโซนร้อนจะเข้าคืนนี้
+Jin: Should we buy water and snacks? | ควรซื้อน้ำกับขนมไหม
+Aom: Yes, and charge your power bank in case the electricity goes off. | ใช่ และชาร์จพาวเวอร์แบงก์เผื่อไฟดับ
+Jin: I'll bring my clothes in from the balcony too. | จะเก็บเสื้อผ้าจากระเบียงด้วย
+= tropical storm | พายุโซนร้อน ; power bank | พาวเวอร์แบงก์ ; balcony | ระเบียง
+? How do you prepare for a storm? | เตรียมรับพายุยังไง | Stay indoors and charge my phone.
+? Make a checklist aloud. | ทำรายการตรวจเช็กด้วยวาจา | We need water, food and a torch.
+
+# tech | Learning Excel for my job | เรียน Excel สำหรับงาน
+Tee: My internship needs advanced Excel skills. | งานฝึกงานต้องใช้ Excel ขั้นสูง
+Pim: Learn pivot tables and VLOOKUP first. They're used everywhere. | เรียนพิวอตเทเบิลกับ VLOOKUP ก่อน ใช้ทุกที่
+Tee: Is there a free course? | มีคอร์สฟรีไหม
+Pim: The university library has free online courses. Just log in. | ห้องสมุดมหาลัยมีคอร์สออนไลน์ฟรี แค่ล็อกอิน
+= advanced | ขั้นสูง ; course | คอร์ส หลักสูตร ; skill | ทักษะ
+? What computer skill do you want to learn? | อยากเรียนทักษะคอมอะไร | Video editing.
+? Recommend where to learn something. | แนะนำแหล่งเรียนรู้ | You can find free lessons on YouTube.
+
+# tech | Smartphone addiction | ติดสมาร์ทโฟน
+Aom: My screen time says I used my phone for nine hours yesterday. | สกรีนไทม์บอกเมื่อวานใช้มือถือเก้าชั่วโมง
+Jin: Nine hours? What were you doing? | เก้าชั่วโมงเหรอ ทำอะไร
+Aom: Mostly short videos. Time just disappears. | ส่วนใหญ่ดูคลิปสั้น เวลาหายไปเฉย ๆ
+Jin: Try setting app limits. After an hour, the app locks. | ลองตั้งจำกัดเวลาแอป ครบชั่วโมงแอปจะล็อก
+= screen time | เวลาหน้าจอ ; addiction | การเสพติด ; limit | ข้อจำกัด
+? How many hours a day do you use your phone? | วันหนึ่งใช้มือถือกี่ชั่วโมง | About five hours.
+? Suggest a way to change a habit. | เสนอวิธีเปลี่ยนนิสัย | Leave your phone in another room when studying.
+
+# tech | Building a website for a club | ทำเว็บไซต์ให้ชมรม
+Pim: Our photography club needs a website. | ชมรมถ่ายภาพต้องการเว็บไซต์
+Tee: You can make one with a free website builder. No coding needed. | ทำได้ด้วยตัวสร้างเว็บฟรี ไม่ต้องเขียนโค้ด
+Pim: Can we add a gallery and an event calendar? | ใส่แกลเลอรีกับปฏิทินกิจกรรมได้ไหม
+Tee: Yes, just drag and drop them onto the page. | ได้ แค่ลากวางลงหน้าเว็บ
+= website builder | ตัวสร้างเว็บไซต์ ; gallery | แกลเลอรี ; drag and drop | ลากและวาง
+? What would you put on a club website? | จะใส่อะไรในเว็บชมรม | Photos and upcoming events.
+? Explain something non-technical. | อธิบายแบบไม่ใช้ศัพท์เทคนิค | It's easy, you just move things with your mouse.
+
+# future | Deciding whether to take a gap year | ตัดสินใจว่าจะพักเรียนหนึ่งปีไหม
+Jin: I'm thinking of taking a gap year after graduation. | คิดจะพักหนึ่งปีหลังเรียนจบ
+Aom: What would you do? | จะทำอะไร
+Jin: Work, travel, and figure out what I really want. | ทำงาน เที่ยว และค้นหาว่าจริง ๆ อยากทำอะไร
+Aom: Sounds valuable, as long as you have a plan. | ฟังดูมีคุณค่า ตราบใดที่มีแผน
+= gap year | ปีที่พักเรียน ; figure out | ค้นหา คิดออก ; valuable | มีคุณค่า
+? Would you take a gap year? | เธอจะพักเรียนหนึ่งปีไหม | Maybe, to travel and work.
+? Give a condition for agreeing. | ให้เงื่อนไขในการเห็นด้วย | It's a good idea, as long as you save money first.
+
+# future | Working for a big company or a startup | ทำงานบริษัทใหญ่หรือสตาร์ทอัพ
+Pim: I have offers from a big bank and a small startup. | ได้ข้อเสนอจากธนาคารใหญ่กับสตาร์ทอัพเล็ก ๆ
+Tee: The bank is more stable, right? | ธนาคารมั่นคงกว่าใช่ไหม
+Pim: Yes, but at the startup I'd learn faster and have more responsibility. | ใช่ แต่สตาร์ทอัพจะได้เรียนรู้เร็วกว่าและรับผิดชอบมากกว่า
+Tee: Think about where you want to be in five years. | คิดว่าอีกห้าปีอยากอยู่จุดไหน
+= offer | ข้อเสนอ ; stable | มั่นคง ; startup | บริษัทสตาร์ทอัพ
+? Would you prefer a big company or a startup? | อยากทำบริษัทใหญ่หรือสตาร์ทอัพ | A startup, it's more exciting.
+? Help someone decide. | ช่วยคนตัดสินใจ | What matters most to you right now?
+
+# future | Learning a third language | เรียนภาษาที่สาม
+Aom: I want to learn Chinese after English. | หลังภาษาอังกฤษอยากเรียนจีน
+Jin: Why Chinese? | ทำไมจีน
+Aom: Many companies in Thailand work with Chinese partners. | หลายบริษัทในไทยทำงานกับคู่ค้าจีน
+Jin: Smart. It could really help your career. | ฉลาด อาจช่วยอาชีพได้มาก
+= partner | คู่ค้า หุ้นส่วน ; career | อาชีพ ; third | ที่สาม
+? Which language would you learn next? | เธอจะเรียนภาษาไหนต่อ | Japanese.
+? Give a practical reason. | ให้เหตุผลเชิงปฏิบัติ | It will help me find a better job.
+
+# culture | Buddhist Lent and making merit | เข้าพรรษาและทำบุญ
+Sam: Why are so many people at the temple today? | ทำไมวันนี้คนที่วัดเยอะ
+Pim: It's the start of Buddhist Lent. People give candles and robes to monks. | วันเข้าพรรษา คนถวายเทียนและผ้าอาบให้พระ
+Sam: Do people change their habits during Lent too? | คนเปลี่ยนนิสัยช่วงเข้าพรรษาด้วยไหม
+Pim: Some quit drinking or smoking for three months. | บางคนเลิกเหล้าหรือบุหรี่สามเดือน
+= Lent | เข้าพรรษา ; monk | พระสงฆ์ ; merit | บุญ
+? Do you make merit? How? | เธอทำบุญไหม ยังไง | Yes, I give food to monks.
+? Explain a religious tradition respectfully. | อธิบายประเพณีทางศาสนาอย่างเคารพ | It's a time when people try to do good things.
+
+# culture | Thai nicknames | ชื่อเล่นคนไทย
+Lena: Why does everyone have a nickname here? | ทำไมทุกคนที่นี่มีชื่อเล่น
+Jin: Thai first names are long, so nicknames are easier. | ชื่อจริงไทยยาว ชื่อเล่นง่ายกว่า
+Lena: Some are funny, like Beer or Pepsi! | บางชื่อตลก อย่างเบียร์หรือเป๊ปซี่
+Jin: Yes, parents choose them for fun. Mine means "frog". | ใช่ พ่อแม่ตั้งเล่น ๆ ของฉันแปลว่ากบ
+= nickname | ชื่อเล่น ; first name | ชื่อจริง ; funny | ตลก
+? What's your nickname and what does it mean? | ชื่อเล่นเธอคืออะไรและแปลว่าอะไร | Fah, it means sky.
+? Explain a cultural habit. | อธิบายนิสัยทางวัฒนธรรม | In Thailand, almost everyone has one.
+
+# culture | Gift-giving customs in different countries | ธรรมเนียมการให้ของขวัญในประเทศต่าง ๆ
+Yuki: In Japan, we bring small gifts from trips for coworkers. | ในญี่ปุ่นเราซื้อของฝากเล็ก ๆ จากทริปให้เพื่อนร่วมงาน
+Tee: We do the same in Thailand. We call it khong fak. | ในไทยก็เหมือนกัน เราเรียกว่าของฝาก
+Yuki: Do you open gifts in front of the giver? | เปิดของขวัญต่อหน้าคนให้ไหม
+Tee: Usually not. It might seem impolite. | ปกติไม่ อาจดูไม่สุภาพ
+= coworker | เพื่อนร่วมงาน ; giver | ผู้ให้ ; impolite | ไม่สุภาพ
+? What gifts do you bring back from trips? | เธอซื้ออะไรกลับมาจากทริป | Local snacks.
+? Compare a custom. | เปรียบเทียบธรรมเนียม | We do something similar in my country.
+
+# talk | Changing the subject politely | เปลี่ยนเรื่องอย่างสุภาพ
+Pim: So, how much do you earn at your new job? | ตกลงงานใหม่ได้เงินเท่าไหร่
+Jin: Enough to pay the rent, ha. By the way, how was your trip? | พอจ่ายค่าเช่า ฮ่า ว่าแต่ทริปเป็นไงบ้าง
+Pim: Oh, amazing! We went to Pai. | โอ้ สุดยอด ไปปายมา
+Jin: I've always wanted to go. Tell me everything. | อยากไปมาตลอด เล่าให้ฟังหมดเลย
+= by the way | ว่าแต่ อนึ่ง ; earn | หาเงินได้ ; subject | เรื่อง หัวข้อ
+? What topics are too personal to ask? | หัวข้ออะไรที่ส่วนตัวเกินไปที่จะถาม | Salary and age.
+? Change the topic smoothly. | เปลี่ยนหัวข้ออย่างราบรื่น | By the way, have you seen the new movie?
+
+# talk | Agreeing and adding an idea | เห็นด้วยและเพิ่มไอเดีย
+Tee: I think the canteen should have more healthy food. | คิดว่าโรงอาหารควรมีอาหารสุขภาพมากขึ้น
+Aom: Totally. And maybe cheaper fruit too. | เห็นด้วยสุด ๆ และผลไม้ถูกลงด้วย
+Tee: Exactly. Students would buy it instead of snacks. | ใช่เลย นักศึกษาจะซื้อแทนขนม
+Aom: We should suggest it to the student union. | เราควรเสนอกับสโมสรนักศึกษา
+= totally | ทั้งหมด เห็นด้วยมาก ; student union | สโมสรนักศึกษา ; healthy | ดีต่อสุขภาพ
+? How do you show you agree? | เธอแสดงว่าเห็นด้วยยังไง | I say, I couldn't agree more.
+? Build on someone's idea. | ต่อยอดความคิดคนอื่น | Yes, and we could also ask other students to sign.
+
+# talk | Telling a funny story | เล่าเรื่องตลก
+Jin: You won't believe what happened in class today. | ไม่เชื่อแน่ว่าวันนี้ในคลาสเกิดอะไรขึ้น
+Pim: What? | อะไร
+Jin: The lecturer's cat walked across his keyboard during the online lecture. | แมวอาจารย์เดินข้ามคีย์บอร์ดตอนสอนออนไลน์
+Pim: Ha! Did it type anything? | ฮ่า พิมพ์อะไรไหม
+= believe | เชื่อ ; keyboard | คีย์บอร์ด ; type | พิมพ์
+? What's a funny thing that happened to you? | เรื่องตลกที่เกิดกับเธอคืออะไร | I waved at someone who wasn't waving at me.
+? Start a story to get attention. | เริ่มเล่าเรื่องให้น่าสนใจ | Guess what happened to me today!
+
+# phone | Calling a hotel to change a booking | โทรหาโรงแรมเปลี่ยนการจอง
+Receptionist: Good afternoon, Riverside Hotel. | สวัสดีค่ะ โรงแรมริเวอร์ไซด์
+Aom: Hi, I'd like to change my booking from Friday to Saturday. | สวัสดีค่ะ ขอเปลี่ยนการจองจากศุกร์เป็นเสาร์ค่ะ
+Receptionist: Let me check. Yes, we have a room. There's no extra charge. | ขอเช็กนะคะ มีห้องค่ะ ไม่มีค่าใช้จ่ายเพิ่ม
+Aom: Great. Could you send me a new confirmation email? | เยี่ยม ส่งอีเมลยืนยันใหม่ได้ไหมคะ
+= booking | การจอง ; extra charge | ค่าใช้จ่ายเพิ่ม ; confirmation | การยืนยัน
+? How do you change a booking? | เธอเปลี่ยนการจองยังไง | I call or use the app.
+? Ask for written confirmation. | ขอการยืนยันเป็นลายลักษณ์อักษร | Could you send that to me by email?
+
+# phone | Calling a classmate about homework | โทรหาเพื่อนเรื่องการบ้าน
+Tee: Hey, sorry to call so late. Quick question about the assignment. | เฮ้ ขอโทษที่โทรดึก ถามเรื่องงานหน่อย
+Pim: No problem. What's up? | ไม่เป็นไร มีอะไร
+Tee: Is the word limit one thousand or fifteen hundred? | จำกัดคำพันหรือพันห้า
+Pim: Fifteen hundred, not including references. | พันห้า ไม่รวมบรรณานุกรม
+= word limit | จำนวนคำจำกัด ; assignment | งานที่ได้รับมอบหมาย ; including | รวมถึง
+? What do you say when calling late? | โทรดึกพูดว่าอะไร | Sorry to bother you so late.
+? Ask a quick question. | ถามคำถามสั้น ๆ | Just a quick question, when is it due?
+
+# phone | A wrong number call | โทรผิดเบอร์
+Caller: Hello, is this Somchai's noodle shop? | สวัสดีครับ ร้านก๋วยเตี๋ยวสมชายใช่ไหม
+Jin: No, sorry. I think you have the wrong number. | ไม่ใช่ครับ ขอโทษ คิดว่าโทรผิดเบอร์
+Caller: Oh, I'm sorry to bother you. | อ้าว ขอโทษที่รบกวน
+Jin: No problem. Have a good day. | ไม่เป็นไรครับ ขอให้เป็นวันที่ดี
+= wrong number | เบอร์ผิด ; bother | รบกวน ; have a good day | ขอให้เป็นวันที่ดี
+? What do you say when someone calls the wrong number? | เมื่อมีคนโทรผิดเบอร์เธอพูดว่าอะไร | Sorry, you have the wrong number.
+? End a call politely. | จบการโทรอย่างสุภาพ | Thanks for calling. Bye.
+
+# sos | Getting lost while hiking | หลงทางขณะเดินป่า
+Pim: I think we've left the trail. Nothing looks familiar. | คิดว่าเราออกนอกเส้นทาง ไม่คุ้นเลย
+Tee: Let's stop and check the map before it gets dark. | หยุดดูแผนที่ก่อนมืด
+Pim: My phone has no signal. | มือถือไม่มีสัญญาณ
+Tee: Go back to the last trail marker we saw. Don't walk further in. | กลับไปที่ป้ายเส้นทางสุดท้ายที่เห็น อย่าเดินลึกเข้าไปอีก
+= trail | เส้นทาง ; familiar | คุ้นเคย ; marker | ป้ายบอกทาง
+? What would you do if you got lost? | ถ้าหลงทางเธอจะทำยังไง | Stay calm and go back the way I came.
+? Make a safe plan. | วางแผนอย่างปลอดภัย | Let's stay together and go back slowly.
+
+# sos | Scam on social media | ถูกหลอกในโซเชียล
+Aom: Someone pretending to be my friend asked me to transfer money. | มีคนแอบอ้างเป็นเพื่อนขอให้โอนเงิน
+Jin: Did you send it? | โอนไปไหม
+Aom: No, I called her first. Her account was hacked. | ไม่ โทรหาเธอก่อน บัญชีเธอโดนแฮก
+Jin: Good thinking. Report the fake account so others don't fall for it. | คิดดีมาก รายงานบัญชีปลอมจะได้ไม่มีคนอื่นหลงเชื่อ
+= pretend | แกล้งทำ แอบอ้าง ; hack | แฮก ; fall for | หลงเชื่อ
+? How can you check if a message is real? | เธอตรวจสอบว่าข้อความจริงยังไง | Call the person directly.
+? Praise someone's good decision. | ชมการตัดสินใจที่ดี | That was smart of you.
+
+# sos | Fire in the kitchen | ไฟไหม้ในครัว
+Tee: The oil in the pan is on fire! | น้ำมันในกระทะไฟลุก
+Pim: Don't pour water on it! Turn off the gas. | อย่าเทน้ำ ปิดแก๊ส
+Tee: OK, it's off. What now? | ปิดแล้ว ทำยังไงต่อ
+Pim: Cover the pan with a lid or a wet towel. | ปิดกระทะด้วยฝาหรือผ้าเปียก
+= on fire | ไฟลุก ; lid | ฝา ; towel | ผ้าเช็ดตัว
+? What should you never do with an oil fire? | สิ่งที่ห้ามทำกับไฟน้ำมันคืออะไร | Never pour water on it.
+? Give urgent warnings. | เตือนเร่งด่วน | Stop! Don't touch that!
+
+# fix | Wrong food delivered | ได้อาหารผิด
+Jin: I ordered chicken rice, but I got pork noodles. | สั่งข้าวมันไก่แต่ได้ก๋วยเตี๋ยวหมู
+Pim: Report it in the app. Take a photo first. | แจ้งในแอป ถ่ายรูปก่อน
+Jin: Will they give me a refund? | จะได้คืนเงินไหม
+Pim: Usually a refund or a voucher within a day. | ปกติคืนเงินหรือให้คูปองภายในวันเดียว
+= deliver | จัดส่ง ; refund | คืนเงิน ; report | แจ้ง
+? What do you do when an order is wrong? | เวลาได้ของผิดเธอทำยังไง | I contact the shop.
+? Complain clearly. | ร้องเรียนอย่างชัดเจน | I received the wrong order. Could you help?
+
+# fix | Course is full and I need it to graduate | วิชาเต็มแต่ต้องใช้เพื่อจบ
+Aom: The course I need to graduate is already full. | วิชาที่ต้องใช้จบเต็มแล้ว
+Tee: Ask the department for a special enrolment. | ขอลงทะเบียนพิเศษกับภาควิชา
+Aom: Do they allow that? | เขาอนุญาตเหรอ
+Tee: For final-year students, usually yes. Bring proof of your study plan. | สำหรับปีสุดท้ายปกติได้ เอาหลักฐานแผนการเรียนไปด้วย
+= enrolment | การลงทะเบียน ; department | ภาควิชา ; proof | หลักฐาน
+? What would you do if a class was full? | ถ้าวิชาเต็มเธอจะทำยังไง | Ask to join a waiting list.
+? Make a formal request. | ยื่นคำขออย่างเป็นทางการ | I'm writing to request a place in this course.
+
+# fix | Broken promise to a friend | ผิดสัญญากับเพื่อน
+Pim: You promised to help me move, but you didn't come. | สัญญาว่าจะช่วยย้ายของแต่ไม่มา
+Jin: I'm so sorry. I overslept. | ขอโทษจริง ๆ ตื่นสาย
+Pim: I had to carry everything alone. | ต้องขนทุกอย่างคนเดียว
+Jin: That's not OK. Let me make it up to you. I'll help you unpack tomorrow. | ไม่ควรเลย ขอชดเชย พรุ่งนี้จะช่วยแกะของ
+= promise | สัญญา ; oversleep | ตื่นสาย ; make it up to | ชดเชยให้
+? How do you make up for a mistake? | เธอชดเชยความผิดยังไง | I do something kind for them.
+? Offer to make up for something. | เสนอชดเชย | Let me make it up to you.
+
+# feel | Proud of finishing my thesis | ภูมิใจที่ทำวิทยานิพนธ์เสร็จ
+Tee: I just submitted my thesis. A whole year of work! | เพิ่งส่งวิทยานิพนธ์ งานทั้งปี
+Aom: Congratulations! How do you feel? | ยินดีด้วย รู้สึกยังไง
+Tee: Relieved, proud, and a little empty. | โล่ง ภูมิใจ และว่างเปล่านิดหน่อย
+Aom: That's normal after a big project. Celebrate tonight! | เป็นเรื่องปกติหลังโปรเจกต์ใหญ่ คืนนี้ฉลองกัน
+= thesis | วิทยานิพนธ์ ; relieved | โล่งใจ ; empty | ว่างเปล่า
+? What achievement are you proud of? | เธอภูมิใจในความสำเร็จอะไร | Passing my driving test.
+? Describe mixed feelings. | บรรยายความรู้สึกที่ปนกัน | I'm happy, but also a little sad.
+
+# feel | Overwhelmed by too many tasks | รู้สึกท่วมท้นเพราะงานเยอะ
+Jin: I have four assignments, a quiz and a club event this week. | สัปดาห์นี้มีงานสี่ชิ้น สอบย่อย และกิจกรรมชมรม
+Pim: You look exhausted. | ดูเหนื่อยมาก
+Jin: I don't even know where to start. | ไม่รู้จะเริ่มตรงไหนด้วยซ้ำ
+Pim: Write a list and do the most urgent thing first. One step at a time. | เขียนรายการแล้วทำสิ่งเร่งด่วนที่สุดก่อน ทีละขั้น
+= overwhelmed | ท่วมท้น ; exhausted | เหนื่อยล้า ; urgent | เร่งด่วน
+? What do you do when you have too much work? | เวลางานเยอะเธอทำยังไง | Make a plan and take breaks.
+? Help someone prioritise. | ช่วยคนจัดลำดับความสำคัญ | What's due first? Start with that.
+
+# feel | Grateful for a teacher | ซาบซึ้งต่ออาจารย์
+Aom: Ajarn Wichai wrote me a recommendation letter. | อาจารย์วิชัยเขียนจดหมายแนะนำให้
+Tee: That's kind. He's very busy. | ใจดีมาก ท่านยุ่งมาก
+Aom: I want to thank him properly. Maybe a handwritten card? | อยากขอบคุณอย่างเหมาะสม การ์ดเขียนมือดีไหม
+Tee: Perfect. Teachers love hearing how they made a difference. | เยี่ยม อาจารย์ชอบได้ยินว่าตัวเองสร้างความเปลี่ยนแปลง
+= grateful | ซาบซึ้ง ; recommendation letter | จดหมายแนะนำ ; make a difference | สร้างความเปลี่ยนแปลง
+? Which teacher are you grateful to? | เธอซาบซึ้งต่อครูคนไหน | My English teacher in M3.
+? Write a short thank-you message. | เขียนข้อความขอบคุณสั้น ๆ | Thank you for believing in me.
+
+# news | New law on plastic bags | กฎหมายใหม่เรื่องถุงพลาสติก
+Pim: Shops will stop giving free plastic bags from next month. | เดือนหน้าร้านจะเลิกแจกถุงพลาสติกฟรี
+Jin: Good. I already carry a cloth bag. | ดี ฉันพกถุงผ้าอยู่แล้ว
+Pim: Some people are complaining it's inconvenient. | บางคนบ่นว่าไม่สะดวก
+Jin: They'll get used to it. Other countries did it years ago. | เดี๋ยวก็ชิน ประเทศอื่นทำมาหลายปีแล้ว
+= law | กฎหมาย ; inconvenient | ไม่สะดวก ; get used to | ชิน
+? Do you support banning plastic bags? | เธอสนับสนุนการห้ามถุงพลาสติกไหม | Yes, it's good for the sea.
+? Respond to a complaint. | ตอบโต้คำบ่น | I understand, but it's better in the long run.
+
+# news | Rising rent in the city | ค่าเช่าในเมืองสูงขึ้น
+Tee: Rent near my university went up fifteen percent this year. | ค่าเช่าใกล้มหาลัยขึ้นสิบห้าเปอร์เซ็นต์ปีนี้
+Aom: Many students are moving further away now. | ตอนนี้นักศึกษาหลายคนย้ายไปไกลขึ้น
+Tee: But then they spend more on transport. | แต่ก็เสียค่าเดินทางเพิ่ม
+Aom: The university should build more affordable dorms. | มหาลัยควรสร้างหอราคาย่อมเยามากขึ้น
+= rise | เพิ่มขึ้น ; transport | การขนส่ง ; affordable | ราคาจับต้องได้
+? Is housing expensive where you live? | ที่อยู่อาศัยแถวบ้านเธอแพงไหม | Yes, especially near the city.
+? Suggest a solution to a social problem. | เสนอทางแก้ปัญหาสังคม | The government should help young people.
+
+# news | Thai athlete breaks a world record | นักกีฬาไทยทำลายสถิติโลก
+Jin: A Thai weightlifter just broke the world record! | นักยกน้ำหนักไทยเพิ่งทำลายสถิติโลก
+Pim: Wow! In which category? | ว้าว รุ่นไหน
+Jin: Women's forty-nine kilograms. She lifted over two hundred kilos in total. | หญิงสี่สิบเก้ากิโล ยกรวมกว่าสองร้อยกิโล
+Pim: That's four times her body weight. Incredible! | สี่เท่าน้ำหนักตัว เหลือเชื่อ
+= weightlifter | นักยกน้ำหนัก ; category | รุ่น ประเภท ; body weight | น้ำหนักตัว
+? Which athlete do you admire? | เธอชื่นชมนักกีฬาคนไหน | A Thai badminton player.
+? Express amazement with numbers. | แสดงความทึ่งด้วยตัวเลข | That's twice as much as last year!
+
+# service | Opening a savings account | เปิดบัญชีออมทรัพย์
+Aom: I'd like to open a savings account. | ขอเปิดบัญชีออมทรัพย์ค่ะ
+Banker: Certainly. Do you have your ID card? | ได้ค่ะ มีบัตรประชาชนไหมคะ
+Aom: Yes. What's the minimum deposit? | มีค่ะ ฝากขั้นต่ำเท่าไหร่
+Banker: Five hundred baht. Would you like a debit card too? | ห้าร้อยบาท รับบัตรเดบิตด้วยไหมคะ
+= savings account | บัญชีออมทรัพย์ ; minimum | ขั้นต่ำ ; deposit | การฝาก
+? Why is a savings account useful? | บัญชีออมทรัพย์มีประโยชน์ยังไง | It helps me save money safely.
+? Ask about fees. | ถามค่าธรรมเนียม | Is there a monthly fee?
+
+# service | Booking a sports court online | จองสนามกีฬาออนไลน์
+Tee: All the tennis courts are booked this evening. | สนามเทนนิสเต็มหมดเย็นนี้
+Jin: Did you check the university booking system? | เช็กระบบจองของมหาลัยไหม
+Tee: Yes, but only seven a.m. slots are free. | เช็ก แต่ว่างแค่เจ็ดโมงเช้า
+Jin: Seven a.m. it is. It's cooler then anyway. | เจ็ดโมงก็ได้ ตอนนั้นอากาศเย็นกว่าด้วย
+= court | สนาม ; slot | ช่วงเวลา ; booking system | ระบบการจอง
+? When do you like to exercise? | เธอชอบออกกำลังกายเวลาไหน | In the early morning.
+? Accept a less ideal option positively. | ยอมรับทางเลือกที่ไม่ดีที่สุดอย่างคิดบวก | It's not perfect, but it's fine.
+
+# service | Asking a tailor to alter trousers | ให้ช่างตัดเสื้อแก้กางเกง
+Pim: These trousers are too long. Can you shorten them? | กางเกงยาวไป ตัดให้สั้นได้ไหม
+Tailor: How much shorter? | สั้นลงเท่าไหร่
+Pim: About three centimetres. And take in the waist a little. | ประมาณสามเซนติเมตร และเอวเข้าหน่อย
+Tailor: OK. Come back on Thursday. | ได้ มารับวันพฤหัส
+= tailor | ช่างตัดเสื้อ ; shorten | ทำให้สั้นลง ; waist | เอว
+? What clothes have you had altered? | เธอเคยแก้เสื้อผ้าอะไร | My school uniform.
+? Give exact measurements. | บอกขนาดแน่นอน | Two centimetres shorter, please.
+
+# sport | Training for a triathlon | ซ้อมไตรกีฬา
+Jin: I'm training for my first triathlon. | ฉันซ้อมไตรกีฬาครั้งแรก
+Aom: Swimming, cycling and running? That's intense. | ว่ายน้ำ ปั่นจักรยาน วิ่ง หนักมาก
+Jin: It's a short one. Swimming is my weakest part. | เป็นระยะสั้น ว่ายน้ำเป็นส่วนที่อ่อนที่สุด
+Aom: The campus pool has coaching on Tuesday evenings. | สระมหาลัยมีโค้ชสอนเย็นวันอังคาร
+= triathlon | ไตรกีฬา ; intense | หนักหน่วง ; coaching | การฝึกสอน
+? What's the hardest sport you've tried? | กีฬาที่ยากที่สุดที่เคยลองคืออะไร | Rock climbing.
+? Talk about a personal challenge. | พูดถึงความท้าทายส่วนตัว | My goal is to finish, not to win.
+
+# sport | Esports tournament on campus | แข่งอีสปอร์ตในมหาลัย
+Pim: Our faculty team is in the esports final tonight! | ทีมคณะเราเข้ารอบชิงอีสปอร์ตคืนนี้
+Tee: Is esports really a sport? | อีสปอร์ตเป็นกีฬาจริงเหรอ
+Pim: It takes teamwork, strategy and fast reactions. I think it counts. | ต้องใช้ทีมเวิร์ก กลยุทธ์ และปฏิกิริยาเร็ว คิดว่านับ
+Tee: Fair enough. I'll come and cheer. | ก็จริง จะไปเชียร์
+= tournament | การแข่งขัน ; strategy | กลยุทธ์ ; reaction | ปฏิกิริยา
+? Do you think esports is a real sport? | เธอคิดว่าอีสปอร์ตเป็นกีฬาจริงไหม | Yes, it needs skill and training.
+? Defend your opinion. | ปกป้องความคิดเห็น | I think so, because it takes a lot of practice.
+
+# sport | Stretching to avoid injury | ยืดเส้นเพื่อป้องกันการบาดเจ็บ
+Aom: I pulled a muscle in my leg playing football. | ฉันกล้ามเนื้อขาตึงตอนเตะบอล
+Jin: Did you warm up first? | วอร์มก่อนไหม
+Aom: No, I went straight into the game. | ไม่ เข้าเกมเลย
+Jin: Always stretch for ten minutes. And rest your leg for a few days. | ยืดเส้นสิบนาทีทุกครั้ง และพักขาสักสองสามวัน
+= pull a muscle | กล้ามเนื้อตึง ; warm up | อบอุ่นร่างกาย ; rest | พัก
+? How do you prepare before exercise? | เธอเตรียมตัวก่อนออกกำลังกายยังไง | I stretch and jog slowly.
+? Give advice after an injury. | ให้คำแนะนำหลังบาดเจ็บ | Put ice on it and rest.

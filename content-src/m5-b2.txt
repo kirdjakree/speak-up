@@ -1,0 +1,215 @@
+# talk | Networking at an event | ทำความรู้จักในงานสัมมนา
+Ben: Hi, I'm Ben. Are you here for the youth science fair too? | สวัสดีครับ ผมเบน มางานวิทยาศาสตร์เยาวชนเหมือนกันเหรอ
+Ploy: Yes! I'm presenting a project on water filters. What about you? | ใช่ ฉันนำเสนอโครงงานเครื่องกรองน้ำ แล้วคุณล่ะ
+Ben: Mine is about solar-powered fans. Your project sounds interesting. | ของผมเกี่ยวกับพัดลมพลังงานแสงอาทิตย์ โครงงานคุณฟังดูน่าสนใจ
+Ploy: Thanks! Let's swap contacts and visit each other's booths. | ขอบคุณ แลกช่องทางติดต่อกันแล้วไปเยี่ยมบูธกันนะ
+= present | นำเสนอ ; swap contacts | แลกช่องทางติดต่อ ; booth | บูธ
+? Introduce yourself and your project at an event. | แนะนำตัวและโครงงานของเธอในงาน | Hi, I'm Fah from Chiang Mai. My project is an app that helps farmers check the weather.
+? Ask someone about their work and show interest. | ถามอีกฝ่ายเกี่ยวกับงานของเขาและแสดงความสนใจ | That's fascinating. How did you get the idea?
+
+# talk | Disagreeing politely in conversation | ไม่เห็นด้วยอย่างสุภาพ
+Tom: Honestly, I think learning history is a waste of time. | พูดตรงๆ ฉันว่าเรียนประวัติศาสตร์เสียเวลา
+Mook: I see what you mean, but I'm not sure I agree. | เข้าใจที่เธอพูดนะ แต่ไม่แน่ใจว่าเห็นด้วย
+Tom: Why not? | ทำไมล่ะ
+Mook: History helps us understand why things are the way they are today. | ประวัติศาสตร์ช่วยให้เข้าใจว่าทำไมสิ่งต่างๆ เป็นแบบทุกวันนี้
+= I see what you mean | เข้าใจที่พูด ; not sure | ไม่แน่ใจ ; waste of time | เสียเวลา
+? Disagree politely: "Reading books is boring." | ไม่เห็นด้วยอย่างสุภาพ: "อ่านหนังสือน่าเบื่อ" | I understand why you think that, but books let you imagine things movies can't show.
+? Disagree politely: "Teenagers don't care about politics." | ไม่เห็นด้วยอย่างสุภาพ: "วัยรุ่นไม่สนใจการเมือง" | That's not always true. Many young people follow the news and share their opinions online.
+
+# talk | Changing the subject | เปลี่ยนเรื่องคุย
+Mai: ...and then the exam was impossible, and I think I failed. | ...แล้วข้อสอบก็ยากสุดๆ คิดว่าสอบตกแน่
+Ben: That sounds stressful. By the way, did you hear about the class trip? | ฟังดูเครียด ว่าแต่ได้ยินเรื่องทริปห้องหรือยัง
+Mai: No! Tell me. | ยัง! เล่ามาเลย
+Ben: We're going to Kanchanaburi next month. Rafting! | เดือนหน้าเราจะไปกาญจนบุรี ล่องแพ!
+= by the way | ว่าแต่ / อีกอย่าง ; stressful | เครียด ; rafting | ล่องแพ
+? Change the subject naturally to something happier. | เปลี่ยนเรื่องอย่างเป็นธรรมชาติไปเรื่องที่สนุกกว่า | Anyway, let's not think about exams. Are you going to the concert on Friday?
+? Use "by the way" to bring up a new topic. | ใช้ "by the way" เพื่อเริ่มเรื่องใหม่ | By the way, did you see the new café near the station?
+
+# phone | Customer service call | โทรหาฝ่ายบริการลูกค้า
+Agent: Thank you for calling. How can I help you today? | ขอบคุณที่โทรมา วันนี้ให้ช่วยอะไรคะ
+Mook: I was charged twice for my phone bill this month. | เดือนนี้ถูกเก็บค่าโทรศัพท์สองครั้ง
+Agent: I'm sorry to hear that. Could I have your account number? | เสียใจด้วยค่ะ ขอเลขบัญชีผู้ใช้ด้วยค่ะ
+Mook: Yes, it's zero eight nine, four five six, seven eight one two. | ได้ค่ะ ศูนย์แปดเก้า สี่ห้าหก เจ็ดแปดหนึ่งสอง
+= charge | เรียกเก็บเงิน ; bill | ใบแจ้งหนี้ ; account number | เลขบัญชี
+? Explain a billing problem on the phone. | อธิบายปัญหาค่าบริการทางโทรศัพท์ | Hello, I think there's a mistake on my bill. I paid last month, but it says I owe money.
+? Ask the agent what will happen next. | ถามพนักงานว่าจะเกิดอะไรต่อ | When will I get my money back, and will you send me a confirmation?
+
+# phone | Arranging a homestay | ติดต่อโฮมสเตย์
+Owner: Hello, Rim Doi Homestay. | สวัสดีค่ะ ริมดอยโฮมสเตย์ค่ะ
+Ben: Hi, I'd like to ask about rooms for four people from the twelfth to the fourteenth. | สวัสดีครับ สอบถามห้องสำหรับสี่คน วันที่สิบสองถึงสิบสี่ครับ
+Owner: We have one family room. It includes breakfast and a guided walk. | มีห้องแฟมิลี่หนึ่งห้อง รวมอาหารเช้าและเดินป่ากับไกด์
+Ben: Perfect. Do you need a deposit? | ดีมากครับ ต้องวางมัดจำไหมครับ
+= include | รวม ; guided walk | เดินกับไกด์ ; deposit | เงินมัดจำ
+? Call a homestay and ask about availability. | โทรถามโฮมสเตย์ว่ามีห้องว่างไหม | Hello, do you have a room for two people next weekend? How much is it per night?
+? Ask about what is included. | ถามว่ารวมอะไรบ้าง | Is breakfast included? Do you have Wi-Fi and parking?
+
+# phone | Following up on an application | ติดตามใบสมัคร
+Mai: Hello, I applied for the summer English camp two weeks ago. | สวัสดีค่ะ สมัครค่ายภาษาอังกฤษช่วงปิดเทอมไปสองสัปดาห์แล้ว
+Staff: Can I have your name, please? | ขอชื่อด้วยค่ะ
+Mai: Mai Suksai. I haven't received any email yet. | มาย สุขใส ยังไม่ได้รับอีเมลเลยค่ะ
+Staff: Let me check. Yes, you've been accepted! The email will arrive today. | ขอตรวจสอบก่อน ใช่ค่ะ คุณได้รับการตอบรับ! อีเมลจะส่งไปวันนี้
+= apply | สมัคร ; receive | ได้รับ ; accepted | ได้รับการตอบรับ
+? Call to check the status of your application. | โทรเช็กสถานะใบสมัคร | Hello, I applied for the volunteer position last week. Could you tell me if it's been reviewed?
+? You got good news on the phone. Thank them. | ได้ข่าวดีทางโทรศัพท์ ขอบคุณเขา | That's wonderful news. Thank you so much for letting me know!
+
+# sos | Earthquake | แผ่นดินไหว
+Tom: Did you feel that? The building is shaking! | รู้สึกไหม ตึกสั่น!
+Mook: It's an earthquake. Get under the desk and hold on. | แผ่นดินไหว หลบใต้โต๊ะแล้วจับไว้
+Tom: Should we run outside? | ควรวิ่งออกไปข้างนอกไหม
+Mook: Not yet. Wait until the shaking stops, then use the stairs, not the lift. | ยัง รอให้หยุดสั่นก่อน แล้วใช้บันได ห้ามใช้ลิฟต์
+= earthquake | แผ่นดินไหว ; shake | สั่น ; lift | ลิฟต์
+? Explain what to do during an earthquake. | อธิบายสิ่งที่ต้องทำเมื่อเกิดแผ่นดินไหว | Drop, cover and hold on. Stay away from windows until it stops.
+? Is your school prepared for emergencies? | โรงเรียนของเธอเตรียมพร้อมสำหรับเหตุฉุกเฉินไหม | Partly. We have fire drills, but we've never practised for earthquakes.
+
+# sos | Helping someone who fainted | ช่วยคนที่เป็นลม
+Mai: Someone fainted in the queue! | มีคนเป็นลมในแถว!
+Ben: Is she breathing? | หายใจไหม
+Mai: Yes. What should we do? | หายใจ ควรทำยังไง
+Ben: Lay her on her side, loosen her collar and give her space. I'll get the nurse. | จับนอนตะแคง คลายคอเสื้อ ให้มีที่ว่างรอบๆ ฉันจะไปตามพยาบาล
+= faint | เป็นลม ; breathe | หายใจ ; loosen | คลาย
+? Explain what you would do if someone fainted. | อธิบายสิ่งที่จะทำถ้ามีคนเป็นลม | I'd check if they're breathing, put them in a safe position and call for help.
+? Should all students learn first aid? Why? | นักเรียนทุกคนควรเรียนปฐมพยาบาลไหม เพราะอะไร | Yes, because emergencies can happen anywhere and quick help can save lives.
+
+# sos | Cyberbullying | การกลั่นแกล้งออนไลน์
+Tom: Someone made a fake account and is posting mean things about me. | มีคนสร้างบัญชีปลอมแล้วโพสต์เรื่องแย่ๆ เกี่ยวกับฉัน
+Mook: That's cyberbullying. Don't reply to them. | นั่นคือการกลั่นแกล้งออนไลน์ อย่าตอบกลับ
+Tom: What should I do then? | แล้วควรทำยังไง
+Mook: Take screenshots, report the account, and tell a teacher or your parents. | แคปหน้าจอ รายงานบัญชี แล้วบอกครูหรือพ่อแม่
+= fake account | บัญชีปลอม ; screenshot | ภาพหน้าจอ ; report | รายงาน
+? Give advice to someone who is being bullied online. | ให้คำแนะนำคนที่ถูกกลั่นแกล้งออนไลน์ | Don't reply. Save the evidence, block them and talk to an adult you trust.
+? What can schools do to stop cyberbullying? | โรงเรียนทำอะไรได้บ้างเพื่อหยุดการกลั่นแกล้งออนไลน์ | Schools can teach online kindness and have a safe way to report problems.
+
+# fix | Disagreeing with a grade | ไม่เห็นด้วยกับเกรด
+Ben: Excuse me, teacher. Could we discuss my essay grade? | ขอโทษครับครู ขอคุยเรื่องเกรดเรียงความได้ไหมครับ
+Teacher: Sure. Which part are you concerned about? | ได้สิ กังวลส่วนไหน
+Ben: I followed the structure you taught, but I lost points for organisation. | ผมเขียนตามโครงสร้างที่ครูสอน แต่โดนหักคะแนนเรื่องการเรียบเรียง
+Teacher: Let's look at it together. I'll explain my comments. | มาดูด้วยกัน ครูจะอธิบายความเห็น
+= discuss | พูดคุย / อภิปราย ; concerned | กังวล ; organisation | การเรียบเรียง
+? Ask your teacher politely to review your grade. | ขอให้ครูทบทวนเกรดอย่างสุภาพ | Excuse me, could you explain why I got this grade? I'd like to understand how to improve.
+? How do you handle criticism from teachers? | เธอรับมือกับคำวิจารณ์จากครูอย่างไร | I listen carefully, ask questions and try to use the advice next time.
+
+# fix | Returning an online order | คืนสินค้าที่สั่งออนไลน์
+Mook: The jacket I ordered is completely different from the photo. | แจ็กเก็ตที่สั่งต่างจากรูปโดยสิ้นเชิง
+Tom: Can you return it? | คืนได้ไหม
+Mook: The shop says I have seven days. But I have to pay for shipping. | ร้านบอกว่าภายในเจ็ดวัน แต่ต้องจ่ายค่าส่งเอง
+Tom: That's not fair. It was their mistake. Ask them to cover it. | ไม่ยุติธรรม มันเป็นความผิดของเขา ขอให้ร้านรับผิดชอบค่าส่ง
+= completely | โดยสิ้นเชิง ; shipping | ค่าส่ง ; cover | รับผิดชอบ (ค่าใช้จ่าย)
+? Write a message to a seller about a wrong item. | ส่งข้อความถึงผู้ขายเรื่องได้สินค้าผิด | Hello, I ordered a blue bag size M, but I received a red one. Could you send the correct item?
+? Ask the seller to pay for returning the item. | ขอให้ผู้ขายจ่ายค่าส่งคืน | Since it was your mistake, could you please pay for the return shipping?
+
+# fix | Problem with a roommate | ปัญหากับเพื่อนร่วมห้อง
+Mai: My roommate stays up late watching videos with the sound on. | เพื่อนร่วมห้องนอนดึกดูวิดีโอเปิดเสียงดัง
+Ben: Have you talked to her? | คุยกับเขาหรือยัง
+Mai: Not yet. I don't want to cause drama. | ยัง ไม่อยากให้เป็นเรื่อง
+Ben: Be honest but kind. Suggest headphones and a quiet time after eleven. | พูดตรงแต่สุภาพ เสนอให้ใช้หูฟังและเงียบหลังห้าทุ่ม
+= roommate | เพื่อนร่วมห้อง ; cause drama | ทำให้เป็นเรื่องใหญ่ ; suggest | เสนอ
+? Suggest a compromise to a roommate. | เสนอทางประนีประนอมกับเพื่อนร่วมห้อง | How about we keep it quiet after eleven, and you can use the room for calls before then?
+? What makes a good roommate? | เพื่อนร่วมห้องที่ดีเป็นอย่างไร | Someone who is clean, respects your space and communicates.
+
+# feel | Dealing with pressure from parents | รับมือกับความกดดันจากพ่อแม่
+Tom: My parents expect me to be top of the class. | พ่อแม่คาดหวังให้ฉันได้ที่หนึ่งของห้อง
+Mook: That's a lot of pressure. How do you feel? | กดดันมาก รู้สึกยังไง
+Tom: Exhausted. Whatever I do, it's never enough. | เหนื่อยมาก ทำอะไรก็ไม่เคยพอ
+Mook: Maybe tell them how you feel. They probably want you to be happy too. | ลองบอกความรู้สึก พวกเขาก็คงอยากให้เธอมีความสุขเหมือนกัน
+= expect | คาดหวัง ; pressure | ความกดดัน ; enough | พอ
+? How would you tell your parents you feel too much pressure? | เธอจะบอกพ่อแม่อย่างไรว่ารู้สึกกดดันเกินไป | I know you want the best for me, but I feel very stressed. Can we talk about it?
+? Is pressure from parents helpful or harmful? | แรงกดดันจากพ่อแม่ช่วยหรือทำร้าย | A little pressure helps, but too much can make students anxious and unhappy.
+
+# feel | Celebrating a friend's success | ยินดีกับความสำเร็จของเพื่อน
+Mai: I got a scholarship to study in Japan! | ได้ทุนไปเรียนญี่ปุ่น!
+Ben: That's incredible! You totally deserve it. | สุดยอด! เธอสมควรได้รับจริงๆ
+Mai: I still can't believe it. I'm so happy but also nervous. | ยังไม่อยากเชื่อเลย ดีใจมากแต่ก็ตื่นเต้น
+Ben: Let's celebrate this weekend. My treat! | ฉลองกันสุดสัปดาห์นี้ ฉันเลี้ยงเอง!
+= scholarship | ทุนการศึกษา ; deserve | สมควรได้รับ ; my treat | ฉันเลี้ยง
+? Congratulate a friend on big news. | แสดงความยินดีกับเพื่อนเรื่องข่าวใหญ่ | Congratulations! I'm so proud of you. All your hard work paid off.
+? How do you like to celebrate good news? | เธอชอบฉลองข่าวดีอย่างไร | I like to have dinner with my family at our favourite restaurant.
+
+# feel | Comforting someone who is grieving | ปลอบคนที่สูญเสีย
+Mook: My grandmother passed away last week. | ยายเสียไปเมื่อสัปดาห์ที่แล้ว
+Tom: I'm so sorry, Mook. Were you close to her? | เสียใจด้วยนะมุก สนิทกับยายไหม
+Mook: Very. She raised me when my parents worked in Bangkok. | สนิทมาก ยายเลี้ยงฉันมาตอนพ่อแม่ทำงานที่กรุงเทพฯ
+Tom: She must have been very special. I'm here if you want to talk. | ยายคงเป็นคนพิเศษมาก ถ้าอยากคุยฉันอยู่ตรงนี้นะ
+= pass away | เสียชีวิต ; close | สนิท ; raise | เลี้ยงดู
+? A friend's pet died. What do you say? | สัตว์เลี้ยงของเพื่อนตาย เธอจะพูดว่าอะไร | I'm so sorry. I know how much you loved him. He had a happy life with you.
+? How can you support a friend who is sad for a long time? | เธอจะช่วยเพื่อนที่เศร้ามานานได้อย่างไร | I can check on them often, invite them out and suggest talking to a counsellor.
+
+# news | Debating a current issue | ถกเถียงประเด็นปัจจุบัน
+Ben: Should the voting age be lowered to sixteen? | ควรลดอายุผู้มีสิทธิเลือกตั้งเป็นสิบหกปีไหม
+Mai: I think so. Decisions today affect our future the most. | ฉันว่าควร การตัดสินใจวันนี้กระทบอนาคตเรามากที่สุด
+Ben: But are most sixteen-year-olds informed enough? | แต่เด็กสิบหกส่วนใหญ่มีข้อมูลพอไหม
+Mai: Some adults aren't either! Schools could teach more about politics. | ผู้ใหญ่บางคนก็ไม่มี! โรงเรียนสอนเรื่องการเมืองเพิ่มได้
+= voting age | อายุผู้มีสิทธิเลือกตั้ง ; affect | ส่งผลกระทบ ; informed | มีข้อมูล
+? Should sixteen-year-olds be allowed to vote? | เด็กอายุสิบหกควรมีสิทธิเลือกตั้งไหม | Yes, because many of us work, pay taxes and care about our future.
+? Give one argument for and one against social media age limits. | ให้เหตุผลสนับสนุนและคัดค้านการจำกัดอายุใช้โซเชียลมีเดีย | Age limits protect young children, but they're hard to enforce and kids find ways around them.
+
+# news | Reporting what someone said | เล่าสิ่งที่คนอื่นพูด
+Tom: What did the principal say in the assembly? | ผอ. พูดอะไรตอนเข้าแถว
+Mook: She said that the school would start a new recycling program. | บอกว่าโรงเรียนจะเริ่มโครงการรีไซเคิลใหม่
+Tom: Did she say when? | บอกไหมว่าเมื่อไหร่
+Mook: She told us it would begin next month, and every class had to choose a leader. | บอกว่าจะเริ่มเดือนหน้า และทุกห้องต้องเลือกหัวหน้าโครงการ
+= principal | ผู้อำนวยการ ; assembly | การเข้าแถว / ประชุม ; leader | ผู้นำ
+? Report what your teacher said today. | เล่าสิ่งที่ครูพูดวันนี้ | My teacher said that we would have a test on Friday and that we should review chapter three.
+? Report something a friend told you. | เล่าสิ่งที่เพื่อนบอก | Fern told me she was moving to Bangkok next year.
+
+# news | Fact or opinion? | ข้อเท็จจริงหรือความคิดเห็น
+Mai: This article says Bangkok is the best city in Asia. | บทความนี้บอกว่ากรุงเทพฯ เป็นเมืองที่ดีที่สุดในเอเชีย
+Ben: That's an opinion, not a fact. | นั่นคือความคิดเห็น ไม่ใช่ข้อเท็จจริง
+Mai: But it also says Bangkok had over twenty million visitors last year. | แต่ก็บอกว่าปีที่แล้วกรุงเทพฯ มีนักท่องเที่ยวกว่ายี่สิบล้านคน
+Ben: That one could be a fact. Let's check the source. | อันนั้นอาจเป็นข้อเท็จจริง ลองเช็กแหล่งที่มา
+= fact | ข้อเท็จจริง ; opinion | ความคิดเห็น ; article | บทความ
+? Give one fact and one opinion about your school. | บอกข้อเท็จจริงหนึ่งข้อและความคิดเห็นหนึ่งข้อเกี่ยวกับโรงเรียนเธอ | Fact: my school has two thousand students. Opinion: it has the best canteen in town.
+? Why is it important to know the difference? | ทำไมต้องแยกให้ออก | So we don't believe everything we read and can make good decisions.
+
+# service | At the school office | ติดต่อธุรการเรื่องเอกสาร
+Mook: Hi, I need a certificate showing I'm a student here. | สวัสดีค่ะ ต้องการใบรับรองการเป็นนักเรียน
+Staff: What is it for? | ใช้ทำอะไร
+Mook: For a scholarship application. The deadline is Friday. | ใช้สมัครทุน หมดเขตวันศุกร์
+Staff: Fill in this form. It'll be ready in two working days. | กรอกแบบฟอร์มนี้ จะเสร็จในสองวันทำการ
+= certificate | ใบรับรอง ; deadline | วันหมดเขต ; working day | วันทำการ
+? Request a document from the school office. | ขอเอกสารจากห้องธุรการ | Excuse me, could I get a copy of my transcript? I need it for a university application.
+? Ask if they can make it faster. | ถามว่าทำให้เร็วขึ้นได้ไหม | Is there any way to get it by tomorrow? My deadline is very close.
+
+# service | At the doctor's reception | ที่เคาน์เตอร์โรงพยาบาล
+Receptionist: Is this your first visit to our hospital? | มาโรงพยาบาลนี้ครั้งแรกไหมคะ
+Ben: Yes. I'd like to see a doctor about my knee. | ครับ อยากพบหมอเรื่องเข่าครับ
+Receptionist: Please fill in this form and show me your ID card. | กรอกแบบฟอร์มนี้และแสดงบัตรประชาชนด้วยค่ะ
+Ben: How long is the wait? | ต้องรอนานแค่ไหนครับ
+= first visit | มาครั้งแรก ; fill in | กรอก ; wait | การรอ
+? Register at a hospital and explain why you're there. | ลงทะเบียนที่โรงพยาบาลและอธิบายว่ามาทำไม | Hello, I'd like to see a doctor. I've had a stomachache for two days.
+? Ask about the cost of a check-up. | ถามค่าตรวจสุขภาพ | How much is a general check-up, and does it include a blood test?
+
+# service | Ordering a custom T-shirt | สั่งทำเสื้อ
+Mai: We'd like to order fifty class T-shirts with our logo. | อยากสั่งเสื้อห้องห้าสิบตัวพร้อมโลโก้
+Seller: What colours and sizes? | สีอะไร ไซซ์อะไรบ้าง
+Mai: Navy blue. I'll send you a list of sizes. Can you give us a discount? | สีกรมท่า จะส่งรายการไซซ์ให้ ลดราคาให้ได้ไหม
+Seller: For fifty, I can do one hundred and eighty each instead of two hundred. | ห้าสิบตัว ให้ตัวละร้อยแปดสิบแทนสองร้อย
+= logo | โลโก้ ; size | ไซซ์ ; instead of | แทนที่จะ
+? Negotiate a group discount. | ต่อรองราคาสำหรับกลุ่ม | We're ordering thirty, so could you give us a better price?
+? Explain exactly what you want to order. | อธิบายสิ่งที่ต้องการสั่งให้ชัดเจน | We'd like white shirts with a small blue logo on the front and our names on the back.
+
+# sport | Training for a race | ฝึกซ้อมเพื่อแข่งวิ่ง
+Tom: I've signed up for a half marathon in three months. | สมัครวิ่งฮาล์ฟมาราธอนอีกสามเดือน
+Mook: That's twenty-one kilometres! Do you have a plan? | ยี่สิบเอ็ดกิโลเลยนะ! มีแผนไหม
+Tom: I'll increase my distance every week and rest on Sundays. | จะเพิ่มระยะทุกสัปดาห์และพักวันอาทิตย์
+Mook: Don't forget stretching and good shoes. Injuries are common. | อย่าลืมยืดเส้นและรองเท้าดีๆ การบาดเจ็บเกิดได้บ่อย
+= sign up | สมัคร ; increase | เพิ่ม ; injury | การบาดเจ็บ
+? Describe your plan to reach a sports goal. | อธิบายแผนเพื่อไปถึงเป้าหมายด้านกีฬา | I'll practise three times a week, eat better and track my progress in an app.
+? How do you stay motivated to exercise? | เธอรักษาแรงจูงใจในการออกกำลังกายอย่างไร | I exercise with friends because it's more fun and we push each other.
+
+# sport | Women in sport | ผู้หญิงในวงการกีฬา
+Mai: Did you know the Thai women's volleyball team is one of the best in Asia? | รู้ไหมว่าทีมวอลเลย์บอลหญิงไทยเป็นหนึ่งในทีมที่ดีที่สุดในเอเชีย
+Ben: Yes! They're more famous than the men's team. | รู้! ดังกว่าทีมชายอีก
+Mai: But female athletes still get less money and media coverage in many sports. | แต่นักกีฬาหญิงยังได้เงินและพื้นที่สื่อน้อยกว่าในหลายกีฬา
+Ben: That needs to change. They train just as hard. | ต้องเปลี่ยน พวกเขาฝึกหนักเท่ากัน
+= female | ผู้หญิง / เพศหญิง ; coverage | การรายงานข่าว ; train | ฝึกซ้อม
+? Should male and female athletes be paid the same? | นักกีฬาชายและหญิงควรได้ค่าตอบแทนเท่ากันไหม | Yes, if they train equally hard and represent their country, they deserve equal pay.
+? Name a sports star you admire and explain why. | บอกนักกีฬาที่เธอชื่นชมและเหตุผล | I admire Ratchanok Intanon because she became a world champion at a young age.
+
+# sport | Esports tournament | การแข่งขันอีสปอร์ต
+Tom: Our school team made it to the esports semi-finals! | ทีมโรงเรียนเราเข้ารอบรองชนะเลิศอีสปอร์ต!
+Mook: Congratulations! How do you prepare? | ยินดีด้วย! เตรียมตัวยังไง
+Tom: We review videos of our games and practise communication. | ดูวิดีโอเกมที่เล่นไปแล้วและฝึกการสื่อสาร
+Mook: Communication? I thought it was all about fast fingers. | การสื่อสาร? นึกว่าแค่นิ้วไว
+= semi-final | รอบรองชนะเลิศ ; review | ทบทวน ; communication | การสื่อสาร
+? What skills do you need for team games? | เกมแบบทีมต้องใช้ทักษะอะไรบ้าง | You need communication, quick decisions and trust in your teammates.
+? Should schools support esports teams? Why? | โรงเรียนควรสนับสนุนทีมอีสปอร์ตไหม เพราะอะไร | Yes, because it teaches teamwork and can lead to careers in technology.

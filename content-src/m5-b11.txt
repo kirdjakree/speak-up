@@ -1,0 +1,215 @@
+# life | Managing a weekly allowance | จัดการเงินค่าขนมรายสัปดาห์
+Ploy: I get seven hundred baht a week, but it's gone by Thursday. | ได้ค่าขนมอาทิตย์ละเจ็ดร้อย แต่หมดตั้งแต่วันพฤหัส
+Kai: Do you track what you spend? | จดรายจ่ายไหม
+Ploy: Not really. Mostly bubble tea and snacks, I guess. | ไม่ค่อย น่าจะเป็นชานมไข่มุกกับขนมเป็นส่วนใหญ่
+Kai: Try a budgeting app for a week. You'll be shocked. | ลองใช้แอปจัดการงบสักอาทิตย์ เธอจะตกใจ
+= allowance | ค่าขนม ; track | ติดตาม จด ; budgeting | การจัดงบ
+? How do you manage your pocket money? | เธอจัดการค่าขนมอย่างไร | I save a little every day.
+? Suggest a practical solution to a money problem. | เสนอวิธีแก้ปัญหาการเงินที่ใช้ได้จริง | Try bringing a drink from home.
+
+# life | Living near a construction site | อยู่ใกล้ไซต์ก่อสร้าง
+Mint: They're building a condo next to our house. | เขากำลังสร้างคอนโดข้างบ้านเรา
+Fern: Is it noisy? | เสียงดังไหม
+Mint: From seven in the morning, even on Saturdays. I can't concentrate. | ตั้งแต่เจ็ดโมงเช้า แม้แต่วันเสาร์ สมาธิไม่มีเลย
+Fern: You could study at my place on weekends. | มาอ่านหนังสือที่บ้านเราวันหยุดได้นะ
+= construction | การก่อสร้าง ; concentrate | มีสมาธิ ; place | บ้าน ที่พัก
+? What problems are there in your neighbourhood? | ละแวกบ้านเธอมีปัญหาอะไร | Traffic is terrible in the morning.
+? Offer a friend a practical solution. | เสนอทางแก้ที่ใช้ได้จริงให้เพื่อน | You can borrow my headphones.
+
+# people | Meeting my sister's boyfriend | เจอแฟนพี่สาว
+Ton: So, how did you and my sister meet? | แล้วพี่กับพี่สาวผมเจอกันยังไงครับ
+Boyfriend: At university, in the photography club. | ที่มหาวิทยาลัย ในชมรมถ่ายภาพ
+Ton: Cool. Just so you know, she's very important to our family. | เจ๋ง แค่อยากให้รู้ว่าพี่สาวสำคัญกับครอบครัวเรามาก
+Boyfriend: I understand. She's important to me too. | เข้าใจครับ เธอสำคัญกับพี่เหมือนกัน
+= boyfriend | แฟนผู้ชาย ; meet | พบ ; important | สำคัญ
+? What would you ask someone new in your family? | เธอจะถามอะไรคนใหม่ในครอบครัว | I'd ask about their hobbies and job.
+? Be protective but polite. | ปกป้องแต่สุภาพ | I just want to make sure she's happy.
+
+# people | Organising a reunion | จัดงานรวมรุ่น
+Lisa: It's been three years since primary school. Let's have a reunion! | จบประถมมาสามปีแล้ว จัดงานรวมรุ่นกัน
+Kai: Great idea. How do we contact everyone? | ความคิดดี จะติดต่อทุกคนยังไง
+Lisa: I'll make a group chat and ask people to add others. | จะสร้างกลุ่มแชตแล้วให้ทุกคนช่วยเพิ่มคนอื่น
+Kai: And let's invite our old teacher too. | แล้วชวนครูประจำชั้นเก่ามาด้วย
+= reunion | งานรวมรุ่น ; contact | ติดต่อ ; invite | เชิญ
+? Who would you like to see again from your past? | เธออยากเจอใครจากอดีตอีกครั้ง | My kindergarten best friend.
+? Plan an event step by step. | วางแผนงานทีละขั้น | First we choose a date, then we book a place.
+
+# school | Peer pressure to skip class | ถูกเพื่อนกดดันให้โดดเรียน
+Bee: Let's skip maths and go to the mall. | โดดคณิตไปห้างกัน
+Ton: No thanks. We have a test next week. | ไม่ดีกว่า อาทิตย์หน้ามีสอบ
+Bee: Don't be boring. Just one class. | อย่าน่าเบื่อน่า แค่คาบเดียว
+Ton: I'm not being boring. I just don't want to fall behind. | ไม่ได้น่าเบื่อ แค่ไม่อยากตามไม่ทัน
+= skip | โดด ข้าม ; boring | น่าเบื่อ ; fall behind | ตามไม่ทัน
+? How do you deal with peer pressure? | เธอรับมือกับแรงกดดันจากเพื่อนอย่างไร | I say no clearly and give a reason.
+? Stand firm politely. | ยืนหยัดอย่างสุภาพ | Thanks, but I've already decided.
+
+# school | Writing a formal email to a teacher | เขียนอีเมลทางการถึงครู
+Mint: How should I start an email to my teacher? | ควรขึ้นต้นอีเมลถึงครูยังไง
+Sister: "Dear Ms Sarah," not "Hi teacher". | "Dear Ms Sarah" ไม่ใช่ "Hi teacher"
+Mint: And should I explain why I missed the class? | แล้วควรอธิบายว่าทำไมขาดเรียนไหม
+Sister: Yes, briefly, and ask what you need to catch up on. | ควร สั้นๆ แล้วถามว่าต้องตามงานอะไรบ้าง
+= formal | เป็นทางการ ; briefly | อย่างสั้นๆ ; catch up | ตามให้ทัน
+? When do you write formal messages? | เธอเขียนข้อความทางการเมื่อไร | When I email teachers or apply for things.
+? Ask for advice on how to write something. | ขอคำแนะนำเรื่องวิธีเขียน | How should I end this letter?
+
+# food | Cooking for my family for the first time | ทำอาหารให้ครอบครัวครั้งแรก
+Kai: I made dinner for everyone tonight! | คืนนี้ผมทำอาหารเย็นให้ทุกคน
+Dad: Wow, what's on the menu? | ว้าว เมนูอะไร
+Kai: Basil chicken, fried eggs and clear soup. | ผัดกะเพราไก่ ไข่ดาว และแกงจืด
+Dad: It's delicious, though the eggs are a little burnt! | อร่อยมาก แม้ไข่จะไหม้นิดหน่อย
+= menu | เมนู ; basil | กะเพรา ; burnt | ไหม้
+? What could you cook for your family? | เธอทำอาหารอะไรให้ครอบครัวได้ | I could make fried rice and omelette.
+? Give honest but kind feedback. | ให้คำติชมตรงไปตรงมาแต่ใจดี | It's tasty, but maybe a little less salt next time.
+
+# food | The rise of delivery apps | การเติบโตของแอปส่งอาหาร
+Fern: My family orders delivery almost every day. | ครอบครัวเราสั่งเดลิเวอรีแทบทุกวัน
+Ton: Isn't it expensive with the delivery fees? | ไม่แพงเหรอ มีค่าส่ง
+Fern: Yes, and there's so much plastic packaging. | แพง แล้วก็มีบรรจุภัณฑ์พลาสติกเยอะมาก
+Ton: You could tick "no cutlery" at least. | อย่างน้อยกด "ไม่รับช้อนส้อม" ได้นะ
+= delivery | การจัดส่ง ; packaging | บรรจุภัณฑ์ ; cutlery | ช้อนส้อม
+? How often does your family order delivery? | ครอบครัวเธอสั่งเดลิเวอรีบ่อยแค่ไหน | About twice a week.
+? Suggest a small change that helps. | เสนอการเปลี่ยนแปลงเล็กๆ ที่ช่วยได้ | Choose restaurants that use paper boxes.
+
+# fun | Planning a beach clean-up and party | วางแผนเก็บขยะชายหาดแล้วปาร์ตี้
+Lisa: What if we clean the beach in the morning and have a barbecue after? | ถ้าเราเก็บขยะชายหาดตอนเช้าแล้วปิ้งย่างทีหลังดีไหม
+Kai: Fun and useful. I like it. | สนุกและมีประโยชน์ ชอบ
+Lisa: We need gloves, bags and permission from the council. | ต้องมีถุงมือ ถุง และขออนุญาตเทศบาล
+Kai: I'll call the council. You make the poster. | เราโทรหาเทศบาล เธอทำโปสเตอร์
+= barbecue | ปิ้งย่าง ; useful | มีประโยชน์ ; council | เทศบาล สภา
+? What fun activity could also help your community? | กิจกรรมสนุกอะไรที่ช่วยชุมชนได้ด้วย | A charity football match.
+? Combine two ideas into one plan. | รวมสองไอเดียเป็นแผนเดียว | Let's study together and then play games.
+
+# fun | Watching a horror film alone | ดูหนังผีคนเดียว
+Ton: I watched a Thai horror film alone last night. | เมื่อคืนดูหนังผีไทยคนเดียว
+Mint: Brave! Were you scared? | กล้ามาก กลัวไหม
+Ton: I slept with the lights on. | นอนเปิดไฟทั้งคืน
+Mint: Ha! Thai ghost films are the scariest. | ฮ่า หนังผีไทยน่ากลัวที่สุด
+= horror | สยองขวัญ ; alone | คนเดียว ; ghost | ผี
+? Do you like scary films? | เธอชอบหนังน่ากลัวไหม | No, I prefer comedies.
+? Describe your reaction to something. | บรรยายปฏิกิริยาต่อบางสิ่ง | I screamed and covered my eyes.
+
+# shop | Buying a gift card | ซื้อบัตรของขวัญ
+Kai: I don't know what my cousin likes, so I'll get a gift card. | ไม่รู้ว่าลูกพี่ลูกน้องชอบอะไร เลยจะซื้อบัตรของขวัญ
+Staff: How much would you like to put on it? | ต้องการใส่ยอดเท่าไรคะ
+Kai: Five hundred baht. Does it expire? | ห้าร้อยบาท มีวันหมดอายุไหมครับ
+Staff: Yes, after one year. | มีค่ะ หลังหนึ่งปี
+= gift card | บัตรของขวัญ ; expire | หมดอายุ ; put on | ใส่ยอด
+? Are gift cards good presents? | บัตรของขวัญเป็นของขวัญที่ดีไหม | Yes, because people can choose.
+? Ask about conditions of a purchase. | ถามเงื่อนไขการซื้อ | Can I return it if it doesn't fit?
+
+# shop | Complaining about a late delivery | ร้องเรียนเรื่องส่งของช้า
+Fern: My order was supposed to arrive five days ago. | ของที่สั่งควรมาถึงห้าวันที่แล้ว
+Agent: I'm sorry. Let me check the tracking number. | ขอโทษค่ะ ขอเช็กเลขพัสดุ
+Fern: It's TH 4421. It says "in transit" for a week. | TH 4421 ค่ะ ขึ้นว่า "กำลังขนส่ง" มาหนึ่งอาทิตย์
+Agent: It seems lost. We'll send a new one today or refund you. | ดูเหมือนหาย เราจะส่งใหม่วันนี้หรือคืนเงิน
+= tracking number | เลขพัสดุ ; in transit | กำลังขนส่ง ; lost | สูญหาย
+? Has a delivery ever gone wrong for you? | การส่งของของเธอเคยมีปัญหาไหม | Yes, it went to the wrong address.
+? Give precise details in a complaint. | ให้รายละเอียดชัดเจนในการร้องเรียน | I ordered it on May 3rd, order number 552.
+
+# travel | Visiting a night market in Chiang Mai | เที่ยวตลาดกลางคืนเชียงใหม่
+Lisa: This night market is huge. Where should we start? | ตลาดกลางคืนนี้ใหญ่มาก เริ่มตรงไหนดี
+Ton: Food first, obviously! Then handicrafts. | อาหารก่อนสิ แล้วค่อยงานหัตถกรรม
+Lisa: These hand-made bags are beautiful. | กระเป๋าทำมือพวกนี้สวยมาก
+Ton: Ask the price. Bargaining is normal here. | ถามราคาสิ ต่อราคาที่นี่เป็นเรื่องปกติ
+= huge | ใหญ่มาก ; handicraft | งานหัตถกรรม ; hand-made | ทำมือ
+? What would you buy at a night market? | เธอจะซื้ออะไรที่ตลาดกลางคืน | Street food and souvenirs.
+? Suggest an order of activities. | เสนอลำดับกิจกรรม | Let's eat first, then go shopping.
+
+# travel | Sharing a taxi with strangers | แชร์แท็กซี่กับคนแปลกหน้า
+Kai: Excuse me, are you going to the airport? | ขอโทษครับ ไปสนามบินไหมครับ
+Traveller: Yes, why? | ใช่ ทำไมเหรอ
+Kai: We could share a taxi and split the fare. | เราแชร์แท็กซี่แล้วหารค่าโดยสารได้
+Traveller: Good idea. It'll save us both money. | ความคิดดี ประหยัดทั้งคู่
+= share | แชร์ ใช้ร่วมกัน ; split | หาร ; fare | ค่าโดยสาร
+? Would you share a ride with a stranger? | เธอจะนั่งรถร่วมกับคนแปลกหน้าไหม | Only in a safe, busy place.
+? Suggest a deal that helps both people. | เสนอข้อตกลงที่ดีทั้งสองฝ่าย | If we buy together, we both get a discount.
+
+# health | Talking to a friend about vaping | คุยกับเพื่อนเรื่องบุหรี่ไฟฟ้า
+Mint: I saw you vaping behind the gym. | เราเห็นเธอสูบบุหรี่ไฟฟ้าหลังโรงยิม
+Bee: It's not like real cigarettes. It's just flavour. | ไม่เหมือนบุหรี่จริงหรอก แค่กลิ่นรส
+Mint: Most of them have nicotine. It's really addictive. | ส่วนใหญ่มีนิโคติน ติดง่ายมาก
+Bee: I didn't know that. Maybe I should look it up. | ไม่รู้มาก่อน บางทีควรหาข้อมูลดู
+= vape | สูบบุหรี่ไฟฟ้า ; nicotine | นิโคติน ; addictive | ทำให้เสพติด
+? Why do some teens start vaping? | ทำไมวัยรุ่นบางคนเริ่มสูบบุหรี่ไฟฟ้า | Because their friends do it.
+? Share a fact without lecturing. | ให้ข้อเท็จจริงโดยไม่เทศนา | I just read that it can affect your lungs.
+
+# health | A visit to a physiotherapist | ไปหานักกายภาพบำบัด
+Physio: Where does your back hurt? | ปวดหลังตรงไหน
+Ton: Lower down, especially after sitting at my desk for hours. | ข้างล่าง โดยเฉพาะหลังนั่งโต๊ะหลายชั่วโมง
+Physio: Your posture is the problem. Stand up every thirty minutes. | ท่านั่งคือปัญหา ลุกขึ้นทุกสามสิบนาที
+Ton: Are there any exercises I can do at home? | มีท่าออกกำลังที่ทำที่บ้านได้ไหมครับ
+= physiotherapist | นักกายภาพบำบัด ; posture | ท่าทาง ; especially | โดยเฉพาะ
+? How do you look after your back? | เธอดูแลหลังอย่างไร | I sit up straight and stretch.
+? Describe pain precisely. | อธิบายอาการปวดอย่างแม่นยำ | It's a sharp pain when I bend down.
+
+# nature | Saving water during drought | ประหยัดน้ำช่วงภัยแล้ง
+Kai: The news says the dams are only twenty percent full. | ข่าวบอกว่าเขื่อนมีน้ำแค่ยี่สิบเปอร์เซ็นต์
+Mum: Then we need to save water at home. | งั้นเราต้องประหยัดน้ำที่บ้าน
+Kai: I'll take shorter showers and turn off the tap when I brush. | ผมจะอาบน้ำให้เร็วขึ้นและปิดก๊อกตอนแปรงฟัน
+Mum: And let's use the washing water for the plants. | แล้วเอาน้ำซักผ้ารดต้นไม้
+= drought | ภัยแล้ง ; dam | เขื่อน ; tap | ก๊อกน้ำ
+? How can your family save water? | ครอบครัวเธอประหยัดน้ำได้อย่างไร | We can fix leaks and reuse water.
+? Suggest actions you can take. | เสนอสิ่งที่ทำได้ | I'll use a cup when I brush my teeth.
+
+# nature | Debate: zoos | ถกเรื่องสวนสัตว์
+Ploy: I think zoos are cruel. Animals belong in the wild. | เราว่าสวนสัตว์โหดร้าย สัตว์ควรอยู่ในป่า
+Ton: Some zoos protect endangered species, though. | แต่สวนสัตว์บางแห่งปกป้องสัตว์ใกล้สูญพันธุ์
+Ploy: That's true for good zoos. But small ones keep animals in tiny cages. | จริงสำหรับสวนสัตว์ดีๆ แต่ที่เล็กๆ ขังสัตว์ในกรงแคบ
+Ton: So maybe the answer is better rules, not no zoos. | งั้นคำตอบอาจเป็นกฎที่ดีขึ้น ไม่ใช่ไม่มีสวนสัตว์
+= cruel | โหดร้าย ; endangered | ใกล้สูญพันธุ์ ; cage | กรง
+? Are zoos good or bad? | สวนสัตว์ดีหรือไม่ดี | It depends on how they treat animals.
+? Find a middle position in a debate. | หาจุดกึ่งกลางในการถกเถียง | Maybe both sides are partly right.
+
+# tech | Learning to use spreadsheets | หัดใช้สเปรดชีต
+Fern: Can you help me with this spreadsheet for the class fund? | ช่วยทำสเปรดชีตเงินกองกลางห้องหน่อยได้ไหม
+Kai: Sure. Put dates in column A and amounts in column B. | ได้ ใส่วันที่ในคอลัมน์ A จำนวนเงินในคอลัมน์ B
+Fern: How do I add them all up? | รวมทั้งหมดยังไง
+Kai: Type "=SUM" and select the cells. Easy! | พิมพ์ "=SUM" แล้วเลือกเซลล์ ง่ายมาก
+= spreadsheet | สเปรดชีต ; column | คอลัมน์ ; cell | เซลล์
+? What useful computer skills do you have? | เธอมีทักษะคอมพิวเตอร์ที่มีประโยชน์อะไรบ้าง | I can make charts and edit photos.
+? Give clear step-by-step instructions. | ให้คำแนะนำทีละขั้นอย่างชัดเจน | First click here, then choose "Save".
+
+# tech | Should I post my opinion online? | ควรโพสต์ความเห็นออนไลน์ไหม
+Mint: I want to post my opinion about the school uniform debate. | อยากโพสต์ความเห็นเรื่องถกเถียงชุดนักเรียน
+Ploy: Go ahead, but people might argue in the comments. | โพสต์ได้ แต่คนอาจเถียงกันในคอมเมนต์
+Mint: I'm OK with disagreement, just not insults. | เราโอเคกับความเห็นต่าง แค่ไม่เอาคำด่า
+Ploy: Then keep it respectful and turn off comments if it gets nasty. | งั้นเขียนอย่างให้เกียรติ แล้วปิดคอมเมนต์ถ้าเริ่มแย่
+= opinion | ความคิดเห็น ; insult | คำดูถูก ; nasty | น่ารังเกียจ แย่
+? Do you share opinions online? | เธอแสดงความเห็นออนไลน์ไหม | Sometimes, but carefully.
+? Give advice about online behaviour. | ให้คำแนะนำเรื่องพฤติกรรมออนไลน์ | Think before you post.
+
+# future | Moving to Bangkok for university | ย้ายเข้ากรุงเทพเพื่อเรียนมหาวิทยาลัย
+Ton: If I get into Chula, I'll have to move to Bangkok. | ถ้าติดจุฬาฯ ต้องย้ายไปกรุงเทพ
+Mum: Are you ready to live alone? | พร้อมอยู่คนเดียวไหม
+Ton: I think so. I've been practising cooking and budgeting. | คิดว่าพร้อม ฝึกทำอาหารกับจัดงบมาแล้ว
+Mum: Good. We'll visit you every month. | ดี พ่อแม่จะไปเยี่ยมทุกเดือน
+= get into | สอบติด ; alone | คนเดียว ; budget | จัดงบ
+? Would you like to study in a big city? | เธออยากเรียนในเมืองใหญ่ไหม | Yes, there are more opportunities.
+? Show you are prepared. | แสดงว่าเตรียมพร้อมแล้ว | I've already saved some money.
+
+# future | Learning to drive | หัดขับรถ
+Mint: Dad, can you teach me to drive this summer? | พ่อคะ ปิดเทอมนี้สอนขับรถหน่อยได้ไหม
+Dad: You need a learner's licence first. | ต้องมีใบขับขี่ชั่วคราวก่อน
+Mint: I'll take the test next month. | หนูจะไปสอบเดือนหน้า
+Dad: OK. We'll start in the empty car park on Sundays. | ได้ เริ่มที่ลานจอดรถว่างๆ วันอาทิตย์
+= licence | ใบอนุญาต ; test | การสอบ ; car park | ลานจอดรถ
+? Do you want to learn to drive? Why? | เธออยากหัดขับรถไหม เพราะอะไร | Yes, so I can help my parents.
+? Plan the steps to a goal. | วางแผนขั้นตอนสู่เป้าหมาย | First I'll pass the test, then I'll practise.
+
+# culture | Thai funeral customs | ธรรมเนียมงานศพไทย
+Emma: What should I wear to a Thai funeral? | ควรใส่อะไรไปงานศพคนไทย
+Fern: Black or white. Nothing bright. | สีดำหรือขาว ไม่ใส่สีสด
+Emma: Is there anything else I should know? | มีอะไรที่ควรรู้อีกไหม
+Fern: You can give money in an envelope to help the family. | ใส่ซองช่วยเหลือครอบครัวได้
+= funeral | งานศพ ; bright | สดใส ; envelope | ซอง
+? What customs are important at Thai funerals? | ธรรมเนียมอะไรสำคัญในงานศพไทย | Wearing black and listening to the monks.
+? Explain respectful behaviour. | อธิบายพฤติกรรมที่ให้เกียรติ | Speak quietly and don't take photos.
+
+# culture | Regional food rivalry | การแข่งขันอาหารต่างภาค
+Kai: Northern khao soi is the best Thai dish. No question. | ข้าวซอยภาคเหนือคืออาหารไทยที่ดีที่สุด ไม่ต้องถาม
+Ploy: Sorry, but southern gaeng som beats it easily. | ขอโทษนะ แต่แกงส้มปักษ์ใต้ชนะขาด
+Kai: Too sour! What about Isaan food? | เปรี้ยวเกิน แล้วอาหารอีสานล่ะ
+Ploy: Fine, som tam wins. We can agree on that. | ก็ได้ ส้มตำชนะ เราเห็นตรงกันเรื่องนี้
+= rival | คู่แข่ง ; beat | ชนะ ; sour | เปรี้ยว
+? Which region's food do you like most? | เธอชอบอาหารภาคไหนที่สุด | I love northern food.
+? Disagree playfully. | ไม่เห็นด้วยแบบขำๆ | No way! Mine is way better.

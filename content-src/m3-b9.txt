@@ -1,0 +1,215 @@
+# life | Too much homework | การบ้านเยอะเกินไป
+Ploy: I have homework in five subjects tonight. | คืนนี้มีการบ้านห้าวิชา
+Mum: Make a list and start with the hardest one. | ทำรายการแล้วเริ่มจากวิชาที่ยากที่สุด
+Ploy: Good idea. Maths first, then English. | ความคิดดี คณิตก่อน แล้วค่อยอังกฤษ
+Mum: And take a short break every hour. | แล้วพักสั้นๆ ทุกชั่วโมงนะ
+= subject | วิชา ; list | รายการ ; break | ช่วงพัก
+? How do you organise your homework? | เธอจัดการการบ้านอย่างไร | I write a list and do the hardest one first.
+? Give someone advice about studying. | ให้คำแนะนำเรื่องการเรียน | Try studying a little every day.
+
+# life | My phone screen cracked | จอโทรศัพท์แตก
+Kai: Dad, I dropped my phone and the screen cracked. | พ่อครับ ผมทำโทรศัพท์หล่นจอแตก
+Dad: Again? That's the second time this year. | อีกแล้วเหรอ ปีนี้ครั้งที่สองแล้วนะ
+Kai: I'm sorry. I'll pay for half of the repair. | ขอโทษครับ ผมจะจ่ายค่าซ่อมครึ่งหนึ่ง
+Dad: OK. And buy a stronger case this time. | ได้ แล้วซื้อเคสที่แข็งแรงกว่านี้ด้วย
+= crack | แตกร้าว ; repair | การซ่อม ; case | เคส
+? Have you ever broken something expensive? | เธอเคยทำของแพงพังไหม | Yes, I broke my mum's glasses once.
+? Take responsibility for a mistake. | รับผิดชอบความผิดพลาด | It was my fault. I'll fix it.
+
+# people | Saying sorry after shouting | ขอโทษหลังตะโกนใส่
+Ton: Mint, can we talk? | มิ้นท์ คุยกันหน่อยได้ไหม
+Mint: OK. Are you still angry with me? | ได้ ยังโกรธเราอยู่ไหม
+Ton: No. I'm sorry I shouted at you yesterday. | ไม่แล้ว ขอโทษที่ตะโกนใส่เมื่อวาน
+Mint: I'm sorry too. Let's be friends again. | เราก็ขอโทษ มาเป็นเพื่อนกันเหมือนเดิมนะ
+= angry | โกรธ ; shout | ตะโกน ; friends again | กลับมาเป็นเพื่อนกัน
+? How do you make up with a friend? | เธอคืนดีกับเพื่อนอย่างไร | I say sorry and talk about the problem.
+? Apologise for something you said. | ขอโทษสำหรับสิ่งที่พูด | I'm sorry. I didn't mean to be rude.
+
+# people | A cousin from abroad | ญาติจากต่างประเทศ
+Lisa: My cousin Emma is visiting from Australia. | อีม่าลูกพี่ลูกน้องเรามาจากออสเตรเลีย
+Fern: Cool! Does she speak Thai? | เจ๋ง เขาพูดไทยได้ไหม
+Lisa: Only a little, so I have to speak English. | ได้นิดหน่อย เราเลยต้องพูดอังกฤษ
+Fern: That's great practice for you! | ดีเลย ได้ฝึกไง
+= cousin | ลูกพี่ลูกน้อง ; abroad | ต่างประเทศ ; practice | การฝึก
+? Do you have relatives in other countries? | เธอมีญาติอยู่ต่างประเทศไหม | Yes, my aunt lives in Japan.
+? Introduce a family member. | แนะนำสมาชิกในครอบครัว | This is my cousin. She lives in Chiang Rai.
+
+# school | Group members not helping | เพื่อนในกลุ่มไม่ช่วย
+Kai: Ploy, the project is due on Friday. | พลอย โครงงานต้องส่งวันศุกร์
+Ploy: I know. But Nat and Bee haven't done anything. | รู้ แต่นัทกับบียังไม่ได้ทำอะไรเลย
+Kai: Let's give each person one clear job. | แบ่งงานให้แต่ละคนชัดๆ คนละอย่าง
+Ploy: Good. If they still don't help, we'll tell the teacher. | ดี ถ้ายังไม่ช่วย เราจะบอกครู
+= due | ถึงกำหนดส่ง ; clear | ชัดเจน ; job | งาน หน้าที่
+? How do you share work in a group? | เธอแบ่งงานในกลุ่มอย่างไร | Each person chooses one part.
+? Ask a group member to do their part. | ขอให้เพื่อนในกลุ่มทำส่วนของตัวเอง | Can you finish the pictures by Thursday?
+
+# school | Asking for extra help | ขอให้ครูสอนเพิ่ม
+Ton: Excuse me, teacher. I don't understand fractions. | ขอโทษครับครู ผมไม่เข้าใจเรื่องเศษส่วน
+Teacher: Which part is difficult? | ตรงไหนที่ยาก
+Ton: Adding fractions with different bottoms. | การบวกเศษส่วนที่ตัวส่วนไม่เท่ากัน
+Teacher: Come to my room at lunch. I'll explain it again. | มาห้องครูตอนพักเที่ยง ครูจะอธิบายอีกที
+= fraction | เศษส่วน ; difficult | ยาก ; explain | อธิบาย
+? Which subject do you find difficult? | เธอคิดว่าวิชาไหนยาก | I find science difficult.
+? Ask a teacher to explain again. | ขอให้ครูอธิบายอีกครั้ง | Could you explain that part again, please?
+
+# food | Making som tam | ทำส้มตำ
+Grandma: First, crush the garlic and chillies. | ก่อนอื่น ตำกระเทียมกับพริก
+Fern: How many chillies, Grandma? | พริกกี่เม็ดคะยาย
+Grandma: Two for you. Then add papaya, lime and fish sauce. | สองเม็ดพอ แล้วใส่มะละกอ มะนาว น้ำปลา
+Fern: It smells amazing. Can I taste it? | หอมมาก หนูชิมได้ไหมคะ
+= crush | ตำ บด ; papaya | มะละกอ ; taste | ชิม
+? Can you cook any Thai dishes? | เธอทำอาหารไทยอะไรได้บ้าง | I can make fried rice and omelette.
+? Explain the first steps of a recipe. | อธิบายขั้นตอนแรกของสูตรอาหาร | First, boil the water. Then add the noodles.
+
+# food | Wasting food | อาหารเหลือทิ้ง
+Lisa: Look at all the food in the bin at the canteen. | ดูอาหารในถังขยะที่โรงอาหารสิ
+Kai: People take too much and don't finish it. | คนตักเยอะเกินแล้วกินไม่หมด
+Lisa: Maybe we can make a poster about it. | เราน่าจะทำโปสเตอร์เรื่องนี้
+Kai: Yes! "Take only what you can eat." | ใช่ "ตักแค่ที่กินหมด"
+= waste | ทิ้งเปล่า สิ้นเปลือง ; finish | ทำให้หมด ; poster | โปสเตอร์
+? Do you finish all your food? | เธอกินอาหารหมดทุกครั้งไหม | Usually, yes. I take small portions.
+? Suggest a way to solve a school problem. | เสนอวิธีแก้ปัญหาในโรงเรียน | We could put more bins near the field.
+
+# fun | Trying rock climbing | ลองปีนหน้าผาจำลอง
+Ton: Have you tried the climbing wall at the mall? | เคยลองผนังปีนเขาที่ห้างไหม
+Mint: No. Isn't it scary? | ยังเลย ไม่น่ากลัวเหรอ
+Ton: A bit, but you wear a rope, so it's safe. | นิดหน่อย แต่มีเชือก เลยปลอดภัย
+Mint: OK, I'll try it this weekend with you. | โอเค สุดสัปดาห์นี้จะไปลองกับเธอ
+= climb | ปีน ; scary | น่ากลัว ; rope | เชือก
+? What new activity do you want to try? | เธออยากลองกิจกรรมใหม่อะไร | I want to try surfing.
+? Encourage a friend to try something. | ให้กำลังใจเพื่อนลองสิ่งใหม่ | Don't worry. You'll enjoy it.
+
+# fun | A fan meeting | งานแฟนมีต
+Fern: Guess what! I got tickets to the fan meeting! | รู้ไหม เราได้บัตรงานแฟนมีตแล้ว
+Lisa: No way! Which group? | ไม่จริงน่า วงไหน
+Fern: My favourite band. I can take one friend. | วงโปรดของเรา พาเพื่อนไปได้หนึ่งคน
+Lisa: Please take me! I'll buy you dinner. | พาเราไปนะ เดี๋ยวเลี้ยงข้าวเย็น
+= guess | เดา ; band | วงดนตรี ; take | พาไป
+? Who is your favourite singer or band? | นักร้องหรือวงโปรดของเธอคือใคร | My favourite singer is Lisa from Blackpink.
+? Share exciting news with a friend. | บอกข่าวดีกับเพื่อน | Guess what! I passed the test!
+
+# shop | Shopping on a budget | ซื้อของงบจำกัด
+Kai: I only have three hundred baht for a gift. | ผมมีงบซื้อของขวัญแค่สามร้อยบาท
+Staff: This wallet is two hundred and fifty. | กระเป๋าสตางค์นี้สองร้อยห้าสิบค่ะ
+Kai: That's good. Can you wrap it for free? | ดีเลย ห่อฟรีได้ไหมครับ
+Staff: Yes, and here's a free card too. | ได้ค่ะ แถมการ์ดให้ด้วย
+= budget | งบประมาณ ; wallet | กระเป๋าสตางค์ ; wrap | ห่อ
+? How much do you spend on gifts? | เธอใช้เงินซื้อของขวัญเท่าไร | Usually about two hundred baht.
+? Tell a shop assistant your budget. | บอกพนักงานเรื่องงบของเรา | I'm looking for shoes under one thousand baht.
+
+# shop | The wrong size online | ซื้อออนไลน์ได้ไซซ์ผิด
+Mint: Mum, the shoes I ordered online are too small. | แม่คะ รองเท้าที่สั่งออนไลน์เล็กไป
+Mum: Can you return them? | คืนได้ไหม
+Mint: Yes. I have seven days to send them back. | ได้ค่ะ ส่งคืนได้ภายในเจ็ดวัน
+Mum: Next time, check the size chart first. | คราวหน้าเช็กตารางไซซ์ก่อนนะ
+= order | สั่ง ; return | ส่งคืน ; size chart | ตารางไซซ์
+? Do you buy clothes online? | เธอซื้อเสื้อผ้าออนไลน์ไหม | Sometimes, but I check the reviews first.
+? Explain a problem with an order. | อธิบายปัญหาของคำสั่งซื้อ | I ordered a blue one, but I got a red one.
+
+# travel | Seasick on the ferry | เมาเรือ
+Ploy: I feel sick. The boat is moving too much. | เราเวียนหัว เรือโคลงมาก
+Ton: Look at the horizon. It helps. | มองไปที่เส้นขอบฟ้า จะช่วยได้
+Ploy: Do you have any medicine? | มียาไหม
+Ton: Yes, here. Sit outside and get some fresh air. | มี นี่ ออกไปนั่งข้างนอกรับลมหน่อย
+= seasick | เมาเรือ ; horizon | เส้นขอบฟ้า ; fresh air | อากาศบริสุทธิ์
+? Do you get travel sick? | เธอเมารถเมาเรือไหม | Yes, I get carsick on long trips.
+? Tell someone you feel unwell. | บอกว่ารู้สึกไม่สบาย | I don't feel well. Can we stop for a minute?
+
+# travel | Visiting Ayutthaya | เที่ยวอยุธยา
+Kai: How old are these temples? | วัดพวกนี้อายุเท่าไร
+Guide: More than six hundred years old. | มากกว่าหกร้อยปี
+Kai: Wow. Why is the Buddha head in a tree? | ว้าว ทำไมเศียรพระอยู่ในต้นไม้
+Guide: The tree grew around it after the city fell. | ต้นไม้งอกขึ้นมาล้อมรอบหลังกรุงแตก
+= temple | วัด ; grow | เติบโต งอก ; city | เมือง
+? What historical place have you visited? | เธอเคยไปสถานที่ประวัติศาสตร์ที่ไหน | I visited Sukhothai with my class.
+? Ask a guide a question. | ถามไกด์ | How long did it take to build this?
+
+# health | A sprained ankle | ข้อเท้าแพลง
+Mint: I twisted my ankle in PE. | หนูข้อเท้าพลิกตอนเรียนพละ
+Nurse: Can you move it? | ขยับได้ไหม
+Mint: A little, but it's swollen. | ได้นิดหน่อย แต่บวม
+Nurse: Rest it, put ice on it and keep it up. | พักไว้ ประคบน้ำแข็ง แล้วยกสูงไว้
+= twist | พลิก บิด ; swollen | บวม ; rest | พัก
+? Have you ever hurt yourself playing sport? | เธอเคยบาดเจ็บจากการเล่นกีฬาไหม | Yes, I hurt my wrist playing volleyball.
+? Describe an injury. | อธิบายอาการบาดเจ็บ | My knee is red and it hurts when I walk.
+
+# health | Staying cool in the heat | คลายร้อน
+Ton: It's forty degrees today. | วันนี้สี่สิบองศา
+Teacher: Drink water every hour, everyone. | ทุกคนดื่มน้ำทุกชั่วโมงนะ
+Ton: Can we have PE inside today? | วันนี้เรียนพละในร่มได้ไหมครับ
+Teacher: Yes. It's too hot to run outside. | ได้ ร้อนเกินกว่าจะวิ่งข้างนอก
+= degree | องศา ; heat | ความร้อน ; inside | ข้างใน
+? How do you stay cool in hot weather? | เธอคลายร้อนอย่างไร | I drink cold water and stay in the shade.
+? Ask to change a plan because of the weather. | ขอเปลี่ยนแผนเพราะสภาพอากาศ | It's raining. Can we play inside?
+
+# nature | Plastic on the beach | พลาสติกบนชายหาด
+Lisa: There's so much plastic on this beach. | ชายหาดนี้มีพลาสติกเยอะมาก
+Kai: It comes from the sea. Turtles eat it. | มันมาจากทะเล เต่ากินเข้าไป
+Lisa: Let's join the beach clean-up on Saturday. | ไปร่วมเก็บขยะชายหาดวันเสาร์กัน
+Kai: OK. I'll bring gloves and bags. | ได้ เราจะเอาถุงมือกับถุงไป
+= plastic | พลาสติก ; turtle | เต่า ; clean-up | การเก็บกวาด
+? What can students do to help the sea? | นักเรียนช่วยทะเลได้อย่างไร | We can use less plastic.
+? Invite someone to a volunteer activity. | ชวนไปทำกิจกรรมอาสา | Do you want to help at the animal shelter?
+
+# nature | A firefly night | คืนหิ่งห้อย
+Fern: Look at the trees! They're full of lights. | ดูต้นไม้สิ เต็มไปด้วยแสง
+Dad: Those are fireflies. | นั่นหิ่งห้อย
+Fern: Why are there so many here? | ทำไมมีเยอะจัง
+Dad: The water is clean and there are no city lights. | น้ำสะอาดและไม่มีแสงไฟเมือง
+= firefly | หิ่งห้อย ; light | แสง ; clean | สะอาด
+? What is the most beautiful thing in nature you've seen? | สิ่งที่สวยที่สุดในธรรมชาติที่เคยเห็นคืออะไร | I saw a sea of mist in Chiang Mai.
+? Ask why something happens. | ถามว่าทำไมสิ่งนั้นเกิดขึ้น | Why do leaves change colour?
+
+# tech | A scam message | ข้อความหลอกลวง
+Kai: I got a message saying I won a phone! | ผมได้ข้อความว่าได้รางวัลโทรศัพท์
+Sister: Did they ask for money or your bank details? | เขาขอเงินหรือข้อมูลบัญชีไหม
+Kai: Yes, a hundred baht for delivery. | ขอครับ ค่าส่งร้อยบาท
+Sister: It's a scam. Delete it and block the number. | หลอกลวงแน่ ลบแล้วบล็อกเบอร์เลย
+= scam | การหลอกลวง ; delete | ลบ ; block | บล็อก
+? How can you tell a message is a scam? | เธอรู้ได้อย่างไรว่าข้อความเป็นการหลอกลวง | They ask for money or a password.
+? Warn a friend about a scam. | เตือนเพื่อนเรื่องการหลอกลวง | Don't click that link. It's fake.
+
+# tech | Sharing photos with permission | ขออนุญาตก่อนโพสต์รูป
+Mint: Can I post this photo of us? | โพสต์รูปเรานี้ได้ไหม
+Ploy: Wait, I don't look good in it. | เดี๋ยว รูปนี้เราไม่สวย
+Mint: OK. How about this one? | โอเค อันนี้ล่ะ
+Ploy: That one's better. Go ahead. | อันนี้ดีกว่า โพสต์ได้เลย
+= post | โพสต์ ; photo | รูปถ่าย ; go ahead | เอาเลย
+? Do you ask before posting photos of friends? | เธอขออนุญาตก่อนโพสต์รูปเพื่อนไหม | Yes, I always ask first.
+? Ask permission to share something. | ขออนุญาตแชร์ | Is it OK if I share your video?
+
+# future | My first job interview | สัมภาษณ์งานครั้งแรก
+Fern: I have an interview for a weekend job at the bakery. | หนูมีสัมภาษณ์งานวันหยุดที่ร้านเบเกอรี่
+Mum: Great! What will you wear? | ดีเลย จะใส่อะไร
+Fern: A clean shirt. What should I say? | เสื้อสะอาดๆ ควรพูดอะไรดี
+Mum: Smile, be on time and tell them you work hard. | ยิ้ม ไปตรงเวลา บอกว่าเป็นคนขยัน
+= interview | สัมภาษณ์ ; on time | ตรงเวลา ; work hard | ทำงานหนัก ขยัน
+? What job would you like to try? | เธออยากลองทำงานอะไร | I'd like to work at a café.
+? Describe yourself in an interview. | บรรยายตัวเองในการสัมภาษณ์ | I'm friendly and I learn quickly.
+
+# future | Choosing science or arts | เลือกสายวิทย์หรือศิลป์
+Ton: Next year I have to choose science or arts. | ปีหน้าต้องเลือกสายวิทย์หรือศิลป์
+Dad: What do you enjoy more? | ชอบอะไรมากกว่ากัน
+Ton: I like languages, but science has more jobs. | ผมชอบภาษา แต่สายวิทย์มีงานเยอะกว่า
+Dad: Choose what you love. You'll do better. | เลือกสิ่งที่รัก จะทำได้ดีกว่า
+= choose | เลือก ; enjoy | สนุก ชอบ ; arts | สายศิลป์
+? Which study programme interests you? | เธอสนใจสายการเรียนไหน | I'm interested in the language programme.
+? Explain the reason for your choice. | อธิบายเหตุผลของการเลือก | I chose it because I love drawing.
+
+# culture | Candle Festival | แห่เทียนพรรษา
+Lisa: These wax sculptures are amazing! | ประติมากรรมเทียนพวกนี้สวยมาก
+Kai: They're for the Candle Festival in Ubon. | สำหรับงานแห่เทียนที่อุบล
+Lisa: How long does it take to make one? | ใช้เวลาทำนานแค่ไหน
+Kai: Months! Whole villages work together. | หลายเดือน ทั้งหมู่บ้านช่วยกันทำ
+= wax | ขี้ผึ้ง เทียน ; sculpture | ประติมากรรม ; village | หมู่บ้าน
+? What is your province famous for? | จังหวัดของเธอมีชื่อเสียงเรื่องอะไร | My province is famous for silk.
+? Describe a festival to a foreigner. | อธิบายเทศกาลให้ชาวต่างชาติฟัง | People make big candles and have a parade.
+
+# culture | Taking off shoes | ถอดรองเท้า
+Emma: Do I need to take off my shoes here? | ต้องถอดรองเท้าตรงนี้ไหม
+Mint: Yes. In Thai homes we take them off at the door. | ใช่ บ้านคนไทยถอดรองเท้าที่หน้าประตู
+Emma: Why is that? | ทำไมล่ะ
+Mint: It keeps the house clean, and it's polite. | ทำให้บ้านสะอาด และเป็นมารยาท
+= shoes | รองเท้า ; polite | สุภาพ ; keep | ทำให้คงไว้
+? What manners are important in Thai homes? | มารยาทอะไรสำคัญในบ้านคนไทย | We take off our shoes and greet elders.
+? Explain a Thai custom politely. | อธิบายธรรมเนียมไทยอย่างสุภาพ | In Thailand, we don't touch people's heads.

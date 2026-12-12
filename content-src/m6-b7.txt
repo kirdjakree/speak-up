@@ -1,0 +1,215 @@
+# life | Signing a rental contract | เซ็นสัญญาเช่า
+Agent: The rent is 8,000 baht a month, plus two months' deposit. | ค่าเช่าเดือนละ 8,000 บาท บวกเงินประกันสองเดือน
+Ploy: Are water and electricity included? | รวมค่าน้ำค่าไฟไหมคะ
+Agent: No, they're charged separately, at the government rate. | ไม่รวม คิดแยกตามอัตราของรัฐ
+Ploy: And what happens to the deposit if I leave before the contract ends? | แล้วถ้าย้ายออกก่อนหมดสัญญา เงินประกันจะเป็นยังไงคะ
+= rent | ค่าเช่า ; deposit | เงินประกัน ; separately | แยกกัน
+? Ask key questions before signing a contract. | ถามคำถามสำคัญก่อนเซ็นสัญญา | What's the minimum length of the contract, and can I have guests?
+? Clarify unclear terms politely. | ขอความชัดเจนในเงื่อนไขอย่างสุภาพ | Could you explain what "maintenance fee" covers?
+
+# life | Balancing a part-time job and study | สมดุลงานพาร์ทไทม์กับการเรียน
+Tee: I'm working twenty hours a week at the café, and my grades are slipping. | ผมทำงานร้านกาแฟสัปดาห์ละยี่สิบชั่วโมง เกรดเริ่มตก
+Advisor: Do you need the income, or is it for extra spending money? | เธอจำเป็นต้องใช้รายได้นั้น หรือเป็นเงินใช้จ่ายเพิ่ม
+Tee: Mostly to help my family with my tuition. | ส่วนใหญ่ช่วยครอบครัวจ่ายค่าเทอม
+Advisor: Then let's look at scholarships. That could let you cut your hours. | งั้นมาดูทุนการศึกษากัน อาจช่วยให้ลดชั่วโมงทำงานได้
+= slip | ลดลง ; income | รายได้ ; tuition | ค่าเล่าเรียน
+? Explain a difficult balance in your life. | อธิบายการรักษาสมดุลที่ยากในชีวิต | I care for my younger brother after school, so I study late at night.
+? Suggest realistic solutions. | เสนอทางแก้ที่เป็นจริง | You could work more during holidays and less during exams.
+
+# people | Giving honest advice to a friend | ให้คำแนะนำตรงๆ กับเพื่อน
+Mint: Should I drop out of the science programme and switch to arts? | ควรออกจากสายวิทย์แล้วเปลี่ยนไปสายศิลป์ไหม
+Ice: Honestly? You light up when you talk about literature, not chemistry. | พูดตรงๆ นะ เธอตาเป็นประกายเวลาพูดเรื่องวรรณกรรม ไม่ใช่เคมี
+Mint: But my parents expect me to be a doctor. | แต่พ่อแม่คาดหวังให้ฉันเป็นหมอ
+Ice: It's your life. Show them a clear plan for what you'll do with arts. | เป็นชีวิตของเธอ แสดงแผนชัดเจนให้พวกท่านเห็นว่าจะทำอะไรกับสายศิลป์
+= drop out | ออกกลางคัน ; switch | เปลี่ยน ; light up | ตาเป็นประกาย
+? Give honest but kind advice. | ให้คำแนะนำตรงไปตรงมาแต่ใจดี | I think you're not happy in that club. Maybe it's time to try something new.
+? Help someone prepare to talk to their parents. | ช่วยใครสักคนเตรียมคุยกับพ่อแม่ | Start by showing them what you've achieved, then explain your plan.
+
+# people | Networking with professionals | สร้างเครือข่ายกับมืออาชีพ
+Bank: Excuse me, I enjoyed your talk on renewable energy. | ขอโทษครับ ผมชอบการบรรยายเรื่องพลังงานหมุนเวียนของคุณ
+Speaker: Thank you! Are you studying engineering? | ขอบคุณค่ะ เรียนวิศวะอยู่เหรอคะ
+Bank: I'm applying next year. Would you mind if I emailed you a few questions? | ปีหน้าผมจะสมัครครับ จะรบกวนไหมถ้าผมส่งอีเมลถามคำถามสักสองสามข้อ
+Speaker: Not at all. Here's my card. | ไม่เลยค่ะ นี่นามบัตรค่ะ
+= talk | การบรรยาย ; renewable | หมุนเวียนได้ ; card | นามบัตร
+? Introduce yourself to a professional at an event. | แนะนำตัวกับมืออาชีพในงาน | Hello, I'm Fah. I'm interested in journalism, and I loved your article.
+? Politely ask to stay in contact. | ขออนุญาตติดต่ออย่างสุภาพ | Would it be OK to connect with you online?
+
+# school | Final exams and pressure | สอบปลายภาคกับแรงกดดัน
+Nam: I've got six exams in five days. | ผมมีสอบหกวิชาในห้าวัน
+Teacher: That's intense. How are you planning your revision? | หนักมาก วางแผนทบทวนยังไง
+Nam: Two subjects a day, with past papers in the evening. | วันละสองวิชา แล้วทำข้อสอบเก่าตอนเย็น
+Teacher: Good. Don't forget to sleep. A tired brain forgets more. | ดี อย่าลืมนอน สมองที่เหนื่อยลืมมากขึ้น
+= intense | หนัก เข้มข้น ; revision | การทบทวน ; past paper | ข้อสอบเก่า
+? Explain your exam preparation strategy. | อธิบายกลยุทธ์เตรียมสอบ | I make mind maps and test myself with flashcards.
+? Give advice to someone with many exams. | ให้คำแนะนำคนที่มีสอบเยอะ | Start with the subject you find hardest when you're fresh.
+
+# school | Graduation speech | สุนทรพจน์วันจบการศึกษา
+Fah: I've been asked to give the graduation speech. I'm terrified. | หนูได้รับเลือกให้กล่าวสุนทรพจน์วันจบการศึกษา กลัวมาก
+Teacher: What message do you want to share? | อยากสื่อสารอะไร
+Fah: That our friendships and failures taught us as much as our classes. | ว่ามิตรภาพและความล้มเหลวสอนเรามากพอๆ กับในห้องเรียน
+Teacher: That's beautiful. Tell one real story to show it. | สวยงามมาก เล่าเรื่องจริงหนึ่งเรื่องเพื่อแสดงให้เห็น
+= graduation | การจบการศึกษา ; terrified | กลัวมาก ; failure | ความล้มเหลว
+? Share the main message of a speech. | บอกสารหลักของสุนทรพจน์ | My message is that every small step counts.
+? Use a personal story to support an idea. | ใช้เรื่องส่วนตัวสนับสนุนความคิด | In M3, I failed my swimming test, but I kept trying and passed in M4.
+
+# food | Running a food stall | ขายอาหารที่แผงลอย
+Por: My family runs a noodle stall. I help on weekends. | ครอบครัวผมขายก๋วยเตี๋ยว ผมช่วยวันหยุด
+Lin: What's the hardest part? | อะไรยากที่สุด
+Por: Rising costs. Pork prices went up 30 percent, but customers don't want higher prices. | ต้นทุนที่สูงขึ้น ราคาหมูขึ้นสามสิบเปอร์เซ็นต์ แต่ลูกค้าไม่อยากจ่ายแพงขึ้น
+Lin: Maybe smaller portions or a new cheaper menu item? | อาจลดปริมาณหรือเพิ่มเมนูใหม่ที่ถูกกว่า
+= stall | แผงลอย ; rising costs | ต้นทุนที่สูงขึ้น ; portion | ปริมาณ
+? Explain a challenge for small businesses. | อธิบายความท้าทายของธุรกิจเล็ก | Big delivery apps take a large percentage of each order.
+? Suggest a business solution. | เสนอทางแก้ทางธุรกิจ | They could sell directly through social media.
+
+# food | Food security debate | ถกเรื่องความมั่นคงทางอาหาร
+Teacher: Thailand exports lots of food, yet some families still go hungry. Why? | ไทยส่งออกอาหารเยอะ แต่บางครอบครัวยังอดอยาก ทำไม
+Ann: Poverty. Food exists, but people can't afford it. | ความยากจน มีอาหารแต่คนซื้อไม่ได้
+Teacher: What could help? | อะไรช่วยได้
+Ann: Free school lunches and food banks that collect leftover food from supermarkets. | อาหารกลางวันฟรีในโรงเรียน และธนาคารอาหารที่รับอาหารเหลือจากซูเปอร์มาร์เก็ต
+= export | ส่งออก ; afford | มีเงินซื้อ ; food bank | ธนาคารอาหาร
+? Explain the cause of a social problem. | อธิบายสาเหตุของปัญหาสังคม | Many young people move to cities because there are no jobs in villages.
+? Propose a practical solution. | เสนอทางแก้ที่ปฏิบัติได้ | Restaurants could donate unsold food at the end of the day.
+
+# fun | Planning a graduation party | วางแผนงานเลี้ยงจบการศึกษา
+Mint: We've got a 20,000 baht budget for 40 people. | เรามีงบสองหมื่นบาทสำหรับสี่สิบคน
+Kai: The hotel option is too expensive. What about a beach restaurant? | โรงแรมแพงเกินไป ร้านอาหารริมทะเลล่ะ
+Mint: Good idea. And we can make a slideshow of the last six years. | ไอเดียดี แล้วทำสไลด์โชว์หกปีที่ผ่านมาด้วย
+Kai: I'll collect photos from everyone this week. | สัปดาห์นี้ผมจะรวบรวมรูปจากทุกคน
+= budget | งบประมาณ ; option | ทางเลือก ; slideshow | สไลด์โชว์
+? Plan an event within a budget. | วางแผนงานภายในงบ | With 500 baht each, we can rent a hall and order food.
+? Suggest a meaningful activity for the event. | เสนอกิจกรรมที่มีความหมายในงาน | Everyone could write a message to their future self.
+
+# fun | Writing a song | แต่งเพลง
+Tee: I've written lyrics, but I can't find the right melody. | ผมแต่งเนื้อเพลงแล้ว แต่หาทำนองที่ใช่ไม่ได้
+Fon: Read me the first verse. | อ่านท่อนแรกให้ฟังหน่อย
+Tee: It's about leaving home and not knowing where you'll end up. | เกี่ยวกับการจากบ้านและไม่รู้ว่าจะไปจบที่ไหน
+Fon: That feels slow and emotional. Try it on acoustic guitar in a minor key. | ฟังดูช้าและซึ้ง ลองเล่นกีตาร์โปร่งในคีย์ไมเนอร์
+= lyrics | เนื้อเพลง ; melody | ทำนอง ; verse | ท่อน
+? Describe a creative project you're working on. | อธิบายงานสร้างสรรค์ที่กำลังทำ | I'm writing a short story about a girl who can talk to cats.
+? Give creative feedback. | ให้ความเห็นเชิงสร้างสรรค์ | The chorus is catchy, but the second verse could be shorter.
+
+# shop | Comparing insurance for a motorbike | เปรียบเทียบประกันมอเตอร์ไซค์
+Agent: This plan covers theft and accidents for 3,500 a year. | แผนนี้คุ้มครองโจรกรรมและอุบัติเหตุ ปีละ 3,500
+Win: What's the excess if I make a claim? | ถ้าเคลมต้องจ่ายส่วนแรกเท่าไร
+Agent: 1,000 baht per claim. | เคลมละพันบาท
+Win: Can you send me the full terms? I'd like to compare with two other companies. | ส่งเงื่อนไขทั้งหมดมาได้ไหมครับ ผมอยากเปรียบเทียบกับอีกสองบริษัท
+= theft | โจรกรรม ; excess | ค่าเสียหายส่วนแรก ; claim | เคลม เรียกร้องค่าสินไหม
+? Ask detailed questions about a product. | ถามคำถามละเอียดเกี่ยวกับสินค้า | How long is the warranty, and what does it not cover?
+? Explain why you want to compare before deciding. | อธิบายว่าทำไมอยากเปรียบเทียบก่อนตัดสินใจ | I want to make sure I'm getting the best value.
+
+# shop | Ethical shopping | การซื้อของอย่างมีจริยธรรม
+Bee: I've stopped buying from that fashion brand. | ฉันเลิกซื้อแบรนด์แฟชั่นนั้นแล้ว
+Nok: Why? Their clothes are so cheap. | ทำไม เสื้อผ้าถูกมากนะ
+Bee: There were reports about unsafe factories and very low wages. | มีรายงานเรื่องโรงงานไม่ปลอดภัยและค่าแรงต่ำมาก
+Nok: I didn't know. Where do you shop now? | ไม่รู้เลย ตอนนี้ไปซื้อที่ไหน
+= ethical | มีจริยธรรม ; wage | ค่าแรง ; factory | โรงงาน
+? Explain why you'd avoid a brand. | อธิบายว่าทำไมจะเลี่ยงแบรนด์หนึ่ง | I avoid brands that test on animals.
+? Suggest a more responsible way to shop. | เสนอวิธีซื้อของอย่างรับผิดชอบมากขึ้น | Buy second-hand, or support local makers.
+
+# travel | Planning a trip on a tight budget | วางแผนเที่ยวงบจำกัด
+Ice: I want to backpack around Vietnam for two weeks with 15,000 baht. | อยากแบกเป้เที่ยวเวียดนามสองสัปดาห์ด้วยเงินหมื่นห้า
+Max: Possible, if you take sleeper buses and stay in hostels. | เป็นไปได้ ถ้านั่งรถบัสนอนและพักโฮสเทล
+Ice: What about food? | แล้วอาหารล่ะ
+Max: Street food is cheap and amazing. Just avoid tourist restaurants. | อาหารริมทางถูกและอร่อย แค่เลี่ยงร้านนักท่องเที่ยว
+= backpack | แบกเป้เที่ยว ; sleeper bus | รถบัสนอน ; tourist | นักท่องเที่ยว
+? Plan a budget trip. | วางแผนเที่ยวงบน้อย | I'll take the train, stay with friends, and cook some meals.
+? Give money-saving travel tips. | ให้เคล็ดลับเที่ยวประหยัด | Book early and travel outside of holidays.
+
+# travel | Lost in a foreign city at night | หลงทางในเมืองต่างประเทศตอนกลางคืน
+Nam: My phone died and I can't remember the hostel's address. | โทรศัพท์ดับแล้วจำที่อยู่โฮสเทลไม่ได้
+Shopkeeper: Do you remember anything near it? | จำอะไรแถวนั้นได้ไหม
+Nam: There was a big church and a night market across the street. | มีโบสถ์ใหญ่และตลาดกลางคืนฝั่งตรงข้าม
+Shopkeeper: That's St. Joseph's. It's ten minutes away. You can charge your phone here first. | นั่นโบสถ์เซนต์โจเซฟ ห่างไปสิบนาที ชาร์จโทรศัพท์ที่นี่ก่อนได้
+= died | ดับ แบตหมด ; across the street | ฝั่งตรงข้าม ; charge | ชาร์จ
+? Describe landmarks to find your way. | อธิบายจุดสังเกตเพื่อหาทาง | My hotel is next to a park with a big fountain.
+? Ask a stranger for help politely. | ขอความช่วยเหลือจากคนแปลกหน้าอย่างสุภาพ | Sorry to bother you. Could I use your charger for a few minutes?
+
+# health | Discussing a health check-up result | คุยเรื่องผลตรวจสุขภาพ
+Doctor: Your cholesterol is a bit high for your age. | คอเลสเตอรอลสูงนิดหน่อยสำหรับวัยเธอ
+Kai: Really? I'm only seventeen. | จริงเหรอครับ ผมแค่สิบเจ็ด
+Doctor: It's often genetic, but diet matters too. Do you eat a lot of fried food? | มักเป็นทางพันธุกรรม แต่อาหารก็มีผล กินของทอดเยอะไหม
+Kai: Almost every day. I'll try to cut down and exercise more. | เกือบทุกวันครับ จะพยายามลดและออกกำลังกายมากขึ้น
+= cholesterol | คอเลสเตอรอล ; genetic | ทางพันธุกรรม ; cut down | ลด
+? Respond to health advice from a doctor. | ตอบรับคำแนะนำด้านสุขภาพจากหมอ | I understand. Should I come back for another test?
+? Make a specific plan to improve your health. | วางแผนเฉพาะเพื่อพัฒนาสุขภาพ | I'll walk 30 minutes a day and replace soda with water.
+
+# health | The pressure of beauty standards | แรงกดดันจากมาตรฐานความงาม
+Fon: Everyone online looks perfect. I feel ugly next to them. | ทุกคนออนไลน์ดูเพอร์เฟกต์ ฉันรู้สึกขี้เหร่เมื่อเทียบ
+Mai: Most of those photos are edited with filters. | รูปส่วนใหญ่แต่งด้วยฟิลเตอร์
+Fon: I know, but it still affects me. | รู้ แต่ก็ยังส่งผลต่อฉัน
+Mai: Maybe unfollow accounts that make you feel bad. Follow ones that make you feel strong. | ลองเลิกติดตามบัญชีที่ทำให้รู้สึกแย่ แล้วติดตามบัญชีที่ทำให้รู้สึกเข้มแข็ง
+= standard | มาตรฐาน ; edited | ถูกแต่ง ; unfollow | เลิกติดตาม
+? Discuss the effect of social media on self-image. | อภิปรายผลของโซเชียลมีเดียต่อภาพลักษณ์ตนเอง | Seeing perfect bodies online can make teenagers unhappy with themselves.
+? Suggest a healthier way to use social media. | เสนอวิธีใช้โซเชียลมีเดียที่ดีต่อสุขภาพ | Limit your time and follow people who share real life.
+
+# nature | Protecting mangrove forests | ปกป้องป่าชายเลน
+Guide: Mangroves protect the coast from storms and are home to many fish. | ป่าชายเลนปกป้องชายฝั่งจากพายุและเป็นบ้านของปลาหลายชนิด
+Ben: Why are they disappearing? | ทำไมถึงหายไป
+Guide: They were cleared for shrimp farms and hotels. | ถูกถางทำนากุ้งและโรงแรม
+Ben: So replanting them helps both nature and local fishermen. | การปลูกคืนช่วยทั้งธรรมชาติและชาวประมงท้องถิ่น
+= mangrove | ป่าชายเลน ; coast | ชายฝั่ง ; replant | ปลูกคืน
+? Explain why an ecosystem is important. | อธิบายว่าทำไมระบบนิเวศหนึ่งจึงสำคัญ | Coral reefs protect beaches and support tourism.
+? Connect nature protection to people's lives. | เชื่อมการอนุรักษ์ธรรมชาติกับชีวิตผู้คน | When forests are healthy, farmers have more water.
+
+# nature | Climate anxiety | ความวิตกกังวลเรื่องภูมิอากาศ
+Lin: Sometimes I feel hopeless about climate change. | บางครั้งรู้สึกหมดหวังเรื่องภาวะโลกร้อน
+Teacher: That's called climate anxiety. Many young people feel it. | เรียกว่าความวิตกกังวลเรื่องภูมิอากาศ คนรุ่นใหม่หลายคนรู้สึก
+Lin: What can one person even do? | คนคนเดียวจะทำอะไรได้
+Teacher: Join others. Collective action, like voting and community projects, makes a real difference. | รวมพลังกับคนอื่น การกระทำร่วมกัน เช่นการเลือกตั้งและโครงการชุมชนสร้างความเปลี่ยนแปลงจริง
+= hopeless | หมดหวัง ; anxiety | ความวิตกกังวล ; collective | ร่วมกัน
+? Talk about a global problem that worries you. | พูดถึงปัญหาระดับโลกที่ทำให้กังวล | I worry about plastic in the ocean.
+? Explain how individuals can make a difference together. | อธิบายว่าแต่ละคนสร้างความเปลี่ยนแปลงร่วมกันได้อย่างไร | If every student brings a reusable bottle, we save thousands of bottles a year.
+
+# tech | Cybersecurity at home | ความปลอดภัยไซเบอร์ที่บ้าน
+Dad: Our home Wi-Fi password is still "12345678". | รหัสไวไฟบ้านเรายังเป็น 12345678
+Nok: Dad, anyone could use it! We should change it and update the router. | พ่อคะ ใครก็ใช้ได้! ต้องเปลี่ยนแล้วอัปเดตเราเตอร์
+Dad: Is it really that risky? | เสี่ยงขนาดนั้นเลยเหรอ
+Nok: Yes. Hackers could see what we do online or attack our devices. | ใช่ แฮกเกอร์อาจเห็นสิ่งที่เราทำออนไลน์หรือโจมตีอุปกรณ์
+= router | เราเตอร์ ; risky | เสี่ยง ; device | อุปกรณ์
+? Explain a basic cybersecurity step. | อธิบายขั้นตอนความปลอดภัยไซเบอร์พื้นฐาน | Turn on two-factor authentication for your email.
+? Convince someone to take security seriously. | โน้มน้าวให้คนอื่นจริงจังเรื่องความปลอดภัย | It only takes five minutes, and it protects all our accounts.
+
+# tech | The future of work and automation | อนาคตของงานกับระบบอัตโนมัติ
+Teacher: Some factories near us now use robots instead of workers. | โรงงานบางแห่งแถวนี้ใช้หุ่นยนต์แทนคนงานแล้ว
+Tee: My uncle lost his job last year because of that. | ลุงผมตกงานปีที่แล้วเพราะเรื่องนี้
+Teacher: I'm sorry. What do you think the government should do? | เสียใจด้วย คิดว่ารัฐบาลควรทำอะไร
+Tee: Offer free retraining so workers can learn new skills, like maintaining the robots. | ให้ฝึกอบรมใหม่ฟรี คนงานจะได้เรียนทักษะใหม่ เช่นดูแลหุ่นยนต์
+= automation | ระบบอัตโนมัติ ; retraining | การฝึกอบรมใหม่ ; maintain | บำรุงรักษา
+? Discuss how technology affects jobs. | อภิปรายว่าเทคโนโลยีส่งผลต่องานอย่างไร | Self-checkout machines mean fewer cashier jobs.
+? Propose a solution for affected workers. | เสนอทางแก้สำหรับคนงานที่ได้รับผลกระทบ | Companies should help pay for training before they replace workers.
+
+# future | Deciding where to live after graduation | ตัดสินใจว่าจะอยู่ที่ไหนหลังจบ
+Ploy: After university, should I stay in Bangkok or go back to Chiang Rai? | หลังจบมหาวิทยาลัย ควรอยู่กรุงเทพฯ หรือกลับเชียงราย
+Mum: What matters most to you? | อะไรสำคัญที่สุดสำหรับลูก
+Ploy: Bangkok has more jobs, but home has family and a slower life. | กรุงเทพฯ มีงานมากกว่า แต่บ้านมีครอบครัวและชีวิตช้ากว่า
+Mum: With remote work, maybe you don't have to choose. | ด้วยการทำงานทางไกล ลูกอาจไม่ต้องเลือกก็ได้
+= graduation | การจบการศึกษา ; remote work | การทำงานทางไกล ; slower | ช้ากว่า
+? Compare living in a city and a small town. | เปรียบเทียบการอยู่ในเมืองใหญ่กับเมืองเล็ก | The city has more opportunities, but the countryside is healthier.
+? Explain what matters most in your choice. | อธิบายว่าอะไรสำคัญที่สุดในการเลือก | Being close to my parents matters more than a high salary.
+
+# future | Writing a letter to my future self | เขียนจดหมายถึงตัวเองในอนาคต
+Teacher: Write a letter to yourself to open in ten years. | เขียนจดหมายถึงตัวเองแล้วเปิดอ่านอีกสิบปี
+Win: What should I write about? | ควรเขียนเรื่องอะไรครับ
+Teacher: Your hopes, your fears, and what you want to remember about now. | ความหวัง ความกลัว และสิ่งที่อยากจำเกี่ยวกับตอนนี้
+Win: I'll remind myself to stay curious and to call my parents often. | ผมจะเตือนตัวเองให้อยากรู้อยากเห็นไว้และโทรหาพ่อแม่บ่อยๆ
+= future self | ตัวเองในอนาคต ; fear | ความกลัว ; curious | อยากรู้อยากเห็น
+? Share a message for your future self. | บอกข้อความถึงตัวเองในอนาคต | I hope you're still kind and still love music.
+? Describe what you want to remember about this time. | อธิบายสิ่งที่อยากจำเกี่ยวกับช่วงนี้ | I want to remember laughing with my friends at lunch every day.
+
+# culture | Generation gap in values | ช่องว่างระหว่างวัยในค่านิยม
+Grandma: In my day, children never argued with their parents. | สมัยยาย เด็กไม่เคยเถียงพ่อแม่
+Nam: I respect you, Grandma, but discussing is different from arguing. | หนูเคารพคุณยายนะคะ แต่การถกกันต่างจากการเถียง
+Grandma: Hmm. How is it different? | อืม ต่างกันยังไง
+Nam: Discussing means listening to each other and explaining our reasons calmly. | การถกคือฟังกันและกันแล้วอธิบายเหตุผลอย่างใจเย็น
+= in my day | สมัยฉัน ; argue | เถียง ; discuss | ถก อภิปราย
+? Explain a difference between generations respectfully. | อธิบายความแตกต่างระหว่างวัยอย่างให้เกียรติ | Older people value stability, but young people value flexibility.
+? Find common ground with an older person. | หาจุดร่วมกับผู้สูงอายุ | We both want the family to be happy. We just show it differently.
+
+# culture | Thai festivals and tourism | เทศกาลไทยกับการท่องเที่ยว
+Ken: Songkran in Bangkok has become a huge tourist party. | สงกรานต์ในกรุงเทพฯ กลายเป็นปาร์ตี้ใหญ่ของนักท่องเที่ยว
+Ann: It brings money, but some people say the meaning is being lost. | นำเงินเข้ามา แต่บางคนบอกว่าความหมายกำลังหายไป
+Ken: Maybe both can exist. The temples still hold traditional ceremonies. | อาจมีทั้งสองอย่างได้ วัดยังคงจัดพิธีแบบดั้งเดิม
+Ann: Good point. We could guide tourists to experience both sides. | มีเหตุผล เราอาจแนะนำนักท่องเที่ยวให้สัมผัสทั้งสองด้าน
+= huge | ใหญ่มาก ; meaning | ความหมาย ; ceremony | พิธี
+? Discuss how tourism changes traditions. | อภิปรายว่าการท่องเที่ยวเปลี่ยนประเพณีอย่างไร | Some hill tribe villages now perform dances only for tourists.
+? Suggest how to protect a tradition's meaning. | เสนอวิธีรักษาความหมายของประเพณี | Festivals could include short talks explaining their history.
