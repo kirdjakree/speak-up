@@ -142,6 +142,48 @@ textarea{width:100%;font:16px/1.4 'Plus Jakarta Sans',sans-serif;padding:10px 12
 .cf{position:fixed;top:-16px;left:var(--x);width:10px;height:16px;background:var(--c);border-radius:2px;z-index:19;pointer-events:none;animation:fall var(--d) cubic-bezier(.3,.6,.6,1) forwards}
 @keyframes fall{to{transform:translate(var(--dx),105vh) rotate(var(--r))}}
 .foot{font-size:13px;color:var(--mute);margin:28px 0 36px}
+/* ---------- progress, words of the day, my words ---------- */
+.wod{background:var(--card);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);border-radius:24px;padding:0 0 14px;margin:6px 0 18px;overflow:hidden}
+.wod-h{background:var(--sun);color:#1a1338;border-bottom:3px solid var(--ink);padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.wod-h h2{font-size:26px}.wod-h .th{font-size:14px;display:block}
+.badge{font-size:13px;font-weight:800;background:#1a1338;color:var(--lime);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.wl{list-style:none;margin:0;padding:0 16px}
+.wi{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;padding:10px 0;border-bottom:2px dashed var(--soft)}
+.wi:last-child{border-bottom:0}
+.wi b{font-family:'Lilita One';font-weight:400;font-size:24px;line-height:1.1}
+.wi .th{font-size:16px;color:var(--ink)}
+.wi .ex{grid-column:1/3;font-size:14px;color:var(--mute);line-height:1.4}
+.wi .ex .th{display:block;font-size:13px;color:var(--mute)}
+.wbtns{grid-row:1/3;grid-column:2;display:flex;gap:6px;align-items:center}
+.ib{width:44px;height:44px;display:grid;place-items:center;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);border-radius:12px;background:var(--card);font-size:18px;font-weight:800;padding:0}
+.ib[aria-pressed=true]{background:var(--sun);color:#1a1338}
+.wod .tools{margin:12px 16px 0}
+.hub{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 6px}
+.hub button{background:var(--card);border:3px solid var(--ink);box-shadow:var(--sh);border-radius:18px;padding:10px 12px;text-align:left;font-weight:800;line-height:1.2}
+.hub button .th{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.hub button b{font-family:'Lilita One';font-weight:400;font-size:22px;display:block}
+.hub button:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.star{display:inline-grid;place-items:center;min-width:40px;min-height:40px;padding:0 8px;border-left:2px solid var(--ink)!important;border-radius:0 999px 999px 0;font-size:16px}
+.chip.kw{padding:0 0 0 14px;gap:0;overflow:hidden}.chip.kw>button:first-child{padding-right:10px;min-height:40px}
+.tip .tsave{grid-column:1/3;justify-self:start;color:var(--ink);font-size:14px;min-height:38px}
+.big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.big .stat:nth-child(4){background:var(--blue);color:#fff}.big .stat:nth-child(5){background:var(--card);color:var(--ink)}.big .stat:nth-child(6){background:var(--soft);color:var(--ink)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:8px 0}
+.cal i{aspect-ratio:1;border-radius:8px;border:2px solid var(--ink);background:var(--soft);display:grid;place-items:center;font-style:normal;font-size:12px;font-weight:700;color:var(--mute)}
+.cal i.on{background:var(--lime);color:#1a1338}.cal i.today{outline:3px solid var(--pink);outline-offset:1px}
+.cal span{font-size:12px;font-weight:800;text-align:center;color:var(--mute)}
+.pl{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:10px;align-items:center;margin:10px 0;font-weight:700}
+.pl .meter{grid-column:auto}.pl small{font-size:13px;color:var(--mute);white-space:nowrap}
+.pl b{font-family:'Lilita One';font-weight:400;font-size:20px}
+.box{background:var(--soft);border:3px solid var(--ink);border-radius:20px;padding:14px 16px;margin:18px 0}
+.box p{margin:4px 0 10px;font-size:15px}
+.opts{display:grid;gap:8px;margin:12px 0}
+.opt{text-align:left;background:var(--card);border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);padding:8px 14px;font-family:'Mitr',sans-serif;font-size:17px}
+.opt.right{background:var(--lime);color:#1a1338}.opt.wrong{background:var(--pink);color:#fff}
+.opt:disabled{cursor:default}
+.addw{display:flex;gap:8px;margin:10px 0}
+.addw input{flex:1;font:16px 'Plus Jakarta Sans','Mitr',sans-serif;padding:10px 12px;border:3px solid var(--ink);border-radius:14px;background:var(--card);color:var(--ink)}
+.dots{display:inline-flex;gap:3px;margin-left:6px;vertical-align:middle}.dots i{width:9px;height:9px;border-radius:50%;border:2px solid var(--ink);background:var(--card)}.dots i.on{background:var(--ok)}
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.cf{display:none}}
 </style>
@@ -160,14 +202,14 @@ textarea{width:100%;font:16px/1.4 'Plus Jakarta Sans',sans-serif;padding:10px 12
     <div class="stats">
       <div class="stat"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z" fill="#ff4f9a" stroke="#1a1338" stroke-width="2" stroke-linejoin="round"/></svg><span id="sStreak">0</span></b><span>day streak</span></div>
       <div class="stat"><b id="sLines">0</b><span>lines spoken</span></div>
-      <div class="stat"><b id="sWords">0</b><span>words to practise</span></div>
+      <div class="stat"><b id="sWords">0</b><span>my words</span></div>
     </div>
+    <div id="hub" class="hub"></div>
+    <div id="wod"></div>
     <h2 class="sec">Topics for <span id="lvName"></span> <span class="th" id="lvCount" style="font-size:15px;color:var(--mute);font-family:Plus Jakarta Sans"></span></h2>
     <input id="q" type="search" placeholder="Search topics  ค้นหาหัวข้อ" autocomplete="off">
     <div id="topics"></div>
-    <h2 class="sec">Words to practise again <span class="th" style="display:block;font-size:16px;margin-top:4px">คำที่ควรฝึกอีก</span></h2>
-    <div class="words" id="review"></div>
-    <p class="foot">Prototype: <span id="total"></span> conversations so far, growing toward 300 per level. Progress is saved only on this phone.</p>
+    <p class="foot">Prototype: <span id="total"></span> conversations so far, growing toward 300 per level. Progress is saved on this phone. To move it to a new phone, use the backup code in My progress.</p>
   </div>
 </div>
 
@@ -181,6 +223,13 @@ textarea{width:100%;font:16px/1.4 'Plus Jakarta Sans',sans-serif;padding:10px 12
     </div>
   </div></div>
   <div class="wrap" id="pane"></div>
+</div>
+
+<div id="page" hidden>
+  <div class="band"><div class="wrap">
+    <div class="bar" style="padding-bottom:4px"><button class="back" id="pgBack" aria-label="Back">Back</button><div style="flex:1;min-width:0"><h2 id="pgTitle"></h2><div class="th" id="pgThai"></div></div></div>
+  </div></div>
+  <div class="wrap" id="pgPane" style="padding-bottom:40px"></div>
 </div>
 
 <script>
@@ -300,7 +349,7 @@ const avc=n=>AVC[n]||PAL[[...n].reduce((a,c)=>a+c.charCodeAt(0),0)%PAL.length];
 const av=n=>`<svg class="av" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="${avc(n)}" stroke="currentColor" stroke-width="3"/><path d="M5 16q4-13 15-13t15 13q-6-5-15-5t-15 5z" fill="#1a1338"/><circle cx="14" cy="20" r="2.5" fill="#1a1338"/><circle cx="26" cy="20" r="2.5" fill="#1a1338"/><path d="M13 26q7 6 14 0" stroke="#1a1338" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>`;
 const dkey=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 function streak(){let n=0;const d=new Date();if(!store.days.includes(dkey(d)))d.setDate(d.getDate()-1);while(store.days.includes(dkey(d))){n++;d.setDate(d.getDate()-1)}return n}
-function practised(){const k=dkey(new Date());if(!store.days.includes(k))store.days.push(k);store.days=store.days.slice(-60);store.lines++;save()}
+function practised(){const k=dkey(new Date());if(!store.days.includes(k))store.days.push(k);store.days=store.days.slice(-800);store.lines++;save()}
 const topicPct=t=>{const a=store.ls[t.id]||[];let s=0;for(let i=0;i<t.lines.length;i++)s+=a[i]||0;return Math.round(s/t.lines.length)};
 
 /* ---------- voice out ---------- */
@@ -445,8 +494,8 @@ function renderHome(){
   $('#levels').innerHTML=DATA.map(d=>`<button class="lv" data-lv="${d.lv}" aria-pressed="${d.lv===store.level}"><b>${d.lv===7?'Uni':'M'+d.lv}</b><small class="th">${d.lv===7?'มหาลัย':'ม.'+d.lv}</small></button>`).join('');
   $('#lvName').textContent=LVN(store.level);$('#total').textContent=DATA.reduce((n,d)=>n+d.topics.length,0);$('#lvCount').textContent=DATA.find(d=>d.lv===store.level).topics.length+' conversations';
   const L=DATA.find(d=>d.lv===store.level);
-  $('#sStreak').textContent=streak();const R=rank();$('#rank').textContent=R.name+' · '+R.th;$('#xpTxt').textContent=R.hi?store.xp+' / '+R.hi+' XP':store.xp+' XP';requestAnimationFrame(()=>{$('#xpFill').style.width=(R.hi?Math.min(100,100*(store.xp-R.lo)/(R.hi-R.lo)):100)+'%'});$('#sLines').textContent=store.lines;$('#sWords').textContent=store.words.length;
-  $('#review').innerHTML=store.words.length?store.words.map((x,k)=>`<span class="chip"><button class="chip" style="padding:0;min-height:0;background:none" data-say="${esc(x.w)}">${esc(x.w)}</button><button class="chip x" data-rm="${k}" aria-label="Remove ${esc(x.w)}">×</button></span>`).join(''):'<p class="empty">Words you find hard will appear here. Tap a word to hear it.</p>';
+  $('#sStreak').textContent=streak();const R=rank();$('#rank').textContent=R.name+' · '+R.th;$('#xpTxt').textContent=R.hi?store.xp+' / '+R.hi+' XP':store.xp+' XP';requestAnimationFrame(()=>{$('#xpFill').style.width=(R.hi?Math.min(100,100*(store.xp-R.lo)/(R.hi-R.lo)):100)+'%'});$('#sLines').textContent=store.lines;$('#sWords').textContent=store.my.filter(x=>!x.done).length;
+  renderWod();renderHub();
   renderTopics();
 }
 let quiet=false;
@@ -481,7 +530,7 @@ function paneListen(){
   const t=cur.t;
   $('#pane').innerHTML=`<div class="tools"><button class="btn main" id="playAll">Play all</button><button class="btn" id="slow" aria-pressed="${slow}">Slow</button><button class="btn" id="thaiT" aria-pressed="${showThai}">Thai</button></div>
   <div class="chat">${t.lines.map((l,i)=>`<div class="row ${i%2?'me':''}" style="--i:${i}">${av(l[0])}<button class="bub" data-line="${i}"><small>${esc(l[0])}</small>${esc(l[1])}<span class="th" ${showThai?'':'hidden'}>${esc(l[2])}</span></button></div>`).join('')}</div>
-  <h2 class="sec">Key words</h2><div class="words">${t.words.map(w=>`<button class="chip" data-say="${esc(w[0])}">${esc(w[0])} <span class="th">${esc(w[1])}</span></button>`).join('')}</div>
+  <h2 class="sec">Key words</h2><div class="words">${t.words.map(w=>{const l=t.lines.find(x=>x[1].toLowerCase().includes(w[0].toLowerCase()));return `<span class="chip kw"><button data-say="${esc(w[0])}">${esc(w[0])} <span class="th">${esc(w[1])}</span></button>${starBtn(w[0],l?[l[1],l[2]]:null,'star')}</span>`}).join('')}</div>
   <div class="tools"><button class="btn main" data-go="repeat">Next: repeat the lines</button></div>
   <p class="note">Tap any bubble to hear it.</p>`;
 }
@@ -511,8 +560,8 @@ function bindSpeak(long,onDone){
     $('#result').innerHTML='';heard.textContent='Listening...';mic.classList.add('live');mic.innerHTML=STOP;$('#eq').hidden=false;mic.setAttribute('aria-label','Stop');
     const reset=()=>{$('#eq').hidden=true;mic.disabled=false;mic.classList.remove('live');mic.innerHTML=MIC;mic.setAttribute('aria-label','Start speaking')};
     startListening({long,partial:t=>{heard.textContent=t||'Listening...'},
-      done:(t,url,why)=>{reset();heard.textContent='';if(!t){heard.innerHTML=esc(why||'I did not hear anything. Tap the mic and try again.')+'<br><button class="btn" id="typeInst" style="margin-top:8px">Type instead</button>';$('#typeInst').onclick=()=>{mode='type';renderLesson()};return}onDone(t,url)},
-      fail:msg=>{reset();heard.textContent=msg;if(mode==='type')setTimeout(renderLesson,1600)}});
+      done:(t,url,why)=>{reset();heard.textContent='';if(!t){heard.innerHTML=esc(why||'I did not hear anything. Tap the mic and try again.')+'<br><button class="btn" id="typeInst" style="margin-top:8px">Type instead</button>';$('#typeInst').onclick=()=>{mode='type';redraw()};return}onDone(t,url)},
+      fail:msg=>{reset();heard.textContent=msg;if(mode==='type')setTimeout(redraw,1600)}});
   };
 }
 
@@ -545,7 +594,7 @@ function showRepeat(text,url){
   <div class="lbl" style="margin-top:10px">Compare <span class="th">ฟังเปรียบเทียบ</span></div>
   <div class="tools">${url?'<button class="btn main" id="mine">▶ Play my voice</button>':canRecordHW?'<button class="btn main" id="recSelf">● Record and hear myself</button>':''}<button class="btn" data-say="${esc(l[1])}">▶ Play the model</button></div>
   ${!url&&canRecordHW?'<p class="note" id="recNote">Your phone can\'t record while it checks, so say the line again here to hear yourself. <span class="th">พูดอีกครั้งเพื่อฟังเสียงตัวเอง</span></p>':''}
-  ${missed.slice(0,3).map(w=>`<div class="tip"><button data-say="${esc(w.replace(/[^A-Za-z' ]/g,''))}">${esc(w.replace(/[^A-Za-z' ]/g,''))}</button><span>${esc(tipFor(w))}</span></div>`).join('')}
+  ${missed.slice(0,3).map(w=>`<div class="tip"><button data-say="${esc(w.replace(/[^A-Za-z' ]/g,''))}">${esc(w.replace(/[^A-Za-z' ]/g,''))}</button><span>${esc(tipFor(w))}</span>${(()=>{const c=w.toLowerCase().replace(/[^a-z']/g,''),on=isSaved(c);return `<button class="btn tsave" data-star="${esc(c)}" data-ex="${esc(l[1])}" data-exth="${esc(l[2])}" aria-pressed="${on}">${on?'★ Saved to my words':'☆ Save to my words'}</button>`})()}</div>`).join('')}
   <div class="tools"><button class="btn" id="again">Try again</button><button class="btn main" id="next">${last?'Next: talk':'Next line'}</button></div></div>`;
   $('#heardTxt').textContent='"'+text+'"';countUp($('#sc'),r.score);sfx(r.score>=90?'great':r.score>=70?'good':'retry');addXP(Math.max(2,Math.round(r.score/10)),600);if(r.score>=90)confetti();
   if(url){const au=new Audio(url);$('#mine').onclick=()=>{au.currentTime=0;au.play().catch(()=>{})}}else bindSelfRec();
@@ -604,6 +653,173 @@ Reply as JSON only, with these keys:
   }
 }
 
+/* ---------- progress, words of the day, my words ---------- */
+store.my=store.my||[];store.seenW=store.seenW||[];store.wod=store.wod||{};store.wodDone=store.wodDone||[];
+let contentReady=false,pg=null,prac=null;
+const WOD_N=5;
+const today=()=>dkey(new Date());
+function markDay(){const k=today();if(!store.days.includes(k)){store.days.push(k);store.days=store.days.slice(-800)}save()}
+function bestStreak(){const s=[...new Set(store.days)].sort();let best=0,run=0,prev=null;for(const k of s){const d=new Date(k+'T12:00:00');run=prev&&(d-prev)/864e5<1.5?run+1:1;best=Math.max(best,run);prev=d}return best}
+let DICT=null;
+function wdict(){
+  if(DICT)return DICT;const m={};
+  for(const d of DATA)for(const t of d.topics)for(const w of (t.words||[])){const k=w[0].toLowerCase().trim();if(m[k])continue;
+    const root=k.replace(/\.\.\.|…/g,' ').split(/\s+/).filter(x=>x.length>1).slice(0,2).join(' ');
+    const l=root&&t.lines.find(x=>x[1].toLowerCase().includes(root));
+    m[k]={w:w[0],th:w[1],lv:d.lv,t:t.id,ex:l?l[1]:'',exth:l?l[2]:''}}
+  if(contentReady)DICT=m;return m;
+}
+const seededShuffle=(a,seed)=>{let s=seed*9301+49297;const r=()=>(s=(s*9301+49297)%233280)/233280;for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function todaysWords(){
+  const lv=store.level,k=today(),cur0=store.wod[lv];
+  if(cur0&&cur0.d===k)return cur0.w.map(w=>wdict()[w]).filter(Boolean);
+  const D=wdict(),seen=new Set(store.seenW);
+  const pool=seededShuffle(Object.keys(D).filter(w=>D[w].lv===lv),lv*7+3);
+  let pick=pool.filter(w=>!seen.has(w)).slice(0,WOD_N);
+  if(pick.length<WOD_N){store.seenW=store.seenW.filter(w=>D[w]&&D[w].lv!==lv);pick=pool.slice(0,WOD_N)}
+  store.wod[lv]={d:k,w:pick};store.seenW.push(...pick);store.seenW=[...new Set(store.seenW)].slice(-6000);save();
+  return pick.map(w=>D[w]);
+}
+const isSaved=w=>store.my.some(x=>x.w.toLowerCase()===w.toLowerCase());
+function info(w,ctx){const D=wdict(),k=w.toLowerCase().trim(),e=D[k];if(e)return e;return {w,th:'',ex:ctx&&ctx[0]||'',exth:ctx&&ctx[1]||''}}
+function saveWord(w,ctx){
+  w=w.trim();if(!w)return;const i=store.my.findIndex(x=>x.w.toLowerCase()===w.toLowerCase());
+  if(i>=0){store.my.splice(i,1);save();toast('Removed');return false}
+  const e=info(w,ctx);store.my.unshift({w:e.w||w,th:e.th,ex:e.ex,exth:e.exth,d:today(),ok:0});store.my=store.my.slice(0,300);save();toast('Saved ⭐');return true;
+}
+function starBtn(w,ctx,cls='ib'){const on=isSaved(w);return `<button class="${cls}" data-star="${esc(w)}" ${ctx?`data-ex="${esc(ctx[0])}" data-exth="${esc(ctx[1])}"`:''} aria-pressed="${on}" aria-label="${on?'Remove from':'Save to'} my words: ${esc(w)}">${on?'★':'☆'}</button>`}
+function wordRow(e){return `<li class="wi"><div><b>${esc(e.w)}</b> <span class="th">${esc(e.th||'')}</span></div><div class="wbtns"><button class="ib" data-say="${esc(e.w)}" aria-label="Hear ${esc(e.w)}">▶</button>${starBtn(e.w,[e.ex,e.exth])}</div>${e.ex?`<div class="ex"><button class="chip" style="all:unset;cursor:pointer" data-say="${esc(e.ex)}">“${esc(e.ex)}”</button><span class="th">${esc(e.exth)}</span></div>`:''}</li>`}
+function renderWod(){
+  const el=$('#wod');if(!el)return;
+  if(!contentReady){el.innerHTML='<div class="wod"><div class="wod-h"><h2>Words of the day</h2></div><p class="note">Loading today\'s words… กำลังโหลด</p></div>';return}
+  const ws=todaysWords();if(!ws.length){el.innerHTML='';return}
+  const done=store.wodDone.includes(today()+':'+store.level);
+  el.innerHTML=`<section class="wod" aria-label="Words of the day"><div class="wod-h"><div><h2>Words of the day</h2><span class="th">คำศัพท์ประจำวัน · ${esc(LVN(store.level))}</span></div>${done?'<span class="badge">Done today ✓</span>':`<span class="badge">${ws.length} new</span>`}</div>
+  <ul class="wl">${ws.map(wordRow).join('')}</ul>
+  <div class="tools"><button class="btn main" data-prac="wod">${done?'Practise again':'Practise these words'}</button></div></section>`;
+}
+function renderHub(){
+  const el=$('#hub');if(!el)return;const n=store.my.filter(x=>!x.done).length;
+  el.innerHTML=`<button data-pg="progress"><b>My progress</b>${store.days.length} days practised<span class="th">ความก้าวหน้าของฉัน</span></button><button data-pg="words"><b>My words ⭐</b>${n} saved<span class="th">คำศัพท์ของฉัน</span></button>`;
+}
+function openPage(p){if(session)session.stop();pg=p;$('#home').hidden=true;$('#lesson').hidden=true;$('#page').hidden=false;renderPage();window.scrollTo(0,0)}
+function closePage(){if(session)session.stop();pg=null;prac=null;$('#page').hidden=true;$('#home').hidden=false;renderHome()}
+function redraw(){if(!$('#page').hidden)renderPage();else renderLesson()}
+function renderPage(){
+  const T={progress:['My progress','ความก้าวหน้าของฉัน'],words:['My words','คำศัพท์ของฉัน'],practice:[prac&&prac.src==='wod'?'Words of the day':'Practise my words','ฝึกคำศัพท์']}[pg];
+  $('#pgTitle').textContent=T[0];$('#pgThai').textContent=T[1];
+  ({progress:pageProgress,words:pageWords,practice:pagePractice})[pg]();
+}
+function finished(t){const a=store.ls[t.id]||[];return t.lines.every((_,i)=>(a[i]||0)>0)}
+function pageProgress(){
+  const R=rank(),days=new Set(store.days);let fin=0,tot=0;
+  const lvRows=DATA.map(d=>{const f=d.topics.filter(finished).length;fin+=f;tot+=d.topics.length;const p=d.topics.length?Math.round(100*f/d.topics.length):0;return `<div class="pl"><b>${d.lv===7?'Uni':'M'+d.lv}</b><div class="meter" style="--c:var(--lime)"><i style="width:${p}%"></i></div><small>${f} / ${d.topics.length}</small></div>`}).join('');
+  const L=DATA.find(d=>d.lv===store.level);
+  const thRows=THEMES.map(th=>{const ts=L.topics.filter(t=>themeOf(t)===th[0]);if(!ts.length)return '';const p=Math.round(ts.reduce((s,t)=>s+topicPct(t),0)/ts.length);return `<div class="pl" style="grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto"><span>${esc(th[1])} <span class="th" style="display:block;font-size:13px;color:var(--mute)">${esc(th[2])}</span></span><div class="meter" style="--c:${th[3]}"><i style="width:${p}%"></i></div><small>${p}%</small></div>`}).join('');
+  const d0=new Date();d0.setDate(d0.getDate()-27-((d0.getDay()+6)%7));let cal='';
+  for(let i=0;i<35;i++){const d=new Date(d0);d.setDate(d0.getDate()+i);const k=dkey(d);if(d>new Date()&&k!==today()){cal+='<i style="visibility:hidden"></i>';continue}cal+=`<i class="${days.has(k)?'on':''} ${k===today()?'today':''}" title="${k}">${d.getDate()}</i>`}
+  const learned=store.my.filter(x=>x.done).length;
+  $('#pgPane').innerHTML=`<div class="xp" style="margin-top:18px;color:#fff"><div class="xpl"><b>${esc(R.name)} · ${esc(R.th)}</b><span>${R.hi?store.xp+' / '+R.hi+' XP':store.xp+' XP'}</span></div><div class="xpbar"><i style="width:${R.hi?Math.min(100,100*(store.xp-R.lo)/(R.hi-R.lo)):100}%"></i></div></div>
+  <div class="big">
+   <div class="stat"><b>${streak()}</b><span>day streak · วันติดต่อกัน</span></div>
+   <div class="stat"><b>${bestStreak()}</b><span>best streak · สถิติสูงสุด</span></div>
+   <div class="stat"><b>${days.size}</b><span>days practised · วันที่ฝึก</span></div>
+   <div class="stat"><b>${fin}</b><span>conversations finished · บทสนทนาที่จบ</span></div>
+   <div class="stat"><b>${store.lines}</b><span>lines spoken · ประโยคที่พูด</span></div>
+   <div class="stat"><b>${store.seenW.length}</b><span>new words seen · คำใหม่ที่เห็น</span></div>
+  </div>
+  <h2 class="sec">Last 5 weeks <span class="th" style="font-size:15px;color:var(--mute)">5 สัปดาห์ล่าสุด</span></h2>
+  <div class="cal">${['M','T','W','T','F','S','S'].map(x=>`<span>${x}</span>`).join('')}${cal}</div>
+  <p class="note" style="text-align:left">Green days are days you practised. ช่องสีเขียวคือวันที่ฝึก</p>
+  <h2 class="sec">Conversations finished <span class="th" style="display:block;font-size:15px;color:var(--mute);margin-top:4px">จำนวนบทสนทนาที่ฝึกครบทุกประโยค</span></h2>${lvRows}
+  <h2 class="sec">${esc(LVN(store.level))} by topic <span class="th" style="display:block;font-size:15px;color:var(--mute);margin-top:4px">คะแนนเฉลี่ยแต่ละหมวด</span></h2>${thRows}
+  <h2 class="sec">Words <span class="th" style="font-size:15px;color:var(--mute)">คำศัพท์</span></h2>
+  <div class="pl"><b>⭐</b><span>${store.my.length-learned} saved, ${learned} learned</span><button class="btn" data-pg="words">Open</button></div>
+  <div class="box"><h3 style="font-size:22px">Changing phone? <span class="th" style="font-size:15px">เปลี่ยนโทรศัพท์?</span></h3>
+   <p>Your progress is kept on this phone, even when you close the app. To move it to another phone, copy your backup code and paste it there. <span class="th">ความก้าวหน้าเก็บไว้ในเครื่องนี้ ถ้าจะย้ายไปเครื่องอื่น ให้คัดลอกรหัสสำรองแล้ววางในเครื่องใหม่</span></p>
+   <div class="tools" style="margin:8px 0"><button class="btn main" id="bkCopy">Copy my backup code</button><button class="btn" id="bkShow">Paste a code</button></div>
+   <div id="bkArea"></div></div>`;
+}
+function backupCode(){return 'SPEAKUP1:'+btoa(unescape(encodeURIComponent(JSON.stringify(store))))}
+function pageWords(){
+  const my=store.my.filter(x=>!x.done),done=store.my.filter(x=>x.done);
+  const row=x=>`<li class="wi"><div><b>${esc(x.w)}</b><span class="dots" aria-label="${x.ok||0} of 3 correct">${[0,1,2].map(i=>`<i class="${i<(x.ok||0)?'on':''}"></i>`).join('')}</span><br><span class="th">${esc(x.th||'')}</span></div><div class="wbtns"><button class="ib" data-say="${esc(x.w)}" aria-label="Hear ${esc(x.w)}">▶</button><button class="ib" data-del="${esc(x.w)}" aria-label="Remove ${esc(x.w)}">×</button></div>${x.ex?`<div class="ex">“${esc(x.ex)}”<span class="th">${esc(x.exth||'')}</span></div>`:''}</li>`;
+  $('#pgPane').innerHTML=`<p style="margin:16px 0 4px;font-weight:600">Save words you find hard with ☆. Get a word right 3 times and it moves to Learned. <span class="th" style="display:block;color:var(--mute)">กด ☆ เพื่อเก็บคำที่ยาก ฝึกถูก 3 ครั้งแล้วจะย้ายไปที่ "จำได้แล้ว"</span></p>
+  <div class="tools">${my.length?`<button class="btn main" data-prac="my">Practise my words (${Math.min(10,my.length)})</button>`:''}</div>
+  <form class="addw" id="addw"><input id="addIn" placeholder="Add a word  เพิ่มคำ" autocomplete="off" autocapitalize="none" maxlength="40"><button class="btn" type="submit">Save</button></form>
+  <h2 class="sec">Saved <span class="th" style="font-size:15px;color:var(--mute)">คำที่เก็บไว้ (${my.length})</span></h2>
+  ${my.length?`<ul class="wl" style="padding:0">${my.map(row).join('')}</ul>`:'<p class="empty">No saved words yet. Tap ☆ next to any word in Words of the day, Key words, or your Repeat results.</p>'}
+  <h2 class="sec">The app noticed <span class="th" style="display:block;font-size:15px;color:var(--mute);margin-top:4px">คำที่แอปได้ยินไม่ชัดตอนคุณพูด</span></h2>
+  <div class="words">${store.words.length?store.words.map((x,k)=>`<span class="chip kw"><button style="padding:0 10px 0 0;min-height:40px" data-say="${esc(x.w)}">${esc(x.w)}</button>${starBtn(x.w,lineCtx(x.w,x.t),'star')}<button class="star" data-rm="${k}" aria-label="Remove ${esc(x.w)}">×</button></span>`).join(''):'<p class="empty">Words the app didn\'t hear clearly in Repeat will appear here.</p>'}</div>
+  ${done.length?`<details style="margin-top:20px"><summary class="theme">Learned <span class="th">จำได้แล้ว</span> <small>${done.length}</small></summary><ul class="wl" style="padding:0">${done.map(x=>`<li class="wi"><div><b>${esc(x.w)}</b> <span class="th">${esc(x.th||'')}</span></div><div class="wbtns"><button class="ib" data-say="${esc(x.w)}" aria-label="Hear ${esc(x.w)}">▶</button><button class="ib" data-undone="${esc(x.w)}" aria-label="Practise ${esc(x.w)} again">↺</button></div></li>`).join('')}</ul></details>`:''}`;
+  $('#addw').onsubmit=e=>{e.preventDefault();const v=$('#addIn').value.trim().replace(/[^A-Za-z' -]/g,'');if(!v)return;if(isSaved(v)){toast('Already saved');return}saveWord(v);renderPage()};
+}
+function lineCtx(w,tid){for(const d of DATA)for(const t of d.topics)if(t.id===tid){const l=t.lines.find(x=>x[1].toLowerCase().includes(w));if(l)return [l[1],l[2]]}return null}
+function startPractice(src){
+  let q;
+  if(src==='wod')q=todaysWords().map(e=>({...e}));
+  else q=store.my.filter(x=>!x.done).sort((a,b)=>(a.ok||0)-(b.ok||0)).slice(0,10).map(x=>({...x}));
+  if(!q.length)return;prac={src,q,i:0,step:'mean',right:0,said:0};openPage('practice');
+}
+function optionsFor(e){
+  const D=wdict(),pool=Object.values(D).filter(x=>x.th&&x.th!==e.th&&x.lv===(e.lv||store.level));
+  const pick=seededShuffle(pool.slice(),Math.floor(Math.random()*1e5)).slice(0,3).map(x=>x.th);
+  return seededShuffle([e.th,...pick],Math.floor(Math.random()*1e5));
+}
+function pagePractice(){
+  const P=prac;if(!P){closePage();return}
+  if(P.i>=P.q.length){
+    const n=P.q.length;
+    if(P.src==='wod'){const k=today()+':'+store.level;if(!store.wodDone.includes(k)){store.wodDone.push(k);store.wodDone=store.wodDone.slice(-400);addXP(10,300)}}
+    markDay();sfx('great');if(P.right===n)confetti();
+    $('#pgPane').innerHTML=`<div class="card" style="text-align:center"><div class="say">Done! ${P.right} / ${n}</div><p>meanings right · ความหมายถูก ${P.right} จาก ${n}</p>
+    <div class="tools" style="justify-content:center"><button class="btn" data-prac="${P.src}">Practise again</button><button class="btn main" id="pgBack2">Back home</button></div>
+    <p class="note">Save the hard ones with ☆ so you can practise them later.</p></div><ul class="wl" style="padding:0">${P.q.map(wordRow).join('')}</ul>`;
+    $('#pgBack2').onclick=closePage;return;
+  }
+  const e=P.q[P.i];
+  if(!e.th)P.step=P.step==='mean'?'say':P.step;
+  if(P.step==='mean'&&!P.opts)P.opts=optionsFor(e);
+  $('#pgPane').innerHTML=`<div class="card"><div class="lbl">Word ${P.i+1} of ${P.q.length}</div>
+   <div class="say" id="sayLine">${esc(e.w)}</div>
+   <div class="tools" style="margin:8px 0"><button class="btn" data-say="${esc(e.w)}">▶ Hear it</button><button class="btn" id="slow" aria-pressed="${slow}">Slow</button>${starBtn(e.w,[e.ex,e.exth],'btn')}</div>
+   ${P.step==='mean'?`<div class="lbl">What does it mean? <span class="th">แปลว่าอะไร</span></div><div class="opts">${P.opts.map((o,k)=>`<button class="opt" data-opt="${k}">${esc(o)}</button>`).join('')}</div>`
+   :`${e.th?`<p class="th" style="font-size:20px;margin:4px 0">${esc(e.th)}</p>`:''}${e.ex?`<p style="margin:4px 0;font-size:15px">“${esc(e.ex)}” <span class="th" style="display:block;color:var(--mute);font-size:14px">${esc(e.exth||'')}</span></p>`:''}
+     <div class="lbl" style="margin-top:12px">Now say the word <span class="th">ลองพูดคำนี้</span></div>${micBlock()}<div id="result"></div>
+     <div class="tools"><button class="btn main" id="pNext">${P.i<P.q.length-1?'Next word':'Finish'}</button></div>`}
+  </div>`;
+  if(P.step==='mean'){document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+    const ok=P.opts[+b.dataset.opt]===e.th;document.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(P.opts[+x.dataset.opt]===e.th)x.classList.add('right')});
+    if(!ok)b.classList.add('wrong');else P.right++;e.meanOK=ok;sfx(ok?'good':'retry');say(e.w);
+    setTimeout(()=>{P.step='say';P.opts=null;renderPage()},ok?700:1500)})}
+  else{
+    bindSpeak(false,(text)=>{
+      const r=check(e.w,text);P.said++;
+      $('#sayLine').innerHTML=r.words.map((w,k)=>`<span class="w ${r.okW[k]?'ok':'no'}">${esc(w)}</span>`).join(' ');
+      $('#result').innerHTML=`<div class="res"><div class="score"><b class="${r.score>=90?'':r.score>=70?'mid':'low'}">${r.score}%</b><span>${r.score>=70?'Nice! เยี่ยม':'Try again slowly. ลองใหม่ช้าๆ'}</span></div><div class="lbl" style="margin-top:6px">The app heard: “${esc(text)}”</div></div>`;
+      sfx(r.score>=90?'great':r.score>=70?'good':'retry');
+      if(r.score>=70&&!e.counted){e.counted=true;addXP(2,400);
+        if(P.src==='my'&&e.meanOK!==false){const m=store.my.find(x=>x.w===e.w);if(m){m.ok=(m.ok||0)+1;if(m.ok>=3){m.done=true;setTimeout(()=>{toast('Learned! จำได้แล้ว');confetti()},1200)}save()}}}
+    });
+    $('#pNext').onclick=()=>{if(session)session.stop();P.i++;P.step='mean';P.opts=null;renderPage();window.scrollTo(0,0)};
+  }
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.star!==undefined){const on=saveWord(b.dataset.star,b.dataset.ex?[b.dataset.ex,b.dataset.exth]:null);document.querySelectorAll('[data-star]').forEach(x=>{if(x.dataset.star.toLowerCase()===b.dataset.star.toLowerCase()){x.setAttribute('aria-pressed',!!on);if(x.classList.contains('tsave'))x.textContent=on?'★ Saved to my words':'☆ Save to my words';else x.textContent=on?'★':'☆'}});renderHub();return}
+  if(b.dataset.pg){openPage(b.dataset.pg);return}
+  if(b.dataset.prac){startPractice(b.dataset.prac);return}
+  if(b.dataset.del!==undefined){store.my=store.my.filter(x=>x.w!==b.dataset.del);save();renderPage();return}
+  if(b.dataset.undone!==undefined){const m=store.my.find(x=>x.w===b.dataset.undone);if(m){m.done=false;m.ok=0;save()}renderPage();return}
+  if(b.dataset.rm!==undefined&&pg==='words'){setTimeout(renderPage,0);return}
+  if(b.id==='pgBack'){if(pg==='practice'&&prac&&prac.src==='my'){prac=null;openPage('words')}else closePage();return}
+  if(b.id==='bkCopy'){const c=backupCode();const done=()=>toast('Code copied');(navigator.clipboard?navigator.clipboard.writeText(c).then(done):Promise.reject()).catch(()=>{$('#bkArea').innerHTML='<p>Copy this code: <span class="th">คัดลอกรหัสนี้</span></p><textarea rows="3" readonly></textarea>';$('#bkArea textarea').value=c;$('#bkArea textarea').select()});return}
+  if(b.id==='bkShow'){$('#bkArea').innerHTML='<p>Paste the code from your old phone. This replaces the progress on this phone. <span class="th">วางรหัสจากเครื่องเก่า ความก้าวหน้าในเครื่องนี้จะถูกแทนที่</span></p><textarea id="bkIn" rows="3"></textarea><div class="tools"><button class="btn main" id="bkLoad">Load my progress</button></div>';return}
+  if(b.id==='bkLoad'){const v=($('#bkIn').value||'').trim();try{const o=JSON.parse(decodeURIComponent(escape(atob(v.replace(/^SPEAKUP1:/,'').replace(/\s+/g,'')))));if(!o||typeof o!=='object'||!o.ls)throw 0;
+      if(b.dataset.sure!=='1'){b.dataset.sure='1';b.textContent='Tap again to replace progress on this phone';return}
+      localStorage.setItem('speakup-v1',JSON.stringify(o));location.reload()}catch(err){toast('That code did not work')}return}
+});
+
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.id==='mic'||b.id==='snd')return;sfx(b.id==='nextC'||b.id==='next'?'next':b.dataset.tab||b.dataset.lv||b.dataset.go?'tab':'tap')},true);
 document.addEventListener('click',e=>{
@@ -625,7 +841,7 @@ document.addEventListener('click',e=>{
   if(b.id==='thaiT'){showThai=!showThai;b.setAttribute('aria-pressed',showThai);document.querySelectorAll('.bub .th').forEach(x=>x.hidden=!showThai)}
 });
 $('#q').addEventListener('input',renderTopics);
-Promise.all(DATA.map(d=>fetch('content/m'+d.lv+'.json').then(r=>r.ok?r.json():[]).catch(()=>[]).then(list=>{if(!Array.isArray(list))return;const have=new Set(d.topics.map(t=>t.id));for(const t of list)if(t&&t.id&&!have.has(t.id)&&Array.isArray(t.lines)&&Array.isArray(t.talk))d.topics.push(t)}))).then(()=>{if(!$('#home').hidden)renderHome()});
+Promise.all(DATA.map(d=>fetch('content/m'+d.lv+'.json').then(r=>r.ok?r.json():[]).catch(()=>[]).then(list=>{if(!Array.isArray(list))return;const have=new Set(d.topics.map(t=>t.id));for(const t of list)if(t&&t.id&&!have.has(t.id)&&Array.isArray(t.lines)&&Array.isArray(t.talk))d.topics.push(t)}))).then(()=>{contentReady=true;DICT=null;if(!$('#home').hidden)renderHome()});
 function setupVoices(){
   if(tts){
     const opts=VOICES.map((v,i)=>`<option value="${v}">Voice ${i+1}</option>`).join('');
