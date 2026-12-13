@@ -423,12 +423,62 @@ let dict=null,session=null;
 let mode=(!inFrame&&SR)?'native':'type';
 const canRecordHW=!inFrame&&!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&window.MediaRecorder);
 const canRec=()=>canRecordHW&&store.recOK!==false;
+/* Phones that can't check and record at the same time (most Android phones):
+   record first, play it back, then check the words with a small speech checker
+   that runs on the phone (downloaded once, then kept for offline use). */
+const isAndroid=/Android/i.test(navigator.userAgent);
+let localBroken=false,asrP=null,asrProg=null;
+const useLocal=()=>mode==='native'&&canRecordHW&&!localBroken&&(isAndroid||store.recOK===false);
+function loadASR(){
+  if(!asrP){
+    const files={};
+    asrP=import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/dist/transformers.min.js')
+      .then(m=>{m.env.allowLocalModels=false;
+        return m.pipeline('automatic-speech-recognition','Xenova/whisper-tiny.en',{dtype:'q8',device:'wasm',
+          progress_callback:e=>{if(e.status==='progress'&&e.total){files[e.file]=[e.loaded,e.total];let a=0,b=0;for(const k in files){a+=files[k][0];b+=files[k][1]}if(asrProg)asrProg(Math.round(100*a/b))}}})});
+    asrP.catch(()=>{asrP=null});
+  }
+  return asrP;
+}
+async function toPCM(blob){
+  const ctx=new (window.AudioContext||window.webkitAudioContext)({sampleRate:16000});
+  try{const buf=await ctx.decodeAudioData(await blob.arrayBuffer());return buf.getChannelData(0)}finally{ctx.close&&ctx.close()}
+}
+function startLocal(ui){
+  let mr=null,chunks=[],stopped=false,timer=null;
+  const s={kind:'local',stop(){stopped=true;if(mr&&mr.state!=='inactive')mr.stop();else if(!mr&&session===s)session=null}};
+  session=s;
+  loadASR().catch(()=>{});
+  navigator.mediaDevices.getUserMedia({audio:true}).then(st=>{
+    if(stopped){st.getTracks().forEach(t=>t.stop());ui.done('',null,'');return}
+    mr=new MediaRecorder(st);mr.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
+    mr.onstop=async()=>{
+      clearTimeout(timer);st.getTracks().forEach(t=>t.stop());if(session===s)session=null;
+      if(!chunks.length){ui.done('',null,'I did not hear anything. Tap the mic and try again.');return}
+      const blob=new Blob(chunks,{type:mr.mimeType||'audio/webm'}),url=URL.createObjectURL(blob);
+      const au=new Audio(url);au.play().catch(()=>{});
+      ui.partial('Checking your words...');
+      try{
+        const pcm=await toPCM(blob);let peak=0;for(let i=0;i<pcm.length;i++){const v=Math.abs(pcm[i]);if(v>peak)peak=v}
+        if(peak<0.02){ui.done('',url,'I did not hear anything. Hold the phone closer, speak a bit louder, and try again.');return}
+        asrProg=p=>ui.partial('Getting the speech checker ready (first time only): '+p+'%');
+        const asr=await loadASR();asrProg=null;ui.partial('Checking your words...');
+        const out=await asr(pcm);
+        const text=String(out&&out.text||'').replace(/\[[^\]]*\]|\([^)]*\)/g,' ').replace(/\s+/g,' ').trim();
+        ui.done(text,url,text?'':'I did not hear anything. Hold the phone closer, speak a bit louder, and try again.');
+      }catch(e){asrProg=null;localBroken=true;ui.fail('The speech checker could not start. Check your internet, then tap the mic and try again.')}
+    };
+    mr.start();timer=setTimeout(()=>s.stop(),ui.long?30000:12000);
+  }).catch(()=>{if(session===s)session=null;ui.fail('Microphone was not allowed. Allow the microphone for this site and try again.')});
+}
 function modeNote(){
+  if(mode==='native'&&useLocal())return 'Tap the mic, speak, then tap again. You will hear your voice, then see what to fix.';
   if(mode==='native')return canRec()?'Tap the mic, speak, then tap again. Your voice is recorded on this phone so you can replay it.':'Tap the mic, speak, then tap again.';
   if(mode==='dict')return 'Tap the mic, speak, then tap again. In this preview the app checks your words; voice replay works in the full app.';
   return 'Speech input is not available in this browser, so type what you would say. Try Chrome for the microphone.';
 }
 function startListening(ui){
+  if(useLocal()){startLocal(ui);return}
   if(mode==='dict'){
     const s={kind:'dict',finals:[],part:'',done:false,
       partial(t){this.part=t;ui.partial([...this.finals,t].join(' '))},
@@ -554,6 +604,7 @@ function bindSpeak(long,onDone){
   const go=$('#typedGo');
   if(go){go.onclick=()=>{const v=$('#typed').value.trim();if(v)onDone(v,null)};return}
   const mic=$('#mic'),heard=$('#heard');
+  if(useLocal())loadASR().catch(()=>{});
   mic.onclick=()=>{
     if(session){mic.disabled=true;session.stop();return}
     stopClip();if(window.speechSynthesis)window.speechSynthesis.cancel();
@@ -565,23 +616,6 @@ function bindSpeak(long,onDone){
   };
 }
 
-/* record-only replay, for phones that can't record while checking */
-let selfRec=null;
-function bindSelfRec(){
-  const b=$('#recSelf');if(!b)return;let au=null;
-  const idle=()=>{b.textContent=au?'● Record again':'● Record and hear myself';b.classList.remove('live')};
-  const playBtn=()=>{let p=$('#selfPlay');if(!p){p=document.createElement('button');p.className='btn';p.id='selfPlay';p.textContent='▶ Play my voice';b.after(p);p.onclick=()=>{if(au){au.currentTime=0;au.play().catch(()=>{})}}}};
-  b.onclick=async()=>{
-    if(selfRec){selfRec.stop();return}
-    if(session)session.stop();stopClip();if(window.speechSynthesis)speechSynthesis.cancel();
-    let st;try{st=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){$('#recNote')&&($('#recNote').textContent='The microphone could not start for recording.');return}
-    const mr=new MediaRecorder(st),ch=[];mr.ondataavailable=e=>{if(e.data.size)ch.push(e.data)};
-    const timer=setTimeout(()=>{if(mr.state!=='inactive')mr.stop()},12000);
-    mr.onstop=()=>{clearTimeout(timer);st.getTracks().forEach(t=>t.stop());selfRec=null;
-      if(ch.length){au=new Audio(URL.createObjectURL(new Blob(ch,{type:mr.mimeType||'audio/webm'})));playBtn();au.play().catch(()=>{})}idle()};
-    selfRec=mr;mr.start();b.textContent='■ Stop';b.classList.add('live');
-  };
-}
 function showRepeat(text,url){
   const l=cur.t.lines[cur.line],r=check(l[1],text);
   const a=store.ls[cur.t.id]=store.ls[cur.t.id]||[];a[cur.line]=Math.max(a[cur.line]||0,r.score);
@@ -592,12 +626,11 @@ function showRepeat(text,url){
   $('#result').innerHTML=`<div class="res"><div class="score"><b id="sc" class="${r.score>=90?'':r.score>=70?'mid':'low'}">0%</b><span>${msg[0]} <span class="th">${msg[1]}</span></span></div>
   <div class="lbl" style="margin-top:8px">The app heard</div><div id="heardTxt"></div>
   <div class="lbl" style="margin-top:10px">Compare <span class="th">ฟังเปรียบเทียบ</span></div>
-  <div class="tools">${url?'<button class="btn main" id="mine">▶ Play my voice</button>':canRecordHW?'<button class="btn main" id="recSelf">● Record and hear myself</button>':''}<button class="btn" data-say="${esc(l[1])}">▶ Play the model</button></div>
-  ${!url&&canRecordHW?'<p class="note" id="recNote">Your phone can\'t record while it checks, so say the line again here to hear yourself. <span class="th">พูดอีกครั้งเพื่อฟังเสียงตัวเอง</span></p>':''}
+  <div class="tools">${url?'<button class="btn main" id="mine">▶ Play my voice</button>':''}<button class="btn" data-say="${esc(l[1])}">▶ Play the model</button></div>
   ${missed.slice(0,3).map(w=>`<div class="tip"><button data-say="${esc(w.replace(/[^A-Za-z' ]/g,''))}">${esc(w.replace(/[^A-Za-z' ]/g,''))}</button><span>${esc(tipFor(w))}</span>${(()=>{const c=w.toLowerCase().replace(/[^a-z']/g,''),on=isSaved(c);return `<button class="btn tsave" data-star="${esc(c)}" data-ex="${esc(l[1])}" data-exth="${esc(l[2])}" aria-pressed="${on}">${on?'★ Saved to my words':'☆ Save to my words'}</button>`})()}</div>`).join('')}
   <div class="tools"><button class="btn" id="again">Try again</button><button class="btn main" id="next">${last?'Next: talk':'Next line'}</button></div></div>`;
   $('#heardTxt').textContent='"'+text+'"';countUp($('#sc'),r.score);sfx(r.score>=90?'great':r.score>=70?'good':'retry');addXP(Math.max(2,Math.round(r.score/10)),600);if(r.score>=90)confetti();
-  if(url){const au=new Audio(url);$('#mine').onclick=()=>{au.currentTime=0;au.play().catch(()=>{})}}else bindSelfRec();
+  if(url){const au=new Audio(url);$('#mine').onclick=()=>{au.currentTime=0;au.play().catch(()=>{})}}
   $('#again').onclick=()=>paneRepeat();
   $('#next').onclick=()=>{if(last){cur.tab='talk';cur.q=0}else cur.line++;renderLesson()};
 }
@@ -614,11 +647,11 @@ function showTalk(text,url){
   const q=cur.t.talk[cur.q];practised();sfx('good');addXP(15,400);
   const last=cur.q>=cur.t.talk.length-1;
   $('#result').innerHTML=`<div class="res"><div class="lbl">The app heard (fix it if it heard you wrong)</div><textarea id="ans" rows="2"></textarea>
-  ${url?'<div class="tools"><button class="btn main" id="mine">▶ Play my voice</button></div>':canRecordHW?'<div class="tools"><button class="btn main" id="recSelf">● Record and hear myself</button></div>':''}
+  ${url?'<div class="tools"><button class="btn main" id="mine">▶ Play my voice</button></div>':''}
   <div id="fb"></div>
   <div class="tools"><button class="btn" id="again">Try again</button><button class="btn main" id="next">${last?(nextTopic()?'Next conversation':'Back to topic list'):'Next question'}</button></div></div>`;
   $('#ans').value=text;
-  if(url){const au=new Audio(url);$('#mine').onclick=()=>{au.currentTime=0;au.play().catch(()=>{})}}else bindSelfRec();
+  if(url){const au=new Audio(url);$('#mine').onclick=()=>{au.currentTime=0;au.play().catch(()=>{})}}
   $('#again').onclick=()=>paneTalk();
   $('#next').onclick=()=>{if(last)goNext();else{cur.q++;renderLesson()}};
   feedback(q,text);
